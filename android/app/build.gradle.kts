@@ -46,25 +46,12 @@ val appVersion = appVersionProvider.get()
 
 android {
     namespace = "net.mullvad.mullvadvpn"
-    compileSdk = libs.versions.compile.sdk.major.get().toInt()
-    compileSdkMinor = libs.versions.compile.sdk.minor.get().toInt()
-    buildToolsVersion = libs.versions.build.tools.get()
-    ndkVersion = libs.versions.ndk.get()
 
     defaultConfig {
         applicationId = "net.mullvad.mullvadvpn"
-        minSdk = libs.versions.min.sdk.get().toInt()
-        targetSdk = libs.versions.target.sdk.get().toInt()
         versionCode = appVersion.code
         versionName = appVersion.name.value
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-
-        lint {
-            lintConfig = file("${rootProject.projectDir}/config/lint.xml")
-            abortOnError = true
-            checkAllWarnings = true
-            warningsAsErrors = true
-        }
     }
 
     playConfigs {
@@ -168,13 +155,11 @@ android {
         // Workaround to include all instrumented tests in app module. Without this we'd have to
         // create an APK for each submodule and pass each on for testing with the orchestrator.
         getByName("androidTest") {
-            val instrumentedTests =
-                rootProject.subprojects
-                    .mapNotNull { subProject ->
-                        subProject.file("src/androidTest/kotlin").takeIf { it.exists() }
-                    }
-                    .map { it.absolutePath }
-            kotlin.directories.addAll(instrumentedTests)
+            kotlin.directories.addAll(
+                rootProject.subprojects.mapNotNull {
+                    it.projectDir.resolve("src/androidTest/kotlin").takeIf(File::exists)?.path
+                },
+            )
         }
     }
 
@@ -184,6 +169,7 @@ android {
     }
 
     testOptions {
+        animationsDisabled = true
         unitTests.all { test ->
             test.testLogging {
                 test.outputs.upToDateWhen { false }
@@ -432,6 +418,7 @@ play {
     track = "internal"
     releaseStatus = ReleaseStatus.COMPLETED
     userFraction = 1.0
+    isolatedSingleProject = true
 }
 
 dependencies {
@@ -475,6 +462,8 @@ dependencies {
     implementation(projects.lib.feature.notification.impl)
     implementation(projects.lib.feature.customvpn.api)
     implementation(projects.lib.feature.customvpn.impl)
+    implementation(projects.lib.feature.onboarding.api)
+    implementation(projects.lib.feature.onboarding.impl)
     implementation(projects.lib.feature.problemreport.impl)
     implementation(projects.lib.feature.redeemvoucher.impl)
     implementation(projects.lib.feature.serveripoverride.impl)
@@ -540,6 +529,7 @@ dependencies {
     implementation(libs.arrow)
     implementation(libs.arrow.optics)
     implementation(libs.arrow.resilience)
+    implementation(platform(libs.compose.bom))
     implementation(libs.compose.constrainlayout)
     implementation(libs.compose.foundation)
     implementation(libs.compose.material3)
@@ -571,14 +561,13 @@ dependencies {
 
     // UI test dependencies
 
-    // Needed for createComposeExtension() and createAndroidComposeExtension()
+    // Needed for createEdgeToEdgeComposeExtension()
     debugImplementation(libs.compose.ui.test.manifest)
     androidTestImplementation(libs.koin.test)
     androidTestImplementation(libs.kotlin.test)
     androidTestImplementation(libs.mockk.android)
     androidTestImplementation(libs.turbine)
     androidTestImplementation(libs.junit.jupiter.api)
-    androidTestImplementation(libs.junit5.android.test.compose)
     androidTestImplementation(libs.androidx.espresso)
     androidTestImplementation(projects.lib.screenTest)
 }

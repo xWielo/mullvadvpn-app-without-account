@@ -31,6 +31,8 @@ import net.mullvad.mullvadvpn.test.mockapi.util.deviceJson
 import net.mullvad.mullvadvpn.test.mockapi.util.tooManyDevicesJsonResponse
 import org.json.JSONArray
 
+private val FIXED_DEVICE_CREATION_DATE = ZonedDateTime.parse("2024-05-27T00:00:00Z")
+
 class MockApiRouter {
 
     var expectedAccountNumber: String? = null
@@ -42,6 +44,8 @@ class MockApiRouter {
     var devicePendingToGetCreated: Pair<String, String>? = null
 
     private var cachedPubKeyFromAppUnderTest: String? = null
+
+    var shouldRespondWithTooManyRequests = false
 
     private val relayListJson =
         InstrumentationRegistry.getInstrumentation()
@@ -77,18 +81,23 @@ class MockApiRouter {
         val requestBody = call.receiveText()
         val accountNumber = requestBody.getAccountNumber()
 
-        return if (accountNumber != null && accountNumber == expectedAccountNumber) {
-            call.respondOkJson(
-                accessTokenJsonResponse(
-                    accessToken = DUMMY_ACCESS_TOKEN,
-                    expiry = ZonedDateTime.now().plusHours(24),
-                ),
-            )
-        } else {
-            Logger.e(
-                "Unexpected account number (expected=$expectedAccountNumber was=$accountNumber)",
-            )
-            call.respondError()
+        return when {
+            shouldRespondWithTooManyRequests -> call.respondTooManyRequests()
+
+            accountNumber != null && accountNumber == expectedAccountNumber ->
+                call.respondOkJson(
+                    accessTokenJsonResponse(
+                        accessToken = DUMMY_ACCESS_TOKEN,
+                        expiry = ZonedDateTime.now().plusHours(24),
+                    ),
+                )
+
+            else -> {
+                Logger.e(
+                    "Unexpected account number (expected=$expectedAccountNumber was=$accountNumber)",
+                )
+                call.respondError()
+            }
         }
     }
 
@@ -106,7 +115,7 @@ class MockApiRouter {
                     id = deviceId,
                     name = devices!![deviceId]!!, // Should always exist
                     publicKey = cachedKey,
-                    creationDate = ZonedDateTime.now().minusDays(1),
+                    creationDate = FIXED_DEVICE_CREATION_DATE.minusDays(1),
                 ),
             )
         } ?: call.respondError()
@@ -124,7 +133,7 @@ class MockApiRouter {
                             id = devicePendingToGetCreated!!.first,
                             name = devicePendingToGetCreated!!.second,
                             publicKey = newKey,
-                            creationDate = ZonedDateTime.now().minusDays(1),
+                            creationDate = FIXED_DEVICE_CREATION_DATE.minusDays(1),
                         ),
                     )
                 } else {
@@ -136,13 +145,13 @@ class MockApiRouter {
     private suspend fun handleDeviceListRequest(call: RoutingCall) {
         return cachedPubKeyFromAppUnderTest?.let { cachedKey ->
             val body = JSONArray()
-            devices?.onEachIndexed { index, entry ->
+            devices?.toList()?.forEachIndexed { index, [key, value] ->
                 body.put(
                     deviceJson(
-                        id = entry.key,
-                        name = entry.value,
+                        id = key,
+                        name = value,
                         publicKey = cachedKey,
-                        creationDate = ZonedDateTime.now().minusDays((index + 1).toLong()),
+                        creationDate = FIXED_DEVICE_CREATION_DATE.minusDays((index + 1).toLong()),
                     ),
                 )
             }

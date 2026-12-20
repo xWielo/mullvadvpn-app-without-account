@@ -1571,11 +1571,9 @@ fn map_rest_error(error: &RestError) -> Status {
         RestError::ApiError(status, message) if *status == StatusCode::BAD_REQUEST => {
             Status::new(Code::InvalidArgument, message)
         }
-        // FIXME: do not use Code for this
-        RestError::ApiError(status, _) if *status == StatusCode::TOO_MANY_REQUESTS => Status::new(
-            Code::ResourceExhausted,
-            StatusCode::TOO_MANY_REQUESTS.to_string(),
-        ),
+        RestError::ApiError(status, message) if *status == StatusCode::TOO_MANY_REQUESTS => {
+            Status::new(Code::ResourceExhausted, message)
+        }
         RestError::TimeoutError => Status::deadline_exceeded("API request timed out"),
         RestError::HyperError(_) | RestError::Connect(_) | RestError::Dns(_) => {
             Status::unavailable("Cannot reach the API")

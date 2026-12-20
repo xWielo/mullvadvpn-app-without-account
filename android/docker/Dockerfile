@@ -20,7 +20,7 @@ LABEL org.opencontainers.image.licenses=GPL-3.0-or-later
 
 # === Configure snapshot ===
 
-ARG DEBIAN_SNAPSHOT=20260927T000000Z
+ARG DEBIAN_SNAPSHOT=20261211T000000Z
 COPY building/setup-debian-snapshot.sh /tmp/
 RUN /tmp/setup-debian-snapshot.sh && rm /tmp/setup-debian-snapshot.sh
 
@@ -34,10 +34,10 @@ ARG COMMAND_LINE_TOOLS_VERSION=15859902 \
     COMMAND_LINE_TOOLS_SHA256_CHECKSUM=4e4c464f145a7512b57d088ac6c278c03c9eea610886b35a5e0804e74eedf583
 
 # NDK and checksum from: https://github.com/android/ndk/wiki#supported-downloads
-ARG NDK_VERSION_NAME=r27d \
-    NDK_SHA1_CHECKSUM=22105e410cf29afcf163760cc95522b9fb981121 \
+ARG NDK_VERSION_NAME=r30 \
+    NDK_SHA1_CHECKSUM=5107f898313790e449e87eee2183d9a20602dee9 \
     MIN_SDK_VERSION=28 \
-    NDK_VERSION=27.3.13750724
+    NDK_VERSION=30.0.16248370
 
 # === Define paths and environment ===
 
@@ -99,8 +99,6 @@ RUN apt-get update -y && apt-get install -y \
     rclone \
     yubico-piv-tool \
     ykcs11 \
-    protobuf-compiler \
-    libprotobuf-dev \
     && apt-get install -y --no-install-recommends fdroidserver \
     && rm -rf /var/lib/apt/lists/*
 
@@ -109,6 +107,12 @@ RUN apt-get update -y && apt-get install -y \
 COPY building/install-rust.sh rust-toolchain.toml /tmp/rust/
 RUN /tmp/rust/install-rust.sh android && rm -r /tmp/rust
 ENV PATH=/root/.cargo/bin:$PATH
+
+# Keep using the installed toolchain when HOME is changed, like in GitHub container jobs.
+# Also disable automatic installation since the container should already include relevant
+# toolchains.
+ENV RUSTUP_HOME=/root/.rustup \
+    RUSTUP_AUTO_INSTALL=0
 
 # === Install SBOM tools ===
 

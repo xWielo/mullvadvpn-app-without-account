@@ -4,15 +4,12 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
-import de.mannodermaus.junit5.compose.ComposeContext
 import io.mockk.MockKAnnotations
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.unmockkAll
 import io.mockk.verify
 import java.time.Duration
-import java.time.Instant
-import java.time.ZonedDateTime
 import net.mullvad.mullvadvpn.lib.model.ActionAfterDisconnect
 import net.mullvad.mullvadvpn.lib.model.ConnectionPath
 import net.mullvad.mullvadvpn.lib.model.ErrorState
@@ -34,6 +31,7 @@ import net.mullvad.mullvadvpn.lib.ui.tag.NOTIFICATION_BANNER_TEXT_ACTION_TEST_TA
 import net.mullvad.mullvadvpn.lib.ui.tag.RECONNECT_BUTTON_TEST_TAG
 import net.mullvad.mullvadvpn.lib.ui.tag.SELECT_LOCATION_BUTTON_TEST_TAG
 import net.mullvad.mullvadvpn.lib.ui.tag.TOP_BAR_ACCOUNT_BUTTON_TEST_TAG
+import net.mullvad.mullvadvpn.screen.test.ComposeContext
 import net.mullvad.mullvadvpn.screen.test.createEdgeToEdgeComposeExtension
 import net.mullvad.mullvadvpn.screen.test.setContentWithTheme
 import org.junit.jupiter.api.AfterEach
@@ -600,7 +598,6 @@ class ConnectScreenTest {
     fun testAccountExpiredNotification() {
         composeExtension.use {
             // Arrange
-            val expiryDate = ZonedDateTime.parse("2020-11-11T10:10Z")
             initScreen(
                 state =
                     ConnectUiState(
@@ -611,10 +608,7 @@ class ConnectScreenTest {
                         hops = ConnectionPath(),
                         deviceName = "",
                         daysLeftUntilExpiry = null,
-                        inAppNotification =
-                            InAppNotification.AccountExpiry(
-                                Duration.between(Instant.now(), expiryDate),
-                            ),
+                        inAppNotification = InAppNotification.AccountExpiry(Duration.ZERO),
                         isPlayBuild = false,
                         showMigrationGuideNotificationDot = false,
                     ),
@@ -663,7 +657,6 @@ class ConnectScreenTest {
         composeExtension.use {
             // Arrange
             val mockedClickHandler: () -> Unit = mockk(relaxed = true)
-            val expiryDate = ZonedDateTime.parse("2020-11-11T10:10Z")
             initScreen(
                 onManageAccountClick = mockedClickHandler,
                 state =
@@ -675,10 +668,7 @@ class ConnectScreenTest {
                         hops = ConnectionPath(),
                         deviceName = "",
                         daysLeftUntilExpiry = null,
-                        inAppNotification =
-                            InAppNotification.AccountExpiry(
-                                Duration.between(Instant.now(), expiryDate),
-                            ),
+                        inAppNotification = InAppNotification.AccountExpiry(Duration.ZERO),
                         isPlayBuild = false,
                         showMigrationGuideNotificationDot = false,
                     ),

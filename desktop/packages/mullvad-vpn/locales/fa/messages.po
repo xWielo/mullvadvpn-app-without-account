@@ -10,10 +10,13 @@ msgstr ""
 "Project-Id-Version: mullvad-app\n"
 "Language-Team: Persian\n"
 "Language: fa_IR\n"
-"PO-Revision-Date: 2026-10-19 11:16\n"
+"PO-Revision-Date: 2026-12-16 08:10\n"
 
 msgid "%(amount)d more..."
 msgstr "‏%(amount)d بیشتر..."
+
+msgid "%(duration)s was added, account paid until %(expiry)s."
+msgstr "‏%(duration)s اضافه شد، حساب تا %(expiry)s پرداخت شد."
 
 #. The label for the WireGuard port option.
 #. Available placeholders:
@@ -51,8 +54,17 @@ msgid_plural "%d years left"
 msgstr[0] "1 سال باقی‌مانده"
 msgstr[1] "%d سال باقی‌مانده"
 
+msgid "Account paid until %(expiry)s."
+msgstr "حساب تا ‏%(expiry)s پرداخت شده است."
+
+msgid "Account settings"
+msgstr "تنظیمات حساب"
+
 msgid "Add"
 msgstr "افزودن"
+
+msgid "Always"
+msgstr "همیشه"
 
 msgid "Any"
 msgstr "هر کدام"
@@ -62,6 +74,9 @@ msgstr "اعمال"
 
 msgid "Automatic"
 msgstr "خودکار"
+
+msgid "Automatic (%(location)s)"
+msgstr "خودکار (%(location)s)"
 
 msgid "Back"
 msgstr "بازگشت"
@@ -74,6 +89,9 @@ msgstr "مسدود کردن اینترنت"
 
 msgid "Buy credit"
 msgstr "خرید اعتبار"
+
+msgid "Buy more credit"
+msgstr "خرید اعتبار بیشتر"
 
 msgid "Cancel"
 msgstr "لغو"
@@ -101,6 +119,9 @@ msgstr "در حال اتصال"
 
 msgid "CONNECTING..."
 msgstr "در حال اتصال..."
+
+msgid "Continue"
+msgstr "ادامه"
 
 msgid "Create"
 msgstr "ایجاد کردن"
@@ -156,9 +177,6 @@ msgstr "ویرایش"
 msgid "Enable"
 msgstr "فعال کردن"
 
-msgid "Enable anyway"
-msgstr "با این حال فعال شود"
-
 #. Error message shown trying to login but the app fails
 #. to fetch the list of registered devices.
 msgid "Failed to fetch list of devices"
@@ -167,8 +185,8 @@ msgstr "بازیابی فهرست دستگاه‌ها انجام نشد"
 msgid "FAILED TO SECURE CONNECTION"
 msgstr "ایجاد اتصال امن ناموفق بود"
 
-msgid "Filters"
-msgstr "فیلترها"
+msgid "Go back"
+msgstr "بازگشت"
 
 #. Button label for system settings.
 msgid "Go to System Settings"
@@ -183,11 +201,17 @@ msgstr "راهنما"
 msgid "Import"
 msgstr "وارد کردن"
 
+msgid "Internet"
+msgstr "اینترنت"
+
 msgid "IPv4"
 msgstr "IPv4"
 
 msgid "IPv6"
 msgstr "IPv6"
+
+msgid "Kill switch"
+msgstr "کلید قطع"
 
 msgid "Learn more"
 msgstr "بیشتر بدانید"
@@ -198,6 +222,9 @@ msgstr "کمتر از یک روز"
 msgid "less than a day left"
 msgstr "کمتر از یک روز باقی‌مانده"
 
+msgid "Lockdown mode"
+msgstr "حالت قفل"
+
 #. This refers to the multihop setting in the VPN settings view. This is
 #. displayed when the feature is on.
 msgid "Multihop"
@@ -205,6 +232,9 @@ msgstr "مولتی‌هاپ"
 
 msgid "Name"
 msgstr "نام"
+
+msgid "Never"
+msgstr "هیچ وقت"
 
 msgid "New list"
 msgstr "فهرست جدید"
@@ -239,8 +269,6 @@ msgstr "گذرواژه"
 msgid "Port"
 msgstr "پورت"
 
-#. This refers to the quantum resistance setting in the WireGuard settings view.
-#. This is displayed when the feature is on.
 msgid "Quantum resistance"
 msgstr "مقاومت کوانتومی"
 
@@ -254,6 +282,10 @@ msgstr "خروج"
 msgid "Reconnect"
 msgstr "اتصال دوباره"
 
+#. Button label in confirmation dialog that confirms a remove action.
+msgid "Remove"
+msgstr "حذف"
+
 msgid "Remove from list"
 msgstr "حذف از لیست"
 
@@ -263,15 +295,20 @@ msgstr "ضروری"
 msgid "Save"
 msgstr "ذخیره"
 
+msgid "Search entry location or server"
+msgstr "جستجوی موقعیت ورودی یا سرور"
+
+msgid "Search exit location or server"
+msgstr "جستجوی موقعیت خروجی یا سرور"
+
 msgid "Search for..."
 msgstr "جست‌وجو برای..."
 
-#. Placeholder text for search field in select location view
-msgid "Search locations or servers"
-msgstr "جستجوی موقعیت‌ها یا سرورها"
-
 msgid "SECURE CONNECTION"
 msgstr "اتصال امن"
+
+msgid "Selected"
+msgstr ""
 
 #. Text for button that sets a location as entry relay.
 msgid "Set as entry"
@@ -299,6 +336,9 @@ msgstr "جست‌وجوی دیگری امتحان کنید."
 msgid "Type"
 msgstr "نوع"
 
+msgid "Unblock"
+msgstr "رفع انسداد"
+
 msgid "UNSECURED CONNECTION"
 msgstr "اتصال ناامن"
 
@@ -307,6 +347,20 @@ msgstr "استفاده"
 
 msgid "Username"
 msgstr "نام کاربری"
+
+msgid "When needed"
+msgstr "در صورت نیاز"
+
+msgid "Your device"
+msgstr "دستگاه شما"
+
+#. Accessibility label for carousel slides.
+#. Available placeholders:
+#. %(index)s - Will be replaced with the active slide number.
+#. %(total)s - Will be replaced with the total number of slides.
+msgctxt "accessibility"
+msgid "%(index)s of %(total)s"
+msgstr "%(index)s از %(total)s"
 
 #. Text for screen readers to describe the LWO settings navigation button.
 #. Available placeholders:
@@ -325,6 +379,11 @@ msgstr "‏%(title)s، نما بارگیری شد"
 msgctxt "accessibility"
 msgid "%(wireguard)s port settings"
 msgstr "تنظیمات پورت ‏%(wireguard)s"
+
+#. Accessibility description for the list of active filters.
+msgctxt "accessibility"
+msgid "Active filters"
+msgstr "فیلترهای فعال"
 
 #. This is an accessibility label for a button that adds a location to a custom list.
 #. Available placeholders:
@@ -345,10 +404,24 @@ msgctxt "accessibility"
 msgid "Add a new custom list"
 msgstr "یک لیست سفارشی جدید اضافه کنید"
 
-#. Accessibility description for button clearing the ownership filter.
+#. Accessibility label for link to anti-censorship settings.
 msgctxt "accessibility"
-msgid "Clear ownership filter"
-msgstr "فیلتر مالکیت را پاک کنید"
+msgid "Anti-censorship settings"
+msgstr "تنظیمات ضد سانسور"
+
+#. Accessible explanation for the symbol indicating automatic multihop.
+msgctxt "accessibility"
+msgid "Automatic"
+msgstr "خودکار"
+
+#. Accessible explanation for the symbol indicating automatic multihop.
+msgctxt "accessibility"
+msgid "Automatic multihop"
+msgstr "چندگامیِ (multihop) خودکار"
+
+msgctxt "accessibility"
+msgid "Clear search"
+msgstr "پاک کردن جستجو"
 
 msgctxt "accessibility"
 msgid "Close notification"
@@ -358,17 +431,54 @@ msgctxt "accessibility"
 msgid "Collapse %(location)s"
 msgstr "پنهان کردن ‏%(location)s"
 
-#. Accessibility label for a button that connects to a location.
+#. Label provided to accessibility tools such as screenreaders to inform the user
+#. that they can click the button to configure filters for the entry location.
+msgctxt "accessibility"
+msgid "Configure filters for entry location"
+msgstr "تنظیم فیلترها برای موقعیت ورود"
+
+#. Label provided to accessibility tools such as screenreaders to inform the user
+#. that they can click the button to configure filters for the exit location.
+msgctxt "accessibility"
+msgid "Configure filters for exit location"
+msgstr "تنظیم فیلترها برای موقعیت خروج"
+
+#. Accessibility label for button that connects and sets an exit location.
+#. Available placeholders:
+#. %(location)s - The name of the location that will be connected to when the button is clicked.
+msgctxt "accessibility"
+msgid "Connect and use %(location)s as exit"
+msgstr "اتصال و استفاده از %(location)s به عنوان خروجی"
+
+#. Accessibility label for button that connects to a location.
 #. Available placeholders:
 #. %(location)s - The name of the location that will be connected to when the button is clicked.
 msgctxt "accessibility"
 msgid "Connect to %(location)s"
 msgstr "اتصال به %(location)s"
 
+#. Accessibility label for button that connects to a location and uses an automatic entry.
+#. Available placeholders:
+#. %(location)s - The name of the location that will be connected to when the button is clicked.
+msgctxt "accessibility"
+msgid "Connect to %(location)s, will connect via an automatic entry"
+msgstr "اتصال به %(location)s، اتصال از طریق ورود خودکار انجام خواهد شد"
+
+#. Provided to accessibility tools such as screenreaders to describe a button
+#. which copies the account number to the clipboard.
+msgctxt "accessibility"
+msgid "Copy account number"
+msgstr "کپی کردن شمارهٔ حساب"
+
 #. Accessibility label for a carousel that explains the DAITA feature to the user.
 msgctxt "accessibility"
 msgid "DAITA information carousel"
 msgstr "گردونهٔ اطلاعات DAITA"
+
+#. Accessibility label for link to DAITA settings.
+msgctxt "accessibility"
+msgid "DAITA settings"
+msgstr "تنظیمات DAITA"
 
 #. Accessibility label for button to delete a custom list.
 #. The placeholder is replaced with the name of the custom list.
@@ -382,9 +492,22 @@ msgctxt "accessibility"
 msgid "Edit custom list %(listName)s"
 msgstr "ویرایش لیست سفارشی %(listName)s"
 
+#. Label provided to accessibility tools such as screenreaders to inform the user
+#. that entry location filters are disabled due to the use of the Automatic entry location.
+msgctxt "accessibility"
+msgid "Entry location filters are overridden due to use of Automatic entry location"
+msgstr "فیلترهای محل ورود، به دلیل استفاده از گزینه «محل ورود خودکار»، نادیده گرفته می‌شوند"
+
 msgctxt "accessibility"
 msgid "Expand %(location)s"
 msgstr "باز کردن ‏%(location)s"
+
+#. This is used by screenreaders to communicate the "x" button next to a saved account number.
+#. Available placeholders:
+#. %(accountNumber)s - the account number to the left of the button
+msgctxt "accessibility"
+msgid "Forget account number %(accountNumber)s"
+msgstr "فراموش کردن شمارهٔ حساب ‏%(accountNumber)s"
 
 #. Accessibility label for link to VPN settings where
 #. the user can change WireGuard port.
@@ -406,6 +529,42 @@ msgctxt "accessibility"
 msgid "Go to slide %(index)s"
 msgstr "برو به اسلاید %(index)s"
 
+#. Provided to accessibility tools such as screenreaders to describe
+#. the button which obscures the account number.
+msgctxt "accessibility"
+msgid "Hide account number"
+msgstr "پنهان کردن شمارهٔ حساب"
+
+#. Accessibility label for illustration of multihop entry set to automatic.
+msgctxt "accessibility"
+msgid "Illustration showing multihop entry set to automatic"
+msgstr "تصویری که ورودی مالتی‌هاپ را روی حالت خودکار نشان می‌دهد"
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "accessibility"
+msgid "Illustration showing separate filters for entry and exit locations"
+msgstr "تصویری که فیلترهای جداگانه برای موقعیت‌های ورود و خروج را نشان می‌دهد"
+
+#. Alt text for an illustration showing traffic when using multihop.
+msgctxt "accessibility"
+msgid "Illustration showing traffic when using multihop"
+msgstr "تصویری که ترافیک را هنگام استفاده از مالتی‌هاپ نشان می‌دهد"
+
+#. Alt text for an illustration showing traffic when using multihop with the "Always" mode enabled.
+msgctxt "accessibility"
+msgid "Illustration showing traffic when using multihop with the \"Always\" mode enabled"
+msgstr "تصویری که ترافیک شبکه را هنگام استفاده از قابلیت اتصال مالتی‌هاپ، با فعال بودن حالت «همیشه»، نشان می‌دهد"
+
+#. Alt text for an illustration showing traffic when using multihop with the "When needed" mode enabled.
+msgctxt "accessibility"
+msgid "Illustration showing traffic when using multihop with the \"When needed\" mode enabled"
+msgstr "تصویری که ترافیک شبکه را هنگام استفاده از اتصال مالتی‌هاپ، با فعال بودن حالت «در صورت نیاز»، نشان می‌دهد"
+
+#. Alt text for an illustration showing traffic without using multihop.
+msgctxt "accessibility"
+msgid "Illustration showing traffic without using multihop"
+msgstr "تصویری که ترافیک را بدون استفاده از مالتی‌هاپ نشان می‌دهد"
+
 #. Alt text for an illustration showing VPN traffic with DAITA.
 msgctxt "accessibility"
 msgid "Illustration showing VPN traffic with DAITA enabled"
@@ -416,9 +575,26 @@ msgctxt "accessibility"
 msgid "Illustration showing VPN traffic without DAITA"
 msgstr "تصویری که ترافیک VPN را بدون DAITA نشان می‌دهد"
 
+#. This is used by screenreaders to communicate the login button.
+msgctxt "accessibility"
+msgid "Login"
+msgstr "ورود"
+
+#. This is used by screenreaders to communicate logging in with a saved account number.
+#. Available placeholders:
+#. %(accountNumber)s - the saved account number
+msgctxt "accessibility"
+msgid "Login with account number %(accountNumber)s"
+msgstr "با شمارهٔ حساب ‏%(accountNumber)s وارد شوید"
+
 msgctxt "accessibility"
 msgid "More information"
 msgstr "اطلاعات بیشتر"
+
+#. Accessibility label for a carousel that explains the multihop feature to the user.
+msgctxt "accessibility"
+msgid "Multihop information carousel"
+msgstr "گردونهٔ اطلاعات اتصال مالتی‌هاپ"
 
 #. Accessibility label for link to go to download page.
 msgctxt "accessibility"
@@ -467,6 +643,10 @@ msgctxt "accessibility"
 msgid "Previous slide"
 msgstr "اسلاید قبل"
 
+msgctxt "accessibility"
+msgid "Read more about the automatic entry location"
+msgstr "درباره موقعیت ورود خودکار بیشتر بخوانید"
+
 #. Accessibility label for button to remove a location from a custom list.
 #. The first placeholder is replaced with the name of the location.
 #. The second placeholder is replaced with the name of the custom list.
@@ -474,9 +654,39 @@ msgctxt "accessibility"
 msgid "Remove %(location)s from %(customList)s"
 msgstr "%(location)s را از %(customList)s حذف کنید"
 
+#. Button action description provided to accessibility tools such as screen
+#. readers.
+#. Available placeholders:
+#. %(deviceName)s - The device name to remove.
+msgctxt "accessibility"
+msgid "Remove device named %(deviceName)s"
+msgstr "حذف دستگاه با نام ‏%(deviceName)s"
+
 msgctxt "accessibility"
 msgid "Remove item"
 msgstr "حذف مورد"
+
+#. Accessibility description for button removing the ownership filter.
+msgctxt "accessibility"
+msgid "Remove ownership filter"
+msgstr "حذف فیلتر مالکیت"
+
+#. Accessibility description for button to remove the ownership filter
+#. when the filter is currently not active.
+msgctxt "accessibility"
+msgid "Remove ownership filter (inactive)"
+msgstr "حذف فیلتر مالکیت (غیرفعال)"
+
+#. Accessibility description for button removing the providers filter.
+msgctxt "accessibility"
+msgid "Remove providers filter"
+msgstr "حذف فیلتر ارائه‌کنندگان"
+
+#. Accessibility description for button to remove the providers filter
+#. when the filter is currently not active.
+msgctxt "accessibility"
+msgid "Remove providers filter (inactive)"
+msgstr "حذف فیلتر ارائه‌کنندگان (غیرفعال)"
 
 msgctxt "accessibility"
 msgid "Select location. Current location is %(location)s"
@@ -486,13 +696,61 @@ msgctxt "accessibility"
 msgid "Shadowsocks settings"
 msgstr "تنظیمات Shadowsocks"
 
+#. Provided to accessibility tools such as screenreaders to describe
+#. the button which unobscures the account number.
+msgctxt "accessibility"
+msgid "Show account number"
+msgstr "نمایش شمارهٔ حساب"
+
 msgctxt "accessibility"
 msgid "UDP-over-TCP settings"
 msgstr "تنظیمات ‏‏UDP روی TCP"
 
+#. Accessibility label for button that sets an entry location.
+#. Available placeholders:
+#. %(location)s - The name of the location that will be connected to when the button is clicked.
+msgctxt "accessibility"
+msgid "Use %(location)s as entry"
+msgstr "از %(location)s به عنوان ورودی استفاده کنید"
+
+msgctxt "accessibility"
+msgid "Use automatic entry location"
+msgstr "از موقعیت ورود خودکار استفاده کنید"
+
 msgctxt "accessibility"
 msgid "Use the right arrow key to focus the settings button."
 msgstr "برای فوکوس کردن روی دکمهٔ تنظیمات، کلید فلش راست را فشار دهید."
+
+#. Title label in navigation bar
+msgctxt "account-view"
+msgid "Account"
+msgstr "حساب"
+
+msgctxt "account-view"
+msgid "Account number"
+msgstr "شماره حساب"
+
+msgctxt "account-view"
+msgid "Currently unavailable"
+msgstr "در حال حاضر در دسترس نیست"
+
+#. Button label for logging out.
+msgctxt "account-view"
+msgid "Log out"
+msgstr "خروج از حساب کاربری"
+
+#. Link text in the account view to navigate to the manage devices view.
+msgctxt "account-view"
+msgid "Manage devices"
+msgstr "مدیریت دستگاه‌ها"
+
+msgctxt "account-view"
+msgid "OUT OF TIME"
+msgstr "زمان به پایان رسیده است"
+
+msgctxt "account-view"
+msgid "Paid until"
+msgstr "پرداخت شده تا"
 
 #. Page title for anti censorship settings view
 msgctxt "anti-censorship-view"
@@ -742,6 +1000,11 @@ msgctxt "app-info-view"
 msgid "Enable to get notified when new beta versions of the app are released."
 msgstr "فعال کنید تا هنگام انتشار نسخه‌های بتای جدید اپلیکیشن، به شما اطلاع داده شود."
 
+#. Label for migrated settings list item.
+msgctxt "app-info-view"
+msgid "Migrated settings"
+msgstr "تنظیمات منتقل‌شده"
+
 msgctxt "app-info-view"
 msgid "This option is unavailable while using a beta version."
 msgstr "این گزینه هنگام استفاده از نسخهٔ بتا در دسترس نیست."
@@ -934,6 +1197,22 @@ msgctxt "app-upgrade-view"
 msgid "You are using the latest version"
 msgstr "شما از آخرین نسخه استفاده می‌کنید"
 
+msgctxt "auth-failure"
+msgid "Blocking internet: account is out of time"
+msgstr "مسدود کردن اینترنت: زمان حساب به پایان رسیده است"
+
+msgctxt "auth-failure"
+msgid "Too many simultaneous connections on this account. Disconnect another device or try connecting again shortly."
+msgstr "اتصالات هم‌زمان این حساب بیش از حد مجاز است. یکی از دستگاه‌ها را قطع نمایید یا کمی بعد دوباره تلاش کنید."
+
+msgctxt "auth-failure"
+msgid "Unable to authenticate account. Please send a problem report."
+msgstr "نمی‌توان حساب را احراز هویت کرد. لطفاً یک گزارش مشکل ارسال کنید."
+
+msgctxt "auth-failure"
+msgid "You are logged in with an invalid account number. Please log out and try another one."
+msgstr "شما با یک شماره‌حساب نامعتبر وارد شده‌اید. لطفاً خارج شوید و شمارهٔ دیگری را امتحان نمایید."
+
 #. Text displayed when there are no updates for this platform in the app version
 msgctxt "changelog-view"
 msgid "No updates or changes were made in this release for this platform."
@@ -958,15 +1237,89 @@ msgctxt "connect-view"
 msgid "Active features"
 msgstr "ویژگی‌های فعال"
 
-#. This is used as a feature indicator to show that multihop is used
-#. to enable the connection.
 msgctxt "connect-view"
-msgid "Automatic multihop"
-msgstr "چندگامیِ (multihop) خودکار"
+msgid "Congrats!"
+msgstr "تبریک!"
 
 msgctxt "connect-view"
 msgid "Connection details"
 msgstr "جزئیات اتصال"
+
+#. Button label for disconnecting from the VPN.
+msgctxt "connect-view"
+msgid "Disconnect"
+msgstr "قطع اتصال"
+
+msgctxt "connect-view"
+msgid "Either buy credit on our website or redeem a voucher."
+msgstr "یا از وب‌سایت ما اعتبار بخرید یا یک ووچر را فعال کنید."
+
+msgctxt "connect-view"
+msgid "Enter voucher code"
+msgstr "کد ووچر را وارد کنید"
+
+msgctxt "connect-view"
+msgid "Go ahead and start using the app to begin reclaiming your online privacy."
+msgstr "شروع کنید و از اپلیکیشن استفاده نمایید تا بازپس‌گیری حریم خصوصی آنلاین خود را آغاز کنید."
+
+msgctxt "connect-view"
+msgid "Here’s your account number. Save it!"
+msgstr "این هم شمارهٔ حساب شما. آن را ذخیره کنید!"
+
+#. Button label for opening privacy information link.
+msgctxt "connect-view"
+msgid "Learn about privacy"
+msgstr "دربارهٔ حریم خصوصی بیشتر بدانید"
+
+msgctxt "connect-view"
+msgid "Out of time"
+msgstr "زمان به پایان رسیده است"
+
+#. Button label for navigating to the voucher redemption view.
+msgctxt "connect-view"
+msgid "Redeem voucher"
+msgstr "فعال‌سازی ووچر"
+
+msgctxt "connect-view"
+msgid "Remember, turning it off will allow network traffic while the VPN is disconnected until you turn it back on under Advanced settings."
+msgstr "به یاد داشته باشید: اگر این گزینه را خاموش کنید، تا زمانی که دوباره آن را در تنظیمات پیشرفته روشن نکنید، هنگام قطع بودن VPN ترافیک شبکه اجازهٔ عبور خواهد داشت."
+
+#. Button label for starting the app.
+msgctxt "connect-view"
+msgid "Start using the app"
+msgstr "شروع استفاده از اپلیکیشن"
+
+msgctxt "connect-view"
+msgid "Time was successfully added"
+msgstr "زمان با موفقیت اضافه شد"
+
+msgctxt "connect-view"
+msgid "To add more, you will need to disconnect and access the Internet with an unsecure connection."
+msgstr "برای افزودن زمان بیشتر، باید اتصال را قطع کنید و با یک اتصالِ غیرامن به اینترنت دسترسی داشته باشید."
+
+msgctxt "connect-view"
+msgid "To continue your journey as a privacy ninja, visit our website to pick up other privacy-friendly habits and tools."
+msgstr "برای ادامهٔ مسیرتان به‌عنوان یک نینجای حریم خصوصی، به وب‌سایت ما سر بزنید و با عادت‌ها و ابزارهای سازگار با حریم خصوصی بیشتر آشنا شوید."
+
+msgctxt "connect-view"
+msgid "To start using the app, you first need to add time to your account."
+msgstr "برای شروع استفاده از اپلیکیشن، ابتدا باید به حساب خود زمان اضافه کنید."
+
+msgctxt "connect-view"
+msgid "Voucher was successfully redeemed"
+msgstr "ووچر با موفقیت فعال شد"
+
+msgctxt "connect-view"
+msgid "You have no more VPN time left on this account."
+msgstr "شما هیچگونه زمان VPN باقیمانده دیگری در این حساب ندارید."
+
+msgctxt "connect-view"
+msgid "You need to disable \"Lockdown mode\" in order to access the Internet to add time."
+msgstr "برای افزودن زمان، باید «حالت قفل» را غیرفعال کنید تا بتوانید به اینترنت دسترسی داشته باشید."
+
+msgctxt "connect-view"
+msgid "You’re all set!"
+msgstr "همه‌چیز آماده است!"
 
 #. The hostname line displayed below the country on the main screen
 #. Available placeholders:
@@ -1063,6 +1416,126 @@ msgctxt "custom-list-feature"
 msgid "Relay"
 msgstr "رله"
 
+#. Button for continuing login process.
+msgctxt "device-management"
+msgid "Continue with login"
+msgstr "ادامه با ورود"
+
+#. Label informing the user when a device was created.
+#. Available placeholders:
+#. %(createdDate)s - The creation date of the device.
+msgctxt "device-management"
+msgid "Created: %(createdDate)s"
+msgstr "ایجاد شده: %(createdDate)s"
+
+#. Label indicating that this device is the current device.
+msgctxt "device-management"
+msgid "Current device"
+msgstr "دستگاه فعلی"
+
+msgctxt "device-management"
+msgid "Device is inactive"
+msgstr "دستگاه غیرفعال است"
+
+msgctxt "device-management"
+msgid "Device name"
+msgstr "نام دستگاه"
+
+#. A label that will display the newly created device name to inform the user
+#. about it.
+#. Available placeholders:
+#. %(deviceName)s - The name of the current device
+msgctxt "device-management"
+msgid "Device name: %(deviceName)s"
+msgstr "نام دستگاه: %(deviceName)s"
+
+msgctxt "device-management"
+msgid "Failed to remove device"
+msgstr "حذف دستگاه ناموفق بود"
+
+#. Button label for navigating to login.
+msgctxt "device-management"
+msgid "Go to login"
+msgstr "رفتن به صفحهٔ ورود"
+
+msgctxt "device-management"
+msgid "Going to login will unblock the Internet on this device."
+msgstr "با رفتن به صفحهٔ ورود، اینترنت روی این دستگاه باز خواهد شد."
+
+msgctxt "device-management"
+msgid "If you log out, the device and the device name is removed. When you log back in again, the device will get a new name."
+msgstr "اگر خارج شوید، دستگاه و نام آن حذف می‌شوند. وقتی دوباره وارد شوید، دستگاه نام جدیدی خواهد گرفت."
+
+#. Title label in navigation bar for the manage devices view.
+#. Title text in the manage devices view
+msgctxt "device-management"
+msgid "Manage devices"
+msgstr "مدیریت دستگاه‌ها"
+
+msgctxt "device-management"
+msgid "Please log out of at least one by removing it from the list below. You can find the corresponding device name under the device’s Account settings."
+msgstr "لطفاً حداقل یکی از دستگاه‌ها را با حذف آن از فهرست زیر خارج کنید. نام دستگاه مربوطه را می‌توانید در تنظیمات حساب همان دستگاه پیدا کنید."
+
+#. Button label for confirming removing a device.
+msgctxt "device-management"
+msgid "Remove"
+msgstr "حذف"
+
+#. Text displayed above button which logs out another device.
+#. The text enclosed in "<b></b>" will appear bold.
+#. Available placeholders:
+#. %(deviceName)s - The name of the device to log out.
+msgctxt "device-management"
+msgid "Remove <em>%(deviceName)s?</em>"
+msgstr "حذف <em>%(deviceName)s؟</em>"
+
+#. Page title informing user that enough devices has been removed to continue
+#. login process.
+msgctxt "device-management"
+msgid "Super!"
+msgstr "عالی!"
+
+msgctxt "device-management"
+msgid "The device will be removed from the list and logged out."
+msgstr "دستگاه از فهرست حذف شده و خارج خواهد شد."
+
+msgctxt "device-management"
+msgid "This is the name assigned to the device. Each device logged in on a Mullvad account gets a unique name that helps you identify it when you manage your devices in the app or on the website."
+msgstr "این نام به دستگاه اختصاص داده شده است. هر دستگاهی که وارد حساب Mullvad می‌شود، یک نام منحصر‌به‌فرد دریافت می‌کند تا هنگام مدیریت دستگاه‌ها در اپلیکیشن یا وب‌سایت، بتوانید آن را شناسایی کنید."
+
+msgctxt "device-management"
+msgid "Time left: %(timeLeft)s"
+msgstr "زمان باقی‌مانده: %(timeLeft)s"
+
+#. Page title informing user that the login failed due to too many registered
+#. devices on account.
+msgctxt "device-management"
+msgid "Too many devices"
+msgstr "تعداد دستگاه‌ها بیش از حد مجاز است"
+
+#. Button text to retry fetching devices.
+msgctxt "device-management"
+msgid "Try again"
+msgstr "دوباره تلاش کنید"
+
+#. Subtitle text in the manage devices view, explaining
+#. devices and what they can do in the manage devices view.
+msgctxt "device-management"
+msgid "View and manage all your logged in devices. You can have up to 5 devices on one account at a time. Each device gets a name when logged in to help you tell them apart easily."
+msgstr "تمام دستگاه‌های وارد شده به حساب خود را مشاهده و مدیریت کنید. شما می‌توانید هم‌زمان حداکثر 5 دستگاه در یک حساب داشته باشید. هر دستگاه هنگام ورود یک نام دریافت می‌کند تا بتوانید به‌راحتی آن‌ها را از هم تشخیص دهید."
+
+msgctxt "device-management"
+msgid "You can have up to 5 devices logged in on one Mullvad account."
+msgstr "شما می‌توانید حداکثر 5 دستگاه را هم‌زمان در یک حساب Mullvad وارد کنید."
+
+msgctxt "device-management"
+msgid "You can now continue logging in on this device."
+msgstr "اکنون می‌توانید ورود به این دستگاه را ادامه دهید."
+
+msgctxt "device-management"
+msgid "You have removed this device. To connect again, you will need to log back in."
+msgstr "شما این دستگاه را حذف کرده‌اید. برای اتصال دوباره، باید مجدداً وارد شوید."
+
 #. The message displayed to the user in case of critical error in the GUI
 #. Available placeholders:
 #. %(email)s - support email
@@ -1070,14 +1543,24 @@ msgctxt "error-boundary-view"
 msgid "Something went wrong. Please contact us at %(email)s"
 msgstr "مشکلی پیش آمد. لطفاً با ما از طریق %(email)s تماس بگیرید"
 
-#. Title label in navigation bar
+#. Title label in navigation bar for entry location filters
 msgctxt "filter-nav"
-msgid "Filter"
-msgstr "فیلتر"
+msgid "Entry filter"
+msgstr "فیلتر ورودی"
+
+#. Title label in navigation bar for exit location filters
+msgctxt "filter-nav"
+msgid "Exit filter"
+msgstr "فیلتر خروجی"
 
 msgctxt "filter-view"
 msgid "All providers"
 msgstr "تمام ارائه‌دهندگان"
+
+#. Info text describing that filters are not applied when an automatic location is used.
+msgctxt "filter-view"
+msgid "Filters are overridden when using an automatic location"
+msgstr "هنگام استفاده از موقعیت مکانی خودکار، فیلترها نادیده گرفته می‌شوند"
 
 msgctxt "filter-view"
 msgid "Mullvad owned only"
@@ -1103,6 +1586,10 @@ msgctxt "filter-view"
 msgid "Rented only"
 msgstr "فقط اجاره‌ای"
 
+msgctxt "in-app-notifications"
+msgid "%(duration)s. Buy more credit."
+msgstr "%(duration)s. اعتبار بیشتری بخرید."
+
 #. Notification subtitle when the app upgrade is ready to install.
 #. Available placeholders:
 #. - %(suggestedUpgradeVersion)s: Upgrade version to be installed.
@@ -1110,9 +1597,16 @@ msgctxt "in-app-notifications"
 msgid "%(suggestedUpgradeVersion)s is ready to be installed."
 msgstr "نسخهٔ %(suggestedUpgradeVersion)s آمادهٔ نصب است."
 
+#. Message shown in the in-app notification when Lockdown mode is enabled and the internet is blocked.
+#. Available placeholders:
+#. %(lockdownModeSettingName)s - The name of the Lockdown mode setting
 msgctxt "in-app-notifications"
-msgid "<a>%(lockdownModeSettingName)s</a> is enabled. Please click “Connect“ or disable “%(lockdownModeSettingName)s“ to unblock internet."
-msgstr "<a>%(lockdownModeSettingName)s</a> فعال است. لطفاً برای رفع مسدودیت اینترنت، روی «اتصال» کلیک نمایید یا «%(lockdownModeSettingName)s» را غیرفعال کنید."
+msgid "<a>%(lockdownModeSettingName)s</a> is enabled. Connect to a location or disable %(lockdownModeSettingName)s to unblock the internet. Apps excluded with split tunneling might not work properly in this mode."
+msgstr "<a>%(lockdownModeSettingName)s</a> فعال است. برای رفع مسدودیت اینترنت، به یک موقعیت مکانی متصل شوید یا گزینه %(lockdownModeSettingName)s را غیرفعال کنید. برنامه‌هایی که با استفاده از قابلیت تونل‌زنی تفکیکی از اتصال VPN مستثنا شده‌اند، ممکن است در این حالت به‌درستی کار نکنند."
+
+msgctxt "in-app-notifications"
+msgid "ACCOUNT CREDIT EXPIRES SOON"
+msgstr "اعتبار حساب به‌زودی منقضی می‌شود"
 
 msgctxt "in-app-notifications"
 msgid "APP IS OUT OF SYNC"
@@ -1130,6 +1624,10 @@ msgstr "مسدود کردن اینترنت"
 msgctxt "in-app-notifications"
 msgid "Click here to install update."
 msgstr "برای نصب به‌روزرسانی، اینجا کلیک کنید."
+
+msgctxt "in-app-notifications"
+msgid "Click here to read more"
+msgstr "برای خواندن ادامه مطلب اینجا کلیک کنید"
 
 #. Notification subtitle when the installer failed.
 msgctxt "in-app-notifications"
@@ -1198,6 +1696,10 @@ msgid "NETWORK TRAFFIC MIGHT BE LEAKING"
 msgstr "ممکن است ترافیک شبکه در حال نشت باشد"
 
 msgctxt "in-app-notifications"
+msgid "NEW DEVICE CREATED"
+msgstr "دستگاه جدید ایجاد شد"
+
+msgctxt "in-app-notifications"
 msgid "NEW VERSION INSTALLED"
 msgstr "نسخهٔ جدید نصب شد"
 
@@ -1209,6 +1711,10 @@ msgstr "لطفاً اپلیکیشن را ببندید و دوباره باز ک�
 msgctxt "in-app-notifications"
 msgid "READY TO INSTALL UPDATE"
 msgstr "آماده نصب به‌روزرسانی"
+
+msgctxt "in-app-notifications"
+msgid "RESOLVE CONNECTION ISSUES"
+msgstr ""
 
 #. Accessibility label for the button to retry download of the installer.
 msgctxt "in-app-notifications"
@@ -1224,6 +1730,18 @@ msgstr "نصب را دوباره امتحان کنید"
 msgctxt "in-app-notifications"
 msgid "Send problem report"
 msgstr "ارسال گزارش مشکل"
+
+msgctxt "in-app-notifications"
+msgid "SETTINGS MIGRATED"
+msgstr ""
+
+msgctxt "in-app-notifications"
+msgid "Some of your settings have been migrated, please review the changes and resolve any issues."
+msgstr "بعضی از تنظیمات شما منتقل شده‌اند؛ لطفاً تغییرات را بررسی کرده و هرگونه مشکلی را برطرف کنید."
+
+msgctxt "in-app-notifications"
+msgid "Some of your settings have been migrated, please review the changes."
+msgstr "بعضی از تنظیمات شما منتقل شده‌اند؛ لطفاً تغییرات را بررسی کنید."
 
 #. Notification subtitle when the installer verification failed.
 msgctxt "in-app-notifications"
@@ -1246,6 +1764,13 @@ msgstr "نصب‌کننده با موفقیت اجرا نشد."
 msgctxt "in-app-notifications"
 msgid "The selected %(wireGuard)s port is not supported, please <a>change it under VPN settings.</a>"
 msgstr "پورت انتخاب‌شدهٔ %(wireGuard)s پشتیبانی نمی‌شود، لطفاً <a>آن را در تنظیمات VPN تغییر دهید.</a>"
+
+#. Notification text when a new device has been created.
+#. Available placeholders:
+#. - %(deviceName)s: Name of created device.
+msgctxt "in-app-notifications"
+msgid "This device is now named <em>%(deviceName)s</em>. See more under <a>Manage devices</a> in Account."
+msgstr "این دستگاه اکنون با نام <em>%(deviceName)s</em> شناخته می‌شود. جزئیات بیشتر را در <a>مدیریت دستگاه‌ها</a> در حساب خود مشاهده کنید."
 
 #. The in-app banner displayed to the user when the app beta update is
 #. available.
@@ -1282,6 +1807,28 @@ msgstr "تأیید کامل شد! در حال اجرای نصب‌کننده..."
 msgctxt "in-app-notifications"
 msgid "VERIFICATION FAILED"
 msgstr "تأیید ناموفق بود"
+
+#. Third paragraph of description text in kill switch view.
+#. Available placeholders:
+#. %(killSwitchSettingName)s - The name of the Kill switch setting
+#. %(lockdownModeSettingName)s - The name of the Lockdown mode setting
+msgctxt "kill-switch-view"
+msgid "The %(killSwitchSettingName)s doesn’t protect you if you manually disconnect or quit the app. If that’s something you want, you can enable %(lockdownModeSettingName)s."
+msgstr "اگر خودتان اتصال را قطع کنید یا از برنامه خارج شوید، %(killSwitchSettingName)s از شما محافظت نمی‌کند. برای محافظت در این حالت هم می‌توانید %(lockdownModeSettingName)s را فعال کنید."
+
+#. Second paragraph of description text in kill switch view.
+#. Available placeholders:
+#. %(killSwitchSettingName)s - The name of the Kill switch setting
+msgctxt "kill-switch-view"
+msgid "The %(killSwitchSettingName)s is a core part of the app’s leak prevention, and can’t be disabled."
+msgstr "قابلیت %(killSwitchSettingName)s بخش اصلی سیستم جلوگیری از نشت اطلاعات در این برنامه است، و امکان غیرفعال کردن آن وجود ندارد."
+
+#. First paragraph of description text in kill switch view.
+#. Available placeholders:
+#. %(killSwitchSettingName)s - The name of the Kill switch setting
+msgctxt "kill-switch-view"
+msgid "The %(killSwitchSettingName)s is active while you’re connected to the VPN. It automatically blocks all network traffic if your network, internet connection or the VPN tunnel stops working. Once your connection is restored, the app will unblock your traffic."
+msgstr "قابلیت %(killSwitchSettingName)s هنگام اتصال شما به VPN فعال است. اگر شبکه، اتصال اینترنت یا تونل VPN از کار بیفتد، این قابلیت به‌طور خودکار تمام ترافیک شبکه را مسدود می‌کند. به‌محض اینکه اتصال شما دوباره برقرار شود، برنامه محدودیت ترافیک را برطرف خواهد کرد."
 
 #. Status text app is trying to connect to the system service.
 msgctxt "launch-view"
@@ -1379,6 +1926,135 @@ msgctxt "locations-feature"
 msgid "Exit"
 msgstr "خروج"
 
+msgctxt "locations-feature"
+msgid "You currently have entry filters applied. Switching to “When needed”, the app will ignore filter settings for the entry server that is being automatically selected."
+msgstr "در حال حاضر، فیلترهای موقعیت ورود برای شما فعال هستند. با تغییر حالت به «در صورت نیاز»، برنامه تنظیمات فیلترها را برای سرور ورودی که به‌صورت خودکار انتخاب می‌شود، نادیده می‌گیرد."
+
+#. This is a warning message shown when the app is blocking the users
+#. internet connection while logged out.
+#. Available placeholder:
+#. %(lockdownModeSettingName)s - The translation of "Lockdown mode"
+msgctxt "login-view"
+msgid "<b>%(lockdownModeSettingName)s</b> is enabled. Disable it to unblock your connection."
+msgstr "<b>%(lockdownModeSettingName)s</b> فعال است. برای باز کردن اتصال، آن را غیرفعال کنید."
+
+msgctxt "login-view"
+msgid "Account created"
+msgstr "حساب ایجاد شد"
+
+msgctxt "login-view"
+msgid "Checking account number"
+msgstr "در حال بررسی شمارهٔ حساب"
+
+#. Text in button that allows user to create a new account.
+msgctxt "login-view"
+msgid "Create a new account"
+msgstr "ایجاد یک حساب جدید"
+
+#. Button which confirms the action to create a new account.
+msgctxt "login-view"
+msgid "Create new account"
+msgstr "ایجاد حساب جدید"
+
+msgctxt "login-view"
+msgid "Creating account..."
+msgstr "در حال ایجاد حساب..."
+
+#. Text that asks the user if they really want to create a new account.
+msgctxt "login-view"
+msgid "Do you want to create a new account?"
+msgstr "می‌خواهید یک حساب جدید ایجاد کنید؟"
+
+#. Text that asks the user if they really want to remove the saved account.
+msgctxt "login-view"
+msgid "Do you want to remove the saved account number?"
+msgstr "می‌خواهید شمارهٔ حساب ذخیره‌شده را حذف کنید؟"
+
+msgctxt "login-view"
+msgid "Enter your account number"
+msgstr "شمارهٔ حساب خود را وارد کنید"
+
+msgctxt "login-view"
+msgid "Error"
+msgstr "خطا"
+
+msgctxt "login-view"
+msgid "Failed to create account"
+msgstr "ایجاد حساب موفقیت‌آمیز نبود"
+
+msgctxt "login-view"
+msgid "Finishing upgrade."
+msgstr "در حال تکمیل ارتقا."
+
+#. Error message shown above login input when trying to login with a
+#. non-existent account number.
+msgctxt "login-view"
+msgid "Invalid account number"
+msgstr "شمارهٔ حساب نامعتبر است"
+
+msgctxt "login-view"
+msgid "Logged in"
+msgstr "وارد شده‌اید"
+
+msgctxt "login-view"
+msgid "Logging in..."
+msgstr "در حال ورود..."
+
+#. Label for the login button.
+msgctxt "login-view"
+msgid "Login"
+msgstr "ورود"
+
+msgctxt "login-view"
+msgid "Login failed"
+msgstr "ورود ناموفق بود"
+
+#. Text shown between two horizontal lines above the "create account" button.
+#. In this context it is used to separate the users alternative of logging in
+#. or creating a new account, "Login or Create a new account".
+msgctxt "login-view"
+msgid "Or"
+msgstr "یا"
+
+#. This is a warning message shown when the app is blocking the users
+#. internet connection while logged out.
+msgctxt "login-view"
+msgid "Our kill switch is currently blocking your connection."
+msgstr "کلید قطع‌کننده ما در حال حاضر اتصال شما را مسدود کرده است."
+
+msgctxt "login-view"
+msgid "Please wait"
+msgstr "لطفاً صبر کنید"
+
+#. Text that informs the user about the consequences of clearing the saved
+#. account number.
+msgctxt "login-view"
+msgid "Removing the saved account number from this device cannot be undone."
+msgstr "حذف شمارهٔ حساب ذخیره‌شده از این دستگاه غیرقابل بازگشت است."
+
+#. Error message shown above login input when trying to login to an account
+#. with too many registered devices.
+msgctxt "login-view"
+msgid "Too many devices"
+msgstr "تعداد دستگاه‌ها بیش از حد مجاز است"
+
+msgctxt "login-view"
+msgid "Unknown error"
+msgstr "خطای ناشناخته"
+
+msgctxt "login-view"
+msgid "Upgrading..."
+msgstr "در حال ارتقا..."
+
+msgctxt "login-view"
+msgid "Valid account number"
+msgstr "شمارهٔ حساب معتبر"
+
+#. Text that informs the users about consequences of creating a new account.
+msgctxt "login-view"
+msgid "You already have a saved account number, by creating a new account the saved account number will be removed from this device. This cannot be undone."
+msgstr "شما از قبل یک شمارهٔ حساب ذخیره‌شده دارید. با ایجاد حساب جدید، شمارهٔ حساب ذخیره‌شده از این دستگاه حذف خواهد شد. این عمل قابل بازگشت نیست."
+
 #. The title for the LWO port selector.
 msgctxt "lwo-settings-view"
 msgid "Port"
@@ -1406,10 +2082,171 @@ msgctxt "lwo-settings-view"
 msgid "Valid ranges: %(portRanges)s"
 msgstr "دامنه‌های معتبر: %(portRanges)s"
 
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "\"Direct only\" removed"
+msgstr "«فقط مستقیم» حذف شد"
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Attention: In this mode, filters are ignored for the additional server."
+msgstr "توجه: در این حالت، فیلترها برای سرور اضافی نادیده گرفته می‌شوند."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Attention: With the \"Automatic\" location, filters are ignored for the entry server."
+msgstr "توجه: در موقعیت «خودکار»، تنظیمات فیلتر برای سرور ورودی نادیده گرفته می‌شوند."
+
+#. Label for button that changes the multihop mode to "when needed" in migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Change to \"When needed\""
+msgstr "تغییر به «در صورت نیاز»"
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Filters can now be set separately for entry and exit locations"
+msgstr "اکنون می‌توان فیلترها را به‌صورت جداگانه برای موقعیت‌های ورود و خروج تنظیم کرد"
+
+#. Title for the migrated settings view
+msgctxt "migrated-settings-view"
+msgid "Migrated settings"
+msgstr "تنظیمات منتقل‌شده"
+
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Multihop entry set to \"Automatic\""
+msgstr "ورودی مالتی‌هاپ روی «خودکار» تنظیم شده است"
+
+#. Description of the new multihop mode "Never".
+msgctxt "migrated-settings-view"
+msgid "Multihop is disabled. Your selected location must support all active settings in order to establish a connection."
+msgstr "قابلیت مالتی‌هاپ غیرفعال است. برای برقراری اتصال، موقعیت مکانی انتخابی شما باید از تمامی تنظیمات فعال پشتیبانی کند."
+
+#. Description of the new multihop mode "Always".
+msgctxt "migrated-settings-view"
+msgid "Multihop is enabled. Your connection is routed through an entry server before exiting through the selected location."
+msgstr "قابلیت مالتی‌هاپ فعال است. اتصال شما پیش از خروج از طریق موقعیت مکانی انتخاب‌شده، از یک سرور ورودی عبور داده می‌شود."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Multihop is now split into three modes: When needed, Always, and Never. This gives you more flexibility with your connection preferences."
+msgstr ""
+
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "New multihop modes"
+msgstr "حالت‌های جدید مالتی‌هاپ"
+
+#. Description shown in migration wizard when there are no migrations available.
+msgctxt "migrated-settings-view"
+msgid "No settings migrations are available."
+msgstr "هیچ گزینه‌ای برای انتقال تنظیمات وجود ندارد."
+
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Separate filters"
+msgstr "فیلترهای جداگانه"
+
+#. Label for button that changes the multihop entry server to automatic in migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Set entry to \"Automatic\""
+msgstr "ورودی را روی «خودکار» تنظیم کنید"
+
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Suggested multihop entry"
+msgstr "سرور ورودی پیشنهادی مالتی‌هاپ"
+
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Suggested multihop mode"
+msgstr "حالت پیشنهادی مالتی‌هاپ"
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "The DAITA sub-setting \"Direct only\" has been removed and simplified to avoid blocking connections. Instead with DAITA enabled, you make this option with the multihop setting."
+msgstr "تنظیم فرعی «فقط مستقیم» در قابلیت DAITA حذف و ساده‌سازی شده است تا از مسدود شدن اتصال‌ها جلوگیری شود. در عوض، هنگامی که DAITA فعال است، می‌توانید این انتخاب را از طریق تنظیمات مالتی‌هاپ انجام دهید."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "The multihop mode \"Always\" now features an \"Automatic\" location for the entry server selection."
+msgstr "در حالت «همیشه» مالتی‌هاپ، اکنون گزینه «خودکار» هم برای انتخاب سرور ورودی وجود دارد."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "This mode allows the app to automatically multihop through an additional server if needed to ensure your current settings work with your selected location."
+msgstr "این حالت به اپلیکیشن امکان می‌دهد تا در صورت نیاز، به‌طور خودکار و از طریق یک سرور اضافی، مسیریابی مالتی‌هاپ را انجام دهد تا از سازگاری تنظیمات فعلی شما با موقعیت مکانی انتخابی‌تان اطمینان حاصل شود."
+
+msgctxt "migrated-settings-view"
+msgid "This will be indicated by the <img></img> symbol."
+msgstr "این مورد با نماد <img></img> مشخص خواهد شد."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "To avoid getting blocked, we recommend that you set your multihop mode to \"When needed\"."
+msgstr "برای جلوگیری از مسدود شدن، توصیه می‌کنیم حالت مالتی‌هاپ خود را روی «در صورت نیاز» تنظیم کنید."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "To avoid having to change the entry server manually, we recommend you set the multihop entry server to \"Automatic\"."
+msgstr "برای جلوگیری از تغییر دستی سرور ورودی، توصیه می‌کنیم سرور ورودی مالتی‌هاپ را روی «خودکار» تنظیم کنید."
+
+#. Description of the new multihop mode "When needed".
+msgctxt "migrated-settings-view"
+msgid "To ensure your current settings work with your selected location, and to avoid blocking your connection, the app might automatically enable multihop via a different entry server."
+msgstr "برای اطمینان از سازگاری تنظیمات فعلی شما با موقعیت مکانی انتخاب‌شده و جلوگیری از قطع شدن اتصال، ممکن است برنامه به‌طور خودکار قابلیت اتصال مالتی‌هاپ را از طریق یک سرور ورودی متفاوت فعال کند."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "When multihop is set to \"Always\" or \"Never\" you must manually select a DAITA server."
+msgstr "هنگامی که قابلیت مالتی‌هاپ روی حالت «همیشه» یا «هیچ وقت» تنظیم شده باشد، باید سرور DAITA را به‌صورت دستی انتخاب کنید."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "When multihop is set to \"When needed\" the app might use an additional server to make sure you connect to your selected location using DAITA."
+msgstr "وقتی حالت مالتی‌هاپ روی «در صورت نیاز» تنظیم شده باشد، برنامه ممکن است از یک سرور اضافی استفاده کند تا مطمئن شود که با استفاده از DAITA به موقعیت مکان انتخابی خود متصل می‌شوید."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "When selected, the app automatically picks a random server, prioritizing those closer to the exit location for better performance."
+msgstr "در صورت انتخاب، برنامه به‌طور خودکار یک سرور تصادفی را برمی‌گزیند و برای دستیابی به عملکرد بهتر، سرورهای نزدیک‌تر به موقعیت خروجی را در اولویت قرار می‌دهد."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Your current filters were applied to both entry and exit locations."
+msgstr "فیلترهای فعلی شما برای هر دو مکان ورودی و خروجی اعمال شدند."
+
+msgctxt "migrated-settings-view"
+msgid "Your multihop setting was migrated from “Off” to “Always”."
+msgstr "تنظیمات مالتی‌هاپ شما از «خاموش» به «همیشه» انتقال پیدا کرد."
+
+msgctxt "migrated-settings-view"
+msgid "Your multihop setting was migrated from “Off” to “Never”."
+msgstr "تنظیمات مالتی‌هاپ شما از «خاموش» به «هرگز» انتقال پیدا کرد."
+
+msgctxt "migrated-settings-view"
+msgid "Your multihop setting was migrated from “Off” to “When needed”."
+msgstr "تنظیمات مالتی‌هاپ شما از «خاموش» به «در صورت نیاز» انتقال پیدا کرد."
+
+msgctxt "migrated-settings-view"
+msgid "Your multihop setting was migrated from “On” to “Always”."
+msgstr "تنظیمات مالتی‌هاپ شما از «روشن» به «همیشه» انتقال پیدا کرد."
+
 #. Title label in navigation bar
 msgctxt "navigation-bar"
 msgid "API access"
 msgstr "دسترسی به API"
+
+#. The system notification displayed to the user when the account credit is close to expiry.
+#. Available placeholder:
+#. %(duration)s - remaining time, e.g. "2 days"
+msgctxt "notifications"
+msgid "Account credit expires in %(duration)s. Buy more credit."
+msgstr "اعتبار حساب در %(duration)s منقضی می‌شود. اعتبار بیشتری خریداری کنید."
+
+msgctxt "notifications"
+msgid "Account is out of time"
+msgstr "زمان حساب به پایان رسیده است"
 
 msgctxt "notifications"
 msgid "App is out of sync. Please quit and restart."
@@ -1422,6 +2259,10 @@ msgstr "اپلیکیشن همگام نیست. لطفاً اپلیکیشن را �
 msgctxt "notifications"
 msgid "Beta update available. Try out the newest beta version (%(version)s)."
 msgstr "نسخهٔ بتای جدید موجود است. جدیدترین نسخهٔ بتا (%(version)s) را امتحان کنید."
+
+msgctxt "notifications"
+msgid "Buy more"
+msgstr "خرید بیشتر"
 
 msgctxt "notifications"
 msgid "Connected"
@@ -1565,6 +2406,50 @@ msgctxt "notifications"
 msgid "Your privacy might be at risk with this unsupported app version. Please update now."
 msgstr "حریم خصوصی شما ممکن است با این نسخهٔ اپلیکیشن پشتیبانی‌نشده در خطر باشد. لطفاً هم‌اکنون به‌روزرسانی کنید."
 
+#. Cancel button label for voucher redemption.
+msgctxt "redeem-voucher-alert"
+msgid "Cancel"
+msgstr "لغو"
+
+#. Input field label for voucher code.
+msgctxt "redeem-voucher-alert"
+msgid "Enter voucher code"
+msgstr "کد ووچر را وارد کنید"
+
+#. Button label for redeeming a voucher.
+msgctxt "redeem-voucher-alert"
+msgid "Redeem voucher"
+msgstr "فعال‌سازی ووچر"
+
+msgctxt "redeem-voucher-view"
+msgid "An error occurred."
+msgstr "خطایی رخ داد."
+
+msgctxt "redeem-voucher-view"
+msgid "It looks like you’ve entered an account number instead of a voucher code. If you would like to change the active account, please log out first."
+msgstr "به نظر می‌رسد که به جای کد ووچر، شمارهٔ حساب وارد کرده‌اید. اگر می‌خواهید حساب فعال را تغییر دهید، لطفاً ابتدا خارج شوید."
+
+#. Button label for voucher redemption.
+msgctxt "redeem-voucher-view"
+msgid "Redeem"
+msgstr "فعال‌سازی"
+
+msgctxt "redeem-voucher-view"
+msgid "Verifying voucher..."
+msgstr "در حال تأیید ووچر..."
+
+msgctxt "redeem-voucher-view"
+msgid "Voucher code has already been used."
+msgstr "کد ووچر قبلاً استفاده شده است."
+
+msgctxt "redeem-voucher-view"
+msgid "Voucher code is invalid."
+msgstr "کد ووچر نامعتبر است."
+
+msgctxt "redeem-voucher-view"
+msgid "Voucher was successfully redeemed."
+msgstr "ووچر با موفقیت فعال شد."
+
 #. Title label in navigation bar
 msgctxt "select-language-nav"
 msgid "Select language"
@@ -1591,6 +2476,15 @@ msgctxt "select-location-view"
 msgid "Always"
 msgstr "همیشه"
 
+#. Text in dialog warning that any enabled filters are ignored for the entry server when the “Automatic” location is selected
+msgctxt "select-location-view"
+msgid "Attention: With the “Automatic” location, any enabled filters are ignored for the entry server."
+msgstr ""
+
+msgctxt "select-location-view"
+msgid "Clear search"
+msgstr "پاک کردن جستجو"
+
 #. Message shown in the custom list section when the user has at least one custom list.
 #. Instructs the user how to add locations to the custom list.
 msgctxt "select-location-view"
@@ -1614,17 +2508,17 @@ msgctxt "select-location-view"
 msgid "Enable recents"
 msgstr "فعال کردن موارد اخیر"
 
+#. Label for a filter chip explaining that the user is selecting
+#. an entry location
 msgctxt "select-location-view"
 msgid "Entry"
 msgstr "ورود"
 
+#. Label for a filter chip explaining that the user is selecting
+#. an exit location
 msgctxt "select-location-view"
 msgid "Exit"
 msgstr "خروج"
-
-msgctxt "select-location-view"
-msgid "Filtered:"
-msgstr "فیلتر شد:"
 
 #. Title for a menu with items for the Multihop mode setting options.
 msgctxt "select-location-view"
@@ -1637,17 +2531,24 @@ msgctxt "select-location-view"
 msgid "Never"
 msgstr "هیچ وقت"
 
+#. Text describing that the user has applied filters which does not match any servers
+msgctxt "select-location-view"
+msgid "No matching servers found"
+msgstr "هیچ سرور مطابقت‌دهنده‌ای پیدا نشد"
+
 #. Message shown when the user has no recent locations.
 msgctxt "select-location-view"
 msgid "No recent selection history"
 msgstr "هیچ سابقهٔ انتخاب اخیر وجود ندارد"
 
-#. Label for indicator that shows that obfuscation is being used as a filter.
-#. Available placeholders:
-#. %(obfuscation)s - type of obfuscation in use
 msgctxt "select-location-view"
-msgid "Obfuscation: %(obfuscation)s"
-msgstr "پنهان‌سازی: %(obfuscation)s"
+msgid "No result for: “%(searchTerm)s“"
+msgstr "برای «%(searchTerm)s» نتیجه‌ای یافت نشد"
+
+#. Text describing that the user should try to update their filters
+msgctxt "select-location-view"
+msgid "Please try changing your filters."
+msgstr "لطفاً فیلترهای خود را تغییر دهید."
 
 msgctxt "select-location-view"
 msgid "Providers: %(numberOfProviders)d"
@@ -1658,9 +2559,22 @@ msgctxt "select-location-view"
 msgid "Recents"
 msgstr "اخیراً استفاده شده"
 
+#. Error label informing the user that their currently selected server
+#. does not match their current filter settings
 msgctxt "select-location-view"
-msgid "Setting: %(settingName)s"
-msgstr "تنظیم: %(settingName)s"
+msgid "Selection does not match filter settings"
+msgstr "انتخاب انجام‌شده با تنظیمات فیلتر مطابقت ندارد"
+
+#. Error label informing the user that their currently selected server
+#. does not match their current filter settings
+msgctxt "select-location-view"
+msgid "Selection is unavailable"
+msgstr "انتخاب امکان‌پذیر نیست"
+
+#. Text for a button that sets multihop mode to "Always".
+msgctxt "select-location-view"
+msgid "Set multihop to \"Always\""
+msgstr "مالتی‌هاپ را روی «همیشه» تنظیم کنید"
 
 #. Text showing how many locations are currently shown out of the total number of locations, e.g. "Showing 5 of 250"
 #. Available placeholders:
@@ -1670,11 +2584,32 @@ msgctxt "select-location-view"
 msgid "Showing %(visibleRelays)s of %(totalRelays)s"
 msgstr "نمایش %(visibleRelays)s از %(totalRelays)s"
 
+#. Text explaining that the entry server is automatically selected based on the chosen location.
+msgctxt "select-location-view"
+msgid "The entry server is currently selected to automatically work with your selected location."
+msgstr "سرور ورودی در حال حاضر به‌گونه‌ای به‌صورت خودکار انتخاب شده است که با موقعیت مکانی انتخاب‌شده شما سازگار باشد."
+
+#. Text explaning that if the user want to manually select a server, they need to switch multihop mode.
+msgctxt "select-location-view"
+msgid "To manually select an entry server please switch multihop mode to \"Always\"."
+msgstr "برای انتخاب دستی سرور ورودی، لطفاً حالت اتصال مالتی‌هاپ را به «همیشه» تغییر دهید."
+
 #. Label for a menu option to change the Multihop mode setting
 #. option to "When needed".
 msgctxt "select-location-view"
 msgid "When needed"
 msgstr "در صورت نیاز"
+
+#. Text in dialog explaining the behavior of the “Automatic” location option
+msgctxt "select-location-view"
+msgid "When the “Automatic” location is selected, the app automatically picks a random entry server, prioritizing those closer to the exit location for better performance."
+msgstr "هنگامی که موقعیت مکانی «خودکار» انتخاب شده باشد، برنامه به‌طور خودکار یک سرور ورودی تصادفی را انتخاب می‌کند و برای عملکرد بهتر، سرورهایی را در اولویت قرار می‌دهد که به موقعیت مکانی خروجی نزدیک‌تر هستند."
+
+#. Text in dialog explaining that selecting the “Automatic” location option
+#. will override the entry filters the user has selected.
+msgctxt "select-location-view"
+msgid "You currently have entry filters applied. Selecting the “Automatic” location, the app will ignore filter settings for the entry server."
+msgstr ""
 
 msgctxt "settings-import"
 msgid "Clear all overrides"
@@ -1767,11 +2702,32 @@ msgctxt "settings-view"
 msgid "Multihop"
 msgstr "مولتی‌هاپ"
 
+#. Information to the user about multihop "Never" mode.
+msgctxt "settings-view"
+msgid "Multihop is disabled. Your selected location must support all active settings in order to establish a connection."
+msgstr "قابلیت مالتی‌هاپ غیرفعال است. برای برقراری اتصال، موقعیت مکانی انتخابی شما باید از تمامی تنظیمات فعال پشتیبانی کند."
+
+#. Information to the user about multihop "Always" mode.
+msgctxt "settings-view"
+msgid "Multihop is enabled. Your connection is routed through an entry server before exiting through the selected location."
+msgstr "قابلیت مالتی‌هاپ فعال است. اتصال شما پیش از خروج از طریق موقعیت مکانی انتخاب‌شده، از یک سرور ورودی عبور داده می‌شود."
+
+#. Information to the user about multihop in general.
+#. %(wireGuard)s - Will be replaced by "WireGuard"
+#. <br></br> - Will be replaced by a line break.
+msgctxt "settings-view"
+msgid "Multihop routes your traffic into one %(wireGuard)s server and out another, making it harder to trace. This increases anonymity online at the cost of increased latency. Multihop has three different modes to choose between: <br></br> When needed, Always, and Never."
+msgstr "قابلیت اتصال مالتی‌هاپ، ترافیک اینترنت شما را از طریق یک سرور %(wireGuard)s وارد و از طریق سرور دیگری خارج می‌کند. این کار ردیابی فعالیت‌های آنلاین شما را دشوارتر می‌کند. این قابلیت باعث افزایش ناشناس‌ماندن شما در فضای آنلاین می‌شود، اما در مقابل ممکن است تأخیر اتصال را افزایش دهد. قابلیت مالتی‌هاپ دارای سه حالت مختلف برای انتخاب است: <br></br> در صورت نیاز، همیشه و هرگز."
+
 #. Display name of the currently selected option for the Multihop mode setting
 #. when the "Never" option is selected.
 msgctxt "settings-view"
 msgid "Never"
 msgstr "هیچ وقت"
+
+msgctxt "settings-view"
+msgid "Not all our locations/servers support every feature in the app. If your selected location/server doesn’t support the features you’ve enabled, the app will automatically multihop via a compatible server."
+msgstr ""
 
 #. Title label in navigation bar
 msgctxt "settings-view"
@@ -1782,6 +2738,16 @@ msgstr "تنظیمات"
 msgctxt "settings-view"
 msgid "Support"
 msgstr "پشتیبانی"
+
+msgctxt "settings-view"
+msgid "This ensures your connection does not get blocked due to incompatible settings."
+msgstr "با این کار، اتصال شما به‌دلیل ناسازگاری تنظیمات مسدود نمی‌شود."
+
+#. Information to the user about multihop "When needed" mode.
+#. <img></img> - Will be replaced by an icon.
+msgctxt "settings-view"
+msgid "This will be indicated by the <img></img> symbol"
+msgstr "این مورد با نماد <img></img> مشخص خواهد شد"
 
 #. Label for the app info list item indicating that an update is available and can be downloaded
 msgctxt "settings-view"
@@ -2188,10 +3154,6 @@ msgid "Anti-censorship"
 msgstr "ضد سانسور"
 
 msgctxt "vpn-settings-view"
-msgid "Attention: enabling this will always require a Mullvad VPN connection in order to reach the internet."
-msgstr "توجه: با فعال کردن این گزینه، برای دسترسی به اینترنت همیشه باید به Mullvad VPN متصل باشید."
-
-msgctxt "vpn-settings-view"
 msgid "Attention: this setting cannot be used in combination with <b>%(customDnsFeatureName)s</b>"
 msgstr "توجه: این تنظیم را نمی‌توان همراه با <b>%(customDnsFeatureName)s</b> استفاده کرد"
 
@@ -2265,10 +3227,6 @@ msgid "It does this by allowing network communication outside the tunnel to loca
 msgstr "این کار را با اجازه‌دادن به ارتباطات شبکه‌ای خارج از تونل برای محدوده‌های چندپخشی و پخشی محلی، و همچنین برای ارسال و دریافت در این بازه‌های IP خصوصی انجام می‌دهد:"
 
 msgctxt "vpn-settings-view"
-msgid "Kill switch"
-msgstr "کلید قطع"
-
-msgctxt "vpn-settings-view"
 msgid "Launch app on start-up"
 msgstr "اجرای اپلیکیشن هنگام شروع سیستم"
 
@@ -2295,24 +3253,8 @@ msgid "Social media"
 msgstr "شبکه‌های اجتماعی"
 
 msgctxt "vpn-settings-view"
-msgid "The app’s built-in kill switch is always on. This setting will additionally block the internet if clicking Disconnect or Quit."
-msgstr "کلید قطع داخلیِ اپلیکیشن همیشه روشن است. این تنظیم، علاوه بر آن، هنگام کلیک روی «قطع اتصال» یا «خروج»، اینترنت را هم مسدود می‌کند."
-
-msgctxt "vpn-settings-view"
-msgid "The difference between the Kill Switch and Lockdown Mode is that the Kill Switch will prevent any leaks from happening during automatic tunnel reconnects, software crashes and similar accidents."
-msgstr "تفاوت بین «کلید قطع» و «حالت قفل» این است که کلید قطع از هرگونه نشت در هنگام وصل‌شدنِ خودکار تونل، خرابی‌های نرم‌افزار، و رویدادهای مشابه جلوگیری می‌کند."
-
-msgctxt "vpn-settings-view"
-msgid "The difference between the Kill Switch and Lockdown Mode is that the Kill Switch will prevent any leaks from happening during automatic tunnel reconnects, software crashes and similar accidents. With Lockdown Mode enabled, you must be connected to a Mullvad VPN server to be able to reach the internet. Manually disconnecting or quitting the app will block your connection."
-msgstr "تفاوت «کلید قطع» و «حالت قفل» این است که کلید قطع از هرگونه نشت اطلاعات در هنگام اتصالِ خودکارِ دوبارهٔ تونل، خرابی‌های نرم‌افزاری، و رویدادهای مشابه جلوگیری می‌کند. با فعال بودن حالت قفل، برای دسترسی به اینترنت باید به یک سرور Mullvad VPN متصل باشید. قطع اتصال یا بستن اپلیکیشن به‌صورت دستی، اتصال شما را مسدود خواهد کرد."
-
-msgctxt "vpn-settings-view"
 msgid "The DNS server you want to add is a private IP. You must ensure that your network interfaces are configured to use it."
 msgstr "سرور DNS که می‌خواهید اضافه کنید یک IP خصوصی است. باید مطمئن شوید که رابط‌های شبکهٔ شما برای استفاده از آن پیکربندی شده‌اند."
-
-msgctxt "vpn-settings-view"
-msgid "This built-in feature prevents your traffic from leaking outside of the VPN tunnel if your network suddenly stops working or if the tunnel fails, it does this by blocking your traffic until your connection is reestablished."
-msgstr "این قابلیت داخلی جلوی نشت ترافیک شما به خارج از تونل VPN را می‌گیرد. اگر شبکه‌تان ناگهان از کار بیفتد یا تونل قطع شود، این ویژگی با مسدود کردن ترافیک شما تا زمان برقراری دوبارهٔ اتصال، از نشت جلوگیری می‌کند."
 
 msgctxt "vpn-settings-view"
 msgid "This feature allows access to other devices on the local network, such as for sharing, printing, streaming, etc."
@@ -2346,6 +3288,11 @@ msgctxt "vpn-settings-view"
 msgid "Warning: The malware blocker is not an anti-virus and should not be treated as such, this is just an extra layer of protection."
 msgstr "هشدار: مسدودکنندهٔ بدافزار، یک آنتی‌ویروس نیست و نباید به‌عنوان آنتی‌ویروس از آن استفاده شود؛ این فقط یک لایهٔ حفاظتی اضافی است."
 
+#. Warning message shown in dialog when enabling lockdown mode.
+msgctxt "vpn-settings-view"
+msgid "Warning: this will block the internet if you aren’t connected through the Mullvad app."
+msgstr "هشدار: اگر از طریق برنامه Mullvad متصل نباشید، دسترسی شما به اینترنت مسدود خواهد شد."
+
 msgctxt "vpn-settings-view"
 msgid "When this feature is enabled it stops the device from contacting certain domains or websites known for distributing ads, malware, trackers and more."
 msgstr "وقتی این ویژگی فعال باشد، دستگاه از تماس با برخی دامنه‌ها یا وب‌سایت‌هایی که به توزیع تبلیغات، بدافزار، ردیاب‌ها و موارد دیگر شناخته می‌شوند جلوگیری می‌کند."
@@ -2354,9 +3301,12 @@ msgctxt "vpn-settings-view"
 msgid "When this feature is enabled, IPv6 can be used alongside IPv4 in the VPN tunnel to communicate with internet services."
 msgstr "وقتی این قابلیت فعال باشد، IPv6 می‌تواند در کنار IPv4 داخل تونل VPN برای ارتباط با سرویس‌های اینترنتی استفاده شود."
 
+#. Explanation shown in the info dialog for Lockdown mode.
+#. Available placeholders:
+#. %(lockdownModeSettingName)s - The name of the Lockdown mode setting
 msgctxt "vpn-settings-view"
-msgid "With Lockdown Mode enabled, you must be connected to a Mullvad VPN server to be able to reach the internet. Manually disconnecting or quitting the app will block your connection."
-msgstr "وقتی «حالت قفل» فعال باشد، برای دسترسی به اینترنت حتماً باید به یک سرور Mullvad VPN متصل باشید. قطع کردن دستی اتصال یا بستن اپلیکیشن باعث مسدود شدن اتصال اینترنت شما خواهد شد."
+msgid "With %(lockdownModeSettingName)s enabled, you can only reach the internet if you’re connected through the Mullvad app. Your network traffic will be blocked if you manually disconnect or quit the app."
+msgstr "با فعال بودن گزینه %(lockdownModeSettingName)s، فقط در صورتی می‌توانید به اینترنت دسترسی داشته باشید که از طریق برنامه Mullvad متصل باشید. اگر به‌صورت دستی اتصال را قطع کنید یا از برنامه خارج شوید، تمام ترافیک شبکه شما مسدود خواهد شد."
 
 #. Title label in navigation bar
 msgctxt "wireguard-settings-nav"
@@ -2392,8 +3342,17 @@ msgid "Always"
 msgstr "همیشه"
 
 msgctxt "wireguard-settings-view"
+msgid "An additional server is used to match your settings for your selected location"
+msgstr "از یک سرور اضافی برای تطبیق تنظیمات شما با موقعیت مکانی انتخاب‌شده استفاده می‌شود"
+
+msgctxt "wireguard-settings-view"
 msgid "Attention: This increases network traffic and will also negatively affect speed, latency, and battery usage. Use with caution on limited plans."
 msgstr "توجه: این کار باعث افزایش ترافیک شبکه می‌شود و همچنین سرعت، تأخیر و مصرف باتری را تحت تأثیر منفی قرار می‌دهد. در طرح‌های اینترنتی محدود با احتیاط استفاده کنید."
+
+#. Warning about ignoring filter settings for the automatically selected entry server.
+msgctxt "wireguard-settings-view"
+msgid "Attention: This will ignore filter settings for the entry server that is being automatically selected."
+msgstr ""
 
 msgctxt "wireguard-settings-view"
 msgid "By using sophisticated AI it’s possible to analyze the traffic of data packets going in and out of your device (even if the traffic is encrypted)."
@@ -2427,10 +3386,6 @@ msgstr "MTU"
 msgctxt "wireguard-settings-view"
 msgid "Multihop"
 msgstr "مولتی‌هاپ"
-
-msgctxt "wireguard-settings-view"
-msgid "Multihop routes your traffic into one WireGuard server and out another, making it harder to trace. This results in increased latency but increases anonymity online."
-msgstr "مولتی‌هاپ ترافیک شما را وارد یک سرور WireGuard کرده و از سروری دیگر خارج می‌کند، که ردیابی آن را دشوارتر می‌سازد. این کار باعث افزایش تأخیر می‌شود، اما ناشناس‌بودن شما را در اینترنت بیشتر می‌کند."
 
 #. Label for the Multihop mode setting's option to never use the multihop
 #. feature.
@@ -2486,6 +3441,17 @@ msgctxt "wireguard-settings-view"
 msgid "This feature makes the WireGuard tunnel resistant to potential attacks from quantum computers."
 msgstr "ویژگی زیر، تونل WireGuard را در برابر حملات احتمالی رایانه‌های کوانتومی مقاوم می‌کند."
 
+#. Explanation for the symbol indicating automatic multihop.
+#. <img></img> - Will be replaced by an icon.
+msgctxt "wireguard-settings-view"
+msgid "This will be indicated by the <img></img> symbol."
+msgstr "این مورد با نماد <img></img> مشخص خواهد شد."
+
+#. Explanation for the "When needed" option in the Multihop mode setting.
+msgctxt "wireguard-settings-view"
+msgid "To ensure your current settings work with your selected location, and to avoid blocking your connection, the app might automatically multihop via a different entry server."
+msgstr "برای اینکه تنظیمات فعلی‌تان با موقعیت انتخابی سازگار باشد و اتصال‌تان مسدود نشود، برنامه ممکن است به‌طور خودکار اتصال مالتی‌هاپ را از طریق سرور ورودی دیگری برقرار کند."
+
 msgctxt "wireguard-settings-view"
 msgid "UDP-over-TCP"
 msgstr "‏UDP روی TCP"
@@ -2520,6 +3486,9 @@ msgstr "%1$s برگشت"
 
 msgid "%1$s more..."
 msgstr "‏%1$s بیشتر..."
+
+msgid "%1$s or %2$s"
+msgstr "%1$s یا %2$s"
 
 msgid "%1$s was added to \"%2$s\""
 msgstr "%1$s به «%2$s» اضافه شد"
@@ -2594,6 +3563,9 @@ msgstr "<b>توجه:</b> تنها بعضی سرورها از محدوده کام
 msgid "<b>Attention:</b> The app will close automatically and needs to be manually opened again after selecting a new icon and title. This will not impact your VPN connection."
 msgstr "<b>توجه:</b> اپلیکیشن به‌صورت خودکار بسته می‌شود و پس از انتخاب آیکون و عنوان جدید، باید دوباره به‌صورت دستی باز شود. این موضوع بر اتصال VPN شما تأثیری نخواهد داشت."
 
+msgid "<b>Custom tunnels</b> is currently restricted to a single configuration."
+msgstr "<b>تونل‌های سفارشی</b> در حال حاضر تنها به یک پیکربندی محدود شده است."
+
 msgid "<b>DNS content blockers</b>"
 msgstr "<b>DNSمسدودکننده‌های محتوای</b>"
 
@@ -2650,11 +3622,23 @@ msgstr "افزودن 30 روز زمان (%s)"
 msgid "Add 90 days time (%s)"
 msgstr "افزودن 90 روز زمان (%s)"
 
+msgid "Add Address"
+msgstr "افزودن آدرس"
+
 msgid "Add DNS server"
 msgstr "افزودن سرور DNS"
 
+msgid "Add IP"
+msgstr "افزودن IP"
+
 msgid "Add locations"
 msgstr "افزودن مکان‌ها"
+
+msgid "Add new configuration"
+msgstr "افزودن پیکربندی جدید"
+
+msgid "Add peer"
+msgstr "افزودن همتا"
 
 msgid "Add time"
 msgstr "افزودن زمان"
@@ -2664,6 +3648,12 @@ msgstr "افزودن به فهرست"
 
 msgid "Adding method..."
 msgstr "در حال افزودن روش..."
+
+msgid "Address"
+msgstr "نشانی"
+
+msgid "Advanced feature"
+msgstr "ویژگی پیشرفته"
 
 msgid "After updating a VPN app on Android 16, devices might end up in a state where VPN apps are no longer able to reach the internet."
 msgstr "پس از به‌روزرسانی یک اپلیکیشن VPN در اندروید 16، ممکن است دستگاه‌ها به حالتی برسند که اپلیکیشن‌های VPN دیگر نتوانند به اینترنت دسترسی پیدا کنند."
@@ -2677,14 +3667,17 @@ msgstr "تمام اپلیکیشن‌ها"
 msgid "All overrides will be reset and servers IP addresses, in the Select location view, will go back to default."
 msgstr "تمام تنظیمات جایگزین‌شده بازنشانی می‌شوند و آدرس‌های IP سرورها در بخش «انتخاب مکان» به حالت پیش‌فرض برمی‌گردند."
 
+msgid "Allowed IPs"
+msgstr "آدرس‌های IP مجاز"
+
+msgid "Allows you to connect to another WireGuard peer while using Mullvad VPN. The entire connection will be tunneled through your Mullvad connection."
+msgstr "به شما امکان می‌دهد در حین استفاده از Mullvad VPN، به یک همتای (peer) دیگر در شبکه WireGuard متصل شوید. تمام ترافیک این اتصال از طریق ارتباط Mullvad شما تونل‌زنی خواهد شد."
+
 msgid "Always-on VPN assigned to %s"
 msgstr "VPN همیشه‌فعال به %s اختصاص داده شد"
 
 msgid "Always-on VPN assigned to other VPN"
 msgstr "VPN همیشه‌فعال به یک VPN دیگر اختصاص داده شده است"
-
-msgid "An additional server is used to match your settings for your selected location"
-msgstr "از یک سرور اضافی برای تطبیق تنظیمات شما با موقعیت مکانی انتخاب‌شده استفاده می‌شود"
 
 msgid "An entry server is currently selected automatically when needed to ensure a working connection. To manually select an entry server, please switch multihop mode to “Always”."
 msgstr "در حال حاضر، در صورت نیاز، یک سرور ورودی به‌طور خودکار انتخاب می‌شود تا از برقراری اتصال اطمینان حاصل شود. برای انتخاب دستی یک سرور ورودی، لطفاً حالت چندگامی را روی وضعیت «همیشه» قرار دهید."
@@ -2713,23 +3706,20 @@ msgstr "حداقل یک روش باید فعال باشد"
 msgid "Attention: If \"Block connections without VPN\" is enabled, split apps will not have Internet. Always keep in mind that split tunneling is a privacy risk."
 msgstr "توجه: اگر «مسدود کردن اتصال‌ها بدون VPN» فعال باشد، اپلیکیشن‌های تفکیک‌شده به اینترنت دسترسی نخواهند داشت. همیشه در نظر داشته باشید که تونل‌گذاری تفکیک‌شده یک خطر برای حریم خصوصی است."
 
-msgid "Attention: In this mode, filters are ignored for the additional server."
-msgstr "توجه: در این حالت، فیلترها برای سرور اضافی نادیده گرفته می‌شوند."
-
 msgid "Attention: This will ignore filter settings for the server that is being used as an entry point."
 msgstr "توجه: این کار تنظیمات فیلتر سروری را که به‌عنوان نقطه ورود استفاده می‌شود، نادیده می‌گیرد."
 
 msgid "Attention: With the “Automatic” location, filters are ignored for the entry server."
 msgstr "توجه: در موقعیت «خودکار»، تنظیمات فیلتر برای سرور ورودی نادیده گرفته می‌شوند."
 
+msgid "Authentication required"
+msgstr "احراز هویت نیاز است"
+
 msgid "Auto-connect & Lockdown mode"
 msgstr "اتصال خودکار و حالت قفل"
 
 msgid "Auto-connect is called Always-on VPN in the Android system settings and it makes sure you are constantly connected to the VPN tunnel and auto connects after restart."
 msgstr "در تنظیمات سیستم اندروید، «اتصال خودکار» با نام «VPN همیشه‌فعال» شناخته می‌شود و باعث می‌شود دستگاه شما همیشه به تونل VPN وصل بماند و پس از راه‌اندازی مجدد نیز به‌طور خودکار دوباره متصل شود."
-
-msgid "Automatic (%s)"
-msgstr "خودکار (%s)"
 
 msgid "Automatically connect on device start-up."
 msgstr "اتصال خودکار هنگام روشن شدن دستگاه."
@@ -2761,11 +3751,17 @@ msgstr "به «در صورت نیاز» تغییر دهید"
 msgid "Clear input"
 msgstr "پاک کردن ورودی"
 
-msgid "Click here to read more"
-msgstr "برای خواندن ادامه مطلب اینجا کلیک کنید"
-
 msgid "Collapse"
 msgstr "پنهان کردن"
+
+msgid "Configuration removed."
+msgstr "پیکربندی حذف شد."
+
+msgid "Configuration saved."
+msgstr "پیکربندی ذخیره شد."
+
+msgid "Configurations"
+msgstr "پیکربندی"
 
 msgid "Connect on device start-up"
 msgstr "اتصال هنگام روشن شدن دستگاه"
@@ -2773,14 +3769,14 @@ msgstr "اتصال هنگام روشن شدن دستگاه"
 msgid "Connect to a different network"
 msgstr "اتصال به یک شبکهٔ دیگر"
 
+msgid "Connected server"
+msgstr "متصل شده به سرور"
+
 msgid "Connecting..."
 msgstr "در حال اتصال..."
 
 msgid "Contact support"
 msgstr "تماس با پشتیبانی"
-
-msgid "Continue"
-msgstr "ادامه"
 
 msgid "Copied Mullvad account number to clipboard"
 msgstr "شمارهٔ حساب Mullvad در کلیپ‌بورد کپی شد"
@@ -2794,6 +3790,9 @@ msgstr "کپی"
 msgid "Could not display remaining days."
 msgstr "نمایش روزهای باقی‌مانده امکان‌پذیر نیست."
 
+msgid "Create configuration"
+msgstr "ایجاد پیکربندی"
+
 msgid "Create new list"
 msgstr "ایجاد فهرست جدید"
 
@@ -2805,6 +3804,15 @@ msgstr "فعلی: %s"
 
 msgid "Custom DNS server addresses %1$s are invalid"
 msgstr "آدرس‌های سرور DNS سفارشی %1$s نامعتبر هستند"
+
+msgid "Custom tunnel"
+msgstr "تونل سفارشی"
+
+msgid "Custom tunnel configuration saved"
+msgstr "پیکربندی سفارشی تونل ذخیره شد"
+
+msgid "Custom tunnels"
+msgstr "تونل‌های سفارشی"
 
 msgid "DNS settings"
 msgstr "تنظیمات DNS"
@@ -2854,6 +3862,9 @@ msgstr "در حال قطع اتصال..."
 msgid "Dismiss"
 msgstr "رد کردن"
 
+msgid "Edit %s"
+msgstr "ویرایش %s"
+
 msgid "Edit custom lists"
 msgstr "ویرایش فهرست‌های سفارشی"
 
@@ -2872,11 +3883,17 @@ msgstr "فعال‌سازی همه و تلاش مجدد"
 msgid "Enable all access methods in the app"
 msgstr "فعال کردن همهٔ روش‌های دسترسی در اپلیکیشن"
 
+msgid "Enable anyway"
+msgstr "با این حال فعال شود"
+
 msgid "Enable method"
 msgstr "فعال کردن روش"
 
 msgid "Enable this for services such as file sharing, printing, media streaming, and device discovery to work while connected to the VPN."
 msgstr "این گزینه را فعال کنید تا سرویس‌هایی مانند اشتراک‌گذاری فایل، چاپ، پخش رسانه و شناسایی دستگاه، هنگام اتصال به VPN به‌درستی کار کنند."
+
+msgid "Endpoint"
+msgstr "نقطه پایانی"
 
 msgid "Enter MTU"
 msgstr "وارد کردن MTU"
@@ -2887,17 +3904,11 @@ msgstr "ارقام شماره حساب را وارد کنید"
 msgid "Enter an account number"
 msgstr "یک شمارهٔ حساب را وارد کنید"
 
-msgid "Entry filter"
-msgstr "فیلتر ورودی"
-
 msgid "Entry relay is the same as exit relay"
 msgstr "رلهٔ ورودی با رلهٔ خروجی یکسان است"
 
 msgid "Excluded applications"
 msgstr "اپلیکیشن‌های مستثنی"
-
-msgid "Exit filter"
-msgstr "فیلتر خروجی"
 
 msgid "Expand"
 msgstr "باز کردن"
@@ -2917,6 +3928,9 @@ msgstr "حذف حساب ناموفق بود، لطفاً با پشتیبانی �
 msgid "Failed to load products, please try again"
 msgstr "بارگذاری محصولات ناموفق بود، لطفاً دوباره تلاش کنید"
 
+msgid "Failed to save custom tunnel configuration"
+msgstr "ذخیره پیکربندی تونل سفارشی ناموفق بود"
+
 msgid "Failed to set to current - API not reachable"
 msgstr "تنظیم به وضعیت فعلی ناموفق بود – دسترسی به API ممکن نیست"
 
@@ -2926,8 +3940,8 @@ msgstr "تنظیم به وضعیت فعلی ناموفق بود – دلیل ن�
 msgid "File"
 msgstr "فایل"
 
-msgid "Filters are overridden when using an automatic location"
-msgstr "هنگام استفاده از موقعیت مکانی خودکار، فیلترها نادیده گرفته می‌شوند."
+msgid "Filter"
+msgstr "فیلتر"
 
 msgid "Filters can now be set separately for entry and exit locations."
 msgstr "اکنون می‌توان فیلترها را به‌صورت جداگانه برای مکان‌های ورود و خروج تنظیم کرد."
@@ -2959,6 +3973,9 @@ msgstr "تأیید پرداخت Google Play ناموفق بود"
 msgid "Google Play unavailable"
 msgstr "Google Play در دسترس نیست"
 
+msgid "Hide text"
+msgstr "پنهان کردن متن"
+
 msgid "How it works"
 msgstr "نحوه عملکرد"
 
@@ -2980,6 +3997,9 @@ msgstr "اگر این مراحل کار نکرد، لطفاً با استفاد�
 msgid "If you have any issues"
 msgstr "اگر مشکلی دارید"
 
+msgid "Import WireGuard configuration"
+msgstr "وارد کردن پیکربندی WireGuard"
+
 msgid "Import new overrides by"
 msgstr "وارد کردن تنظیمات جایگزین جدید توسط"
 
@@ -2998,8 +4018,8 @@ msgstr "توکن حساب خود را ضمیمه کنید تا برای مشکل
 msgid "Info"
 msgstr "اطلاعات"
 
-msgid "Internet"
-msgstr "اینترنت"
+msgid "Interface"
+msgstr "رابط"
 
 msgid "Invalid IP address"
 msgstr "آدرس IP نامعتبر است"
@@ -3010,8 +4030,17 @@ msgstr "پیکربندی IPv6 نامعتبر است، لطفاً سعی کنید
 msgid "Invalid MTU value"
 msgstr "مقدار MTU نامعتبر است"
 
+msgid "Invalid address IP"
+msgstr "آدرس IP نامعتبر است"
+
 msgid "Invalid or missing value \"%1$s\""
 msgstr "مقدار «%1$s» نامعتبر یا موجود نیست"
+
+msgid "Invalid private key"
+msgstr "کلید خصوصی نامعتبر است"
+
+msgid "Invalid public key"
+msgstr "کلید عمومی نامعتبر است"
 
 msgid "It does this by performing an extra key exchange using a quantum safe algorithm and mixing the result into WireGuard’s regular encryption. This extra step uses approximately 500 kiB of traffic every time a new tunnel is established."
 msgstr "این کار را با انجام یک تبادل کلیدِ اضافه با استفاده از یک الگوریتم امنِ کوانتومی انجام می‌دهد و نتیجه را در رمزگذاری معمولی WireGuard ترکیب می‌کند. این مرحلهٔ اضافی، هر بار که یک تونل جدید برقرار می‌شود، حدود 500 کیلوبایت ترافیک مصرف می‌کند."
@@ -3040,9 +4069,6 @@ msgstr "ورود به سیستم"
 msgid "Makes sure the device is always on the VPN tunnel."
 msgstr "اطمینان می‌دهد که دستگاه همیشه به تونل VPN متصل باشد."
 
-msgid "Migrated settings"
-msgstr "تنظیمات منتقل‌شده"
-
 msgid "More actions"
 msgstr "اقدامات بیشتر"
 
@@ -3055,23 +4081,20 @@ msgstr "ورودی مالتی‌هاپ روی «خودکار» تنظیم شده
 msgid "Multihop is disabled"
 msgstr "قابلیت مولتی‌هاپ غیرفعال است"
 
-msgid "Multihop is disabled. Your selected location must support all active settings in order to establish a connection."
-msgstr "قابلیت مالتی‌هاپ غیرفعال است. برای برقراری اتصال، موقعیت مکانی انتخابی شما باید از تمامی تنظیمات فعال پشتیبانی کند."
-
 msgid "Multihop is enabled"
 msgstr "قابلیت مولتی‌هاپ فعال است"
-
-msgid "Multihop is enabled. Your connection is routed through an entry server before exiting through the selected location."
-msgstr "قابلیت مالتی‌هاپ فعال است. اتصال شما پیش از خروج از طریق موقعیت مکانی انتخاب‌شده، از یک سرور ورودی عبور داده می‌شود."
 
 msgid "Multihop is now split into three modes: When needed, Always, and Never.\\nThis gives you more flexibility with your connection preferences."
 msgstr "قابلیت چندگامی (Multihop) اکنون به سه حالت تقسیم شده است: «در صورت نیاز»، «همیشه» و «هرگز». این امکان انعطاف‌پذیری بیشتری در تنظیمات اتصال شما فراهم می‌کند."
 
-msgid "Multihop routes your traffic into one WireGuard server and out another, making it harder to trace. This results in increased latency but increases anonymity online. Multihop has three different modes to choose between:\\nWhen needed, Always, and Never."
-msgstr "مالتی‌هاپ ترافیک شما را از یک سرور WireGuard عبور می‌دهد و از سرور دیگری خارج می‌کند؛ درنتیجه ردیابی آن دشوارتر می‌شود. این کار تأخیر را افزایش می‌دهد، اما ناشناسی شما را در فضای آنلاین بیشتر می‌کند. مالتی‌هاپ سه حالت دارد که می‌توانید یکی را انتخاب کنید:\\nدر صورت نیاز، همیشه و هیچ‌وقت."
+msgid "Multihop routes your traffic into one WireGuard server and out another, making it harder to trace. This increases anonymity online at the cost of increased latency. Multihop has three different modes to choose between:\\nWhen needed, Always, and Never."
+msgstr "قابلیت اتصال مالتی‌هاپ، ترافیک اینترنت شما را از طریق یک سرور WireGuard وارد و از طریق سرور دیگری خارج می‌کند، که ردیابی آن را دشوارتر می‌سازد. این قابلیت باعث افزایش ناشناسی در فضای آنلاین می‌شود، اما در مقابل ممکن است تأخیر اتصال را افزایش دهد. قابلیت مالتی‌هاپ دارای سه حالت مختلف برای انتخاب است: در صورت نیاز، همیشه و هرگز."
 
 msgid "Multihop when needed"
 msgstr "چندگامی در صورت نیاز"
+
+msgid "Name cannot be empty"
+msgstr "نام نمی‌تواند خالی باشد"
 
 msgid "Name is already taken."
 msgstr "این نام قبلاً استفاده شده است."
@@ -3081,9 +4104,6 @@ msgstr "نام به %s تغییر یافت"
 
 msgid "Navigate"
 msgstr "پیمایش"
-
-msgid "New multihop modes"
-msgstr "حالت‌های جدید مالتی‌هاپ"
 
 msgid "Next %1$s"
 msgstr "بعدی %1$s"
@@ -3103,6 +4123,9 @@ msgstr "هیچ فهرست سفارشی موجود نیست"
 msgid "No email app available on the device"
 msgstr "هیچ اپلیکیشن ایمیلی روی دستگاه موجود نیست"
 
+msgid "No entry server match your settings, try changing server or device ip settings."
+msgstr "هیچ سرور ورودی‌ای با تنظیمات شما مطابقت ندارد. لطفاً سرور یا تنظیمات IP دستگاه خود را تغییر دهید."
+
 msgid "No entry server match your settings, try changing server or other settings."
 msgstr "هیچ سرور ورودی با تنظیمات شما مطابقت ندارد، لطفاً سرور یا سایر تنظیمات را تغییر دهید."
 
@@ -3117,6 +4140,9 @@ msgstr "هیچ سرور مطابقت‌دهنده‌ای پیدا نشد."
 
 msgid "No result for \"%s\", please try a different search"
 msgstr "هیچ نتیجه‌ای برای «%s» یافت نشد، لطفاً جستجوی دیگری انجام دهید"
+
+msgid "No servers match your settings, try changing server or device ip settings."
+msgstr "هیچ سروری با تنظیمات شما مطابقت ندارد؛ سعی کنید سرور یا تنظیمات IP دستگاه را تغییر دهید."
 
 msgid "Not found"
 msgstr "پیدا نشد"
@@ -3147,6 +4173,9 @@ msgstr "جایگزینی‌هایی را که می‌خواهید وارد کن�
 
 msgid "Patch not matching specification"
 msgstr "متنِ تغییرات با مشخصات سازگار نیست"
+
+msgid "Peers"
+msgstr "همتاها"
 
 msgid "Picks a suitable location based on your exit location, this is based on a number of different factors such as distance, provider, and server load."
 msgstr "بر اساس موقعیت خروجی شما، یک موقعیت مناسب را انتخاب می‌کند. این انتخاب بر اساس عوامل مختلفی مانند فاصله، ارائه‌دهنده و میزان بار سرور انجام می‌شود."
@@ -3184,17 +4213,23 @@ msgstr "لطفاً قبل از ادامه ورود، یک دستگاه را حذ
 msgid "Please restart your device and try connecting again. If this does not work, please write an email to %s in Swedish or English."
 msgstr "لطفاً دستگاه‌تان را دوباره راه‌اندازی کنید و دوباره تلاش کنید وصل شوید. اگر مشکل برطرف نشد، لطفاً یک ایمیل به %s به زبان سوئدی یا انگلیسی بنویسید."
 
-msgid "Please try changing your filters."
-msgstr "لطفاً فیلترهای خود را تغییر دهید."
-
 msgid "Port is out of range"
 msgstr "پورت خارج از محدوده است"
+
+msgid "Port must be a number in the range %1$d-%2$d"
+msgstr "پورت باید عددی در محدوده %1$d تا %2$d باشد"
 
 msgid "Prevents the device from contacting certain domains or websites known for distributing ads, malware, trackers and more."
 msgstr "از تماس این دستگاه با برخی دامنه‌ها یا وب‌سایت‌هایی که به توزیع تبلیغات، بدافزار، ردیاب‌ها و موارد دیگر شناخته شده‌اند، جلوگیری می‌کند."
 
 msgid "Privacy policy"
 msgstr "سیاست حفظ حریم خصوصی"
+
+msgid "Private key"
+msgstr "کلید خصوصی"
+
+msgid "Public key"
+msgstr "کلید عمومی"
 
 msgid "Read more"
 msgstr "بیشتر بخوانید"
@@ -3232,14 +4267,14 @@ msgstr "حل مشکلات اتصال"
 msgid "Restart your device"
 msgstr "دستگاه‌تان را دوباره راه‌اندازی کنید"
 
+msgid "Routing traffic incorrectly might expose your data, or stop the VPN from working. Proceed with caution."
+msgstr "هدایت نادرست ترافیک ممکن است باعث افشای داده‌های شما شود یا از عملکرد VPN جلوگیری کند. با احتیاط ادامه دهید."
+
 msgid "Search"
 msgstr "جستجو"
 
 msgid "Send email"
 msgstr "ارسال ایمیل"
-
-msgid "Separate filters"
-msgstr "فیلترهای جداگانه"
 
 msgid "Set WireGuard MTU value. Valid range: %1$d - %2$d."
 msgstr "مقدار MTU مربوط به WireGuard را تنظیم کنید. دامنهٔ معتبر: %1$d تا %2$d."
@@ -3277,17 +4312,14 @@ msgstr "نمایش مکان در اعلان"
 msgid "Show system apps"
 msgstr "نمایش اپلیکیشن‌های سیستمی"
 
+msgid "Show text"
+msgstr "نمایش متن"
+
 msgid "Shows current VPN tunnel status"
 msgstr "وضعیت فعلی تونل VPN را نمایش می‌دهد"
 
 msgid "Shows reminders when the account time is about to expire"
 msgstr "هنگام نزدیک شدن زمان پایان اعتبار حساب، یادآورها را نشان می‌دهد"
-
-msgid "Some of your settings have been migrated, please review the changes and resolve any issues."
-msgstr "بعضی از تنظیمات شما منتقل شده‌اند؛ لطفاً تغییرات را بررسی کرده و هرگونه مشکلی را برطرف کنید."
-
-msgid "Some of your settings have been migrated, please review the changes."
-msgstr "بعضی از تنظیمات شما منتقل شده‌اند؛ لطفاً تغییرات را بررسی کنید."
 
 msgid "Something went wrong while verifying your purchase. Please contact support."
 msgstr "هنگام تأیید خرید شما خطایی رخ داد. لطفاً با پشتیبانی تماس بگیرید."
@@ -3298,14 +4330,14 @@ msgstr "ارسال کردن"
 msgid "Suggested action"
 msgstr "اقدام پیشنهادی"
 
-msgid "Suggested multihop entry"
-msgstr "سرور ورودی پیشنهادی مالتی‌هاپ"
-
 msgid "System network settings"
 msgstr "تنظیمات شبکه سیستم"
 
 msgid "TCP"
 msgstr "TCP"
+
+msgid "Tap “+” to add a custom tunnel profile"
+msgstr "برای افزودن یک پروفایل تونل سفارشی، روی علامت «+» ضربه بزنید"
 
 msgid "Test method"
 msgstr "آزمایش روش"
@@ -3364,11 +4396,11 @@ msgstr "این روش‌ها ممکن است زمانی مفید باشند که
 msgid "This address has already been entered."
 msgstr "این نشانی قبلاً وارد شده است."
 
-msgid "This ensures your connection does not get blocked due to incompatible settings."
-msgstr "با این کار، اتصال شما به‌دلیل ناسازگاری تنظیمات مسدود نمی‌شود."
-
 msgid "This field is required"
 msgstr "پر کردن این فیلد الزامی است"
+
+msgid "This hides your custom tunnel IP and you can connect to it without having to disconnect."
+msgstr "این کار IP تونل سفارشی شما را پنهان می‌کند و می‌توانید بدون نیاز به قطع اتصال، به آن متصل شوید."
 
 msgid "This impacts your anonymity"
 msgstr "این مورد بر ناشناس‌ماندن شما تأثیر می‌گذارد"
@@ -3378,9 +4410,6 @@ msgstr "این مورد هم‌اکنون به‌عنوان گزینهٔ فعل�
 
 msgid "This might be due to censorship or network issues. Please try to:"
 msgstr "این ممکن است به دلیل سانسور یا مشکلات شبکه باشد. لطفاً موارد زیر را امتحان کنید:"
-
-msgid "This mode allows the app to automatically multihop through an additional server if needed to ensure your current settings work with your selected location."
-msgstr "این حالت به اپلیکیشن امکان می‌دهد تا در صورت نیاز، به‌طور خودکار و از طریق یک سرور اضافی، مسیریابی مالتی‌هاپ را انجام دهد تا از سازگاری تنظیمات فعلی شما با موقعیت مکانی انتخابی‌تان اطمینان حاصل شود."
 
 msgid "This will be indicated by the %1$s symbol."
 msgstr "این مورد با نماد %1$s مشخص خواهد شد."
@@ -3433,6 +4462,9 @@ msgstr "امکان دسترسی به API وجود ندارد"
 msgid "Unable to reach API, %s"
 msgstr "امکان دسترسی به API وجود ندارد، %s"
 
+msgid "Unable to save the configuration. Please correct the errors in the form and try again."
+msgstr "ذخیره پیکربندی امکان‌پذیر نیست. لطفاً خطاهای موجود در فرم را برطرف کرده و دوباره تلاش کنید."
+
 msgid "Unable to start tunnel connection. Please disable Always-on VPN before using Mullvad VPN."
 msgstr "نمی‌توان اتصال تونل را آغاز کرد. لطفاً قبل از استفاده از Mullvad VPN، گزینهٔ «VPN همیشه‌فعال» را غیرفعال کنید."
 
@@ -3469,6 +4501,9 @@ msgstr "در حال به‌روزرسانی فهرست سرورها در پس‌
 msgid "Use method"
 msgstr "استفاده از روش"
 
+msgid "Using Multihop with a custom WireGuard tunnel might result in connection instability"
+msgstr "استفاده از قابلیت مولتی‌هاپ همراه با تونل سفارشی WireGuard ممکن است باعث ناپایداری اتصال شود"
+
 msgid "VPN Settings not available on device"
 msgstr "تنظیمات VPN روی این دستگاه در دسترس نیست"
 
@@ -3489,6 +4524,9 @@ msgstr "محدوده معتبر برای همه سرورها: %s"
 
 msgid "Value: %s"
 msgstr "مقدار: %s"
+
+msgid "Verify your identity to view the private key"
+msgstr "برای مشاهده کلید خصوصی، هویت خود را تأیید کنید"
 
 msgid "Verifying API method..."
 msgstr "در حال بررسی روش API..."
@@ -3535,9 +4573,6 @@ msgstr "هنگامی که قابلیت مالتی‌هاپ روی حالت «ه�
 msgid "When multihop is set to “When needed” the app might use an additional server to make sure you connect to your selected location using DAITA."
 msgstr "وقتی حالت مالتی‌هاپ روی «در صورت نیاز» تنظیم شده باشد، برنامه ممکن است از یک سرور اضافی استفاده کند تا مطمئن شود که با استفاده از DAITA به موقعیت مکان انتخابی خود متصل می‌شوید."
 
-msgid "When selected, the app automatically picks a random server, prioritizing those closer to the exit location for better performance."
-msgstr "در صورت انتخاب، برنامه به‌طور خودکار یک سرور تصادفی را برمی‌گزیند و برای دستیابی به عملکرد بهتر، سرورهای نزدیک‌تر به موقعیت خروجی را در اولویت قرار می‌دهد."
-
 msgid "WireGuard port"
 msgstr "پورت ‏WireGuard"
 
@@ -3556,17 +4591,14 @@ msgstr "می‌توانید از طریق نمای حساب زمان بیشتر�
 msgid "You can either use our built-in content blockers or use a custom DNS server. This might cause issues on certain websites, services, and apps."
 msgstr "شما می‌توانید از مسدودکننده‌های محتوای داخلی ما استفاده کنید یا از یک سرور DNS سفارشی استفاده کنید. این ممکن است در بعضی از وب‌سایت‌ها، سرویس‌ها و برنامه‌ها مشکل ایجاد کند."
 
+msgid "You must add at least one peer."
+msgstr "باید حداقل یک همتا اضافه کنید."
+
 msgid "You will lose access to this account on all devices."
 msgstr "دسترسی به این حساب را در همه دستگاه‌ها از دست خواهید داد."
 
 msgid "You will lose your remaining"
 msgstr "روزهای باقی‌مانده خود را از دست خواهید داد"
-
-msgid "Your current filters were applied to both entry and exit locations."
-msgstr "فیلترهای فعلی شما برای هر دو مکان ورودی و خروجی اعمال شدند."
-
-msgid "Your device"
-msgstr "دستگاه شما"
 
 msgid "Your device (%s)"
 msgstr "دستگاه شما (%s)"
@@ -3648,7 +4680,13 @@ msgid_plural "Account credit expires in %d hours"
 msgstr[0] "اعتبار حساب تا یک ساعت دیگر منقضی می‌شود"
 msgstr[1] "اعتبار حساب تا %d ساعت دیگر منقضی می‌شود"
 
+msgid "Peer"
+msgid_plural "Peer %d"
+msgstr[0] "همتا"
+msgstr[1] "همتا %d"
+
 msgid "You will lose your remaining day."
 msgid_plural "You will lose your remaining %d days."
 msgstr[0] "روز باقی‌مانده خود را از دست خواهید داد."
 msgstr[1] "%d روز باقی‌مانده خود را از دست خواهید داد."
+

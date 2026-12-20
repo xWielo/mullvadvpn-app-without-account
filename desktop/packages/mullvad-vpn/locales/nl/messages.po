@@ -10,10 +10,13 @@ msgstr ""
 "Project-Id-Version: mullvad-app\n"
 "Language-Team: Dutch\n"
 "Language: nl_NL\n"
-"PO-Revision-Date: 2026-10-19 06:47\n"
+"PO-Revision-Date: 2026-12-16 07:55\n"
 
 msgid "%(amount)d more..."
 msgstr "Nog %(amount)d..."
+
+msgid "%(duration)s was added, account paid until %(expiry)s."
+msgstr "%(duration)s is toegevoegd, account betaald tot %(expiry)s."
 
 #. The label for the WireGuard port option.
 #. Available placeholders:
@@ -51,8 +54,17 @@ msgid_plural "%d years left"
 msgstr[0] "1 jaar resterend"
 msgstr[1] "%d jaar resterend"
 
+msgid "Account paid until %(expiry)s."
+msgstr "Account betaald tot %(expiry)s."
+
+msgid "Account settings"
+msgstr "Accountinstellingen"
+
 msgid "Add"
 msgstr "Toevoegen"
+
+msgid "Always"
+msgstr "Altijd"
 
 msgid "Any"
 msgstr "Elke"
@@ -62,6 +74,9 @@ msgstr "Toevoegen"
 
 msgid "Automatic"
 msgstr "Automatisch"
+
+msgid "Automatic (%(location)s)"
+msgstr "Automatisch (%(location)s)"
 
 msgid "Back"
 msgstr "Terug"
@@ -74,6 +89,9 @@ msgstr "Internet blokkeren"
 
 msgid "Buy credit"
 msgstr "Krediet kopen"
+
+msgid "Buy more credit"
+msgstr "Meer krediet kopen"
 
 msgid "Cancel"
 msgstr "Annuleren"
@@ -101,6 +119,9 @@ msgstr "Bezig met verbinden"
 
 msgid "CONNECTING..."
 msgstr "VERBINDEN..."
+
+msgid "Continue"
+msgstr "Doorgaan"
 
 msgid "Create"
 msgstr "Maken"
@@ -156,9 +177,6 @@ msgstr "Bewerken"
 msgid "Enable"
 msgstr "Inschakelen"
 
-msgid "Enable anyway"
-msgstr "Toch inschakelen"
-
 #. Error message shown trying to login but the app fails
 #. to fetch the list of registered devices.
 msgid "Failed to fetch list of devices"
@@ -167,8 +185,8 @@ msgstr "Ophalen van lijst van apparaten mislukt"
 msgid "FAILED TO SECURE CONNECTION"
 msgstr "VERBINDING BEVEILIGEN MISLUKT"
 
-msgid "Filters"
-msgstr "Filters"
+msgid "Go back"
+msgstr "Terug"
 
 #. Button label for system settings.
 msgid "Go to System Settings"
@@ -183,11 +201,17 @@ msgstr "Gids"
 msgid "Import"
 msgstr "Importeren"
 
+msgid "Internet"
+msgstr "Internet"
+
 msgid "IPv4"
 msgstr "IPv4"
 
 msgid "IPv6"
 msgstr "IPv6"
+
+msgid "Kill switch"
+msgstr "Killswitch"
 
 msgid "Learn more"
 msgstr "Meer informatie"
@@ -198,6 +222,9 @@ msgstr "minder dan een dag"
 msgid "less than a day left"
 msgstr "minder dan een dag over"
 
+msgid "Lockdown mode"
+msgstr "Lockdownmodus"
+
 #. This refers to the multihop setting in the VPN settings view. This is
 #. displayed when the feature is on.
 msgid "Multihop"
@@ -205,6 +232,9 @@ msgstr "Multihop"
 
 msgid "Name"
 msgstr "Naam"
+
+msgid "Never"
+msgstr "Nooit"
 
 msgid "New list"
 msgstr "Nieuwe lijst"
@@ -239,8 +269,6 @@ msgstr "Wachtwoord"
 msgid "Port"
 msgstr "Poort"
 
-#. This refers to the quantum resistance setting in the WireGuard settings view.
-#. This is displayed when the feature is on.
 msgid "Quantum resistance"
 msgstr "Kwantumbestendigheid"
 
@@ -254,6 +282,10 @@ msgstr "Afsluiten"
 msgid "Reconnect"
 msgstr "Opnieuw verbinden"
 
+#. Button label in confirmation dialog that confirms a remove action.
+msgid "Remove"
+msgstr "Verwijderen"
+
 msgid "Remove from list"
 msgstr "Verwijderen uit lijst"
 
@@ -263,15 +295,20 @@ msgstr "Verplicht"
 msgid "Save"
 msgstr "Opslaan"
 
+msgid "Search entry location or server"
+msgstr "Zoek ingangslocatie of -server"
+
+msgid "Search exit location or server"
+msgstr "Zoek uitgangslocatie of -server"
+
 msgid "Search for..."
 msgstr "Zoeken naar..."
 
-#. Placeholder text for search field in select location view
-msgid "Search locations or servers"
-msgstr "Zoek locaties of servers"
-
 msgid "SECURE CONNECTION"
 msgstr "BEVEILIGDE VERBINDING"
+
+msgid "Selected"
+msgstr "Geselecteerd"
 
 #. Text for button that sets a location as entry relay.
 msgid "Set as entry"
@@ -299,6 +336,9 @@ msgstr "Probeer een andere zoekopdracht."
 msgid "Type"
 msgstr "Type"
 
+msgid "Unblock"
+msgstr "Deblokkeren"
+
 msgid "UNSECURED CONNECTION"
 msgstr "NIET-BEVEILIGDE VERBINDING"
 
@@ -307,6 +347,20 @@ msgstr "Gebruiken"
 
 msgid "Username"
 msgstr "Gebruikersnaam"
+
+msgid "When needed"
+msgstr "Wanneer nodig"
+
+msgid "Your device"
+msgstr "Uw apparaat"
+
+#. Accessibility label for carousel slides.
+#. Available placeholders:
+#. %(index)s - Will be replaced with the active slide number.
+#. %(total)s - Will be replaced with the total number of slides.
+msgctxt "accessibility"
+msgid "%(index)s of %(total)s"
+msgstr "%(index)s van %(total)s"
 
 #. Text for screen readers to describe the LWO settings navigation button.
 #. Available placeholders:
@@ -325,6 +379,11 @@ msgstr "%(title)s, weergave geladen"
 msgctxt "accessibility"
 msgid "%(wireguard)s port settings"
 msgstr "Instellingen %(wireguard)s-poort"
+
+#. Accessibility description for the list of active filters.
+msgctxt "accessibility"
+msgid "Active filters"
+msgstr "Actieve filters"
 
 #. This is an accessibility label for a button that adds a location to a custom list.
 #. Available placeholders:
@@ -345,10 +404,24 @@ msgctxt "accessibility"
 msgid "Add a new custom list"
 msgstr "Nieuwe aangepaste lijst toevoegen"
 
-#. Accessibility description for button clearing the ownership filter.
+#. Accessibility label for link to anti-censorship settings.
 msgctxt "accessibility"
-msgid "Clear ownership filter"
-msgstr "Filter voor eigendom wissen"
+msgid "Anti-censorship settings"
+msgstr "Anti-censuurinstellingen"
+
+#. Accessible explanation for the symbol indicating automatic multihop.
+msgctxt "accessibility"
+msgid "Automatic"
+msgstr "Automatisch"
+
+#. Accessible explanation for the symbol indicating automatic multihop.
+msgctxt "accessibility"
+msgid "Automatic multihop"
+msgstr "Automatische multihop"
+
+msgctxt "accessibility"
+msgid "Clear search"
+msgstr "Zoekopdracht wissen"
 
 msgctxt "accessibility"
 msgid "Close notification"
@@ -358,17 +431,54 @@ msgctxt "accessibility"
 msgid "Collapse %(location)s"
 msgstr "%(location)s samenvouwen"
 
-#. Accessibility label for a button that connects to a location.
+#. Label provided to accessibility tools such as screenreaders to inform the user
+#. that they can click the button to configure filters for the entry location.
+msgctxt "accessibility"
+msgid "Configure filters for entry location"
+msgstr "Configureer filters voor de ingangslocatie"
+
+#. Label provided to accessibility tools such as screenreaders to inform the user
+#. that they can click the button to configure filters for the exit location.
+msgctxt "accessibility"
+msgid "Configure filters for exit location"
+msgstr "Configureer filters voor de uitgangslocatie"
+
+#. Accessibility label for button that connects and sets an exit location.
+#. Available placeholders:
+#. %(location)s - The name of the location that will be connected to when the button is clicked.
+msgctxt "accessibility"
+msgid "Connect and use %(location)s as exit"
+msgstr "Maak verbinding en gebruik %(location)s als uitgang"
+
+#. Accessibility label for button that connects to a location.
 #. Available placeholders:
 #. %(location)s - The name of the location that will be connected to when the button is clicked.
 msgctxt "accessibility"
 msgid "Connect to %(location)s"
 msgstr "Verbinden met %(location)s"
 
+#. Accessibility label for button that connects to a location and uses an automatic entry.
+#. Available placeholders:
+#. %(location)s - The name of the location that will be connected to when the button is clicked.
+msgctxt "accessibility"
+msgid "Connect to %(location)s, will connect via an automatic entry"
+msgstr "Maak verbinding met %(location)s, maakt verbinding via een automatische instelling"
+
+#. Provided to accessibility tools such as screenreaders to describe a button
+#. which copies the account number to the clipboard.
+msgctxt "accessibility"
+msgid "Copy account number"
+msgstr "Accountnummer kopiëren"
+
 #. Accessibility label for a carousel that explains the DAITA feature to the user.
 msgctxt "accessibility"
 msgid "DAITA information carousel"
 msgstr "DAITA-informatiecarrousel"
+
+#. Accessibility label for link to DAITA settings.
+msgctxt "accessibility"
+msgid "DAITA settings"
+msgstr "DAITA-instellingen"
 
 #. Accessibility label for button to delete a custom list.
 #. The placeholder is replaced with the name of the custom list.
@@ -382,9 +492,22 @@ msgctxt "accessibility"
 msgid "Edit custom list %(listName)s"
 msgstr "Aangepaste lijst %(listName)s bewerken"
 
+#. Label provided to accessibility tools such as screenreaders to inform the user
+#. that entry location filters are disabled due to the use of the Automatic entry location.
+msgctxt "accessibility"
+msgid "Entry location filters are overridden due to use of Automatic entry location"
+msgstr "Ingangslocatiefilters worden genegeerd vanwege het gebruik van automatische ingangslocatie"
+
 msgctxt "accessibility"
 msgid "Expand %(location)s"
 msgstr "%(location)s uitvouwen"
+
+#. This is used by screenreaders to communicate the "x" button next to a saved account number.
+#. Available placeholders:
+#. %(accountNumber)s - the account number to the left of the button
+msgctxt "accessibility"
+msgid "Forget account number %(accountNumber)s"
+msgstr "Accountnummer %(accountNumber)s vergeten"
 
 #. Accessibility label for link to VPN settings where
 #. the user can change WireGuard port.
@@ -406,6 +529,42 @@ msgctxt "accessibility"
 msgid "Go to slide %(index)s"
 msgstr "Ga naar dia %(index)s"
 
+#. Provided to accessibility tools such as screenreaders to describe
+#. the button which obscures the account number.
+msgctxt "accessibility"
+msgid "Hide account number"
+msgstr "Accountnummer verbergen"
+
+#. Accessibility label for illustration of multihop entry set to automatic.
+msgctxt "accessibility"
+msgid "Illustration showing multihop entry set to automatic"
+msgstr "Illustratie die aangeeft dat de multihopingang op automatisch is ingesteld"
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "accessibility"
+msgid "Illustration showing separate filters for entry and exit locations"
+msgstr "Illustratie met afzonderlijke filters voor de in- en uitgangslocatie"
+
+#. Alt text for an illustration showing traffic when using multihop.
+msgctxt "accessibility"
+msgid "Illustration showing traffic when using multihop"
+msgstr "Illustratie die verkeer weergeeft bij gebruik van multihop"
+
+#. Alt text for an illustration showing traffic when using multihop with the "Always" mode enabled.
+msgctxt "accessibility"
+msgid "Illustration showing traffic when using multihop with the \"Always\" mode enabled"
+msgstr "Illustratie die verkeer weergeeft bij gebruik van multihop met de modus \"Altijd\" ingeschakeld"
+
+#. Alt text for an illustration showing traffic when using multihop with the "When needed" mode enabled.
+msgctxt "accessibility"
+msgid "Illustration showing traffic when using multihop with the \"When needed\" mode enabled"
+msgstr "Illustratie die verkeer weergeeft bij gebruik van multihop met de modus \"Wanneer nodig\" ingeschakeld"
+
+#. Alt text for an illustration showing traffic without using multihop.
+msgctxt "accessibility"
+msgid "Illustration showing traffic without using multihop"
+msgstr "Illustratie die verkeer weergeeft zonder multihop"
+
 #. Alt text for an illustration showing VPN traffic with DAITA.
 msgctxt "accessibility"
 msgid "Illustration showing VPN traffic with DAITA enabled"
@@ -416,9 +575,26 @@ msgctxt "accessibility"
 msgid "Illustration showing VPN traffic without DAITA"
 msgstr "Illustratie met VPN-verkeer zonder DAITA"
 
+#. This is used by screenreaders to communicate the login button.
+msgctxt "accessibility"
+msgid "Login"
+msgstr "Aanmelden"
+
+#. This is used by screenreaders to communicate logging in with a saved account number.
+#. Available placeholders:
+#. %(accountNumber)s - the saved account number
+msgctxt "accessibility"
+msgid "Login with account number %(accountNumber)s"
+msgstr "Aanmelden met accountnummer %(accountNumber)s"
+
 msgctxt "accessibility"
 msgid "More information"
 msgstr "Meer informatie"
+
+#. Accessibility label for a carousel that explains the multihop feature to the user.
+msgctxt "accessibility"
+msgid "Multihop information carousel"
+msgstr "Multihop-informatiecarrousel"
 
 #. Accessibility label for link to go to download page.
 msgctxt "accessibility"
@@ -467,6 +643,10 @@ msgctxt "accessibility"
 msgid "Previous slide"
 msgstr "Vorige dia"
 
+msgctxt "accessibility"
+msgid "Read more about the automatic entry location"
+msgstr "Lees meer over de automatische ingangslocatie"
+
 #. Accessibility label for button to remove a location from a custom list.
 #. The first placeholder is replaced with the name of the location.
 #. The second placeholder is replaced with the name of the custom list.
@@ -474,9 +654,39 @@ msgctxt "accessibility"
 msgid "Remove %(location)s from %(customList)s"
 msgstr "%(location)s verwijderen uit %(customList)s"
 
+#. Button action description provided to accessibility tools such as screen
+#. readers.
+#. Available placeholders:
+#. %(deviceName)s - The device name to remove.
+msgctxt "accessibility"
+msgid "Remove device named %(deviceName)s"
+msgstr "Apparaat met naam %(deviceName)s verwijderen"
+
 msgctxt "accessibility"
 msgid "Remove item"
 msgstr "Item verwijderen"
+
+#. Accessibility description for button removing the ownership filter.
+msgctxt "accessibility"
+msgid "Remove ownership filter"
+msgstr "Eigendomsfilter verwijderen"
+
+#. Accessibility description for button to remove the ownership filter
+#. when the filter is currently not active.
+msgctxt "accessibility"
+msgid "Remove ownership filter (inactive)"
+msgstr "Eigendomsfilter verwijderen (inactief)"
+
+#. Accessibility description for button removing the providers filter.
+msgctxt "accessibility"
+msgid "Remove providers filter"
+msgstr "Providersfilter verwijderen"
+
+#. Accessibility description for button to remove the providers filter
+#. when the filter is currently not active.
+msgctxt "accessibility"
+msgid "Remove providers filter (inactive)"
+msgstr "Providersfilter verwijderen (inactief)"
 
 msgctxt "accessibility"
 msgid "Select location. Current location is %(location)s"
@@ -486,13 +696,61 @@ msgctxt "accessibility"
 msgid "Shadowsocks settings"
 msgstr "Shadowsocks-instellingen"
 
+#. Provided to accessibility tools such as screenreaders to describe
+#. the button which unobscures the account number.
+msgctxt "accessibility"
+msgid "Show account number"
+msgstr "Accountnummer weergeven"
+
 msgctxt "accessibility"
 msgid "UDP-over-TCP settings"
 msgstr "UDP-over-TCP-instellingen"
 
+#. Accessibility label for button that sets an entry location.
+#. Available placeholders:
+#. %(location)s - The name of the location that will be connected to when the button is clicked.
+msgctxt "accessibility"
+msgid "Use %(location)s as entry"
+msgstr "%(location)s gebruiken als ingang"
+
+msgctxt "accessibility"
+msgid "Use automatic entry location"
+msgstr "Automatische ingangslocatie gebruiken"
+
 msgctxt "accessibility"
 msgid "Use the right arrow key to focus the settings button."
 msgstr "Gebruik de pijl naar rechts om de instellingenknop te focussen."
+
+#. Title label in navigation bar
+msgctxt "account-view"
+msgid "Account"
+msgstr "Account"
+
+msgctxt "account-view"
+msgid "Account number"
+msgstr "Accountnummer"
+
+msgctxt "account-view"
+msgid "Currently unavailable"
+msgstr "Momenteel niet beschikbaar"
+
+#. Button label for logging out.
+msgctxt "account-view"
+msgid "Log out"
+msgstr "Afmelden"
+
+#. Link text in the account view to navigate to the manage devices view.
+msgctxt "account-view"
+msgid "Manage devices"
+msgstr "Apparaten beheren"
+
+msgctxt "account-view"
+msgid "OUT OF TIME"
+msgstr "GEEN TIJD MEER"
+
+msgctxt "account-view"
+msgid "Paid until"
+msgstr "Betaald tot"
 
 #. Page title for anti censorship settings view
 msgctxt "anti-censorship-view"
@@ -742,6 +1000,11 @@ msgctxt "app-info-view"
 msgid "Enable to get notified when new beta versions of the app are released."
 msgstr "Schakel dit in om een melding te ontvangen wanneer er nieuwe bètaversies van de app worden uitgebracht."
 
+#. Label for migrated settings list item.
+msgctxt "app-info-view"
+msgid "Migrated settings"
+msgstr "Gemigreerde instellingen"
+
 msgctxt "app-info-view"
 msgid "This option is unavailable while using a beta version."
 msgstr "Deze optie is niet beschikbaar in een bètaversie."
@@ -934,6 +1197,22 @@ msgctxt "app-upgrade-view"
 msgid "You are using the latest version"
 msgstr "U gebruikt de laatste versie"
 
+msgctxt "auth-failure"
+msgid "Blocking internet: account is out of time"
+msgstr "Internet geblokkeerd: account heeft geen tijd meer"
+
+msgctxt "auth-failure"
+msgid "Too many simultaneous connections on this account. Disconnect another device or try connecting again shortly."
+msgstr "Te veel gelijktijdige verbindingen op dit account. Verbreek de verbinding van een ander apparaat of probeer later opnieuw te verbinden."
+
+msgctxt "auth-failure"
+msgid "Unable to authenticate account. Please send a problem report."
+msgstr "Kan account niet verifiëren. Stuur een probleemrapport."
+
+msgctxt "auth-failure"
+msgid "You are logged in with an invalid account number. Please log out and try another one."
+msgstr "U bent aangemeld met een ongeldig accountnummer. Meld af en probeer een ander account."
+
 #. Text displayed when there are no updates for this platform in the app version
 msgctxt "changelog-view"
 msgid "No updates or changes were made in this release for this platform."
@@ -958,15 +1237,89 @@ msgctxt "connect-view"
 msgid "Active features"
 msgstr "Actieve functies"
 
-#. This is used as a feature indicator to show that multihop is used
-#. to enable the connection.
 msgctxt "connect-view"
-msgid "Automatic multihop"
-msgstr "Automatische multihop"
+msgid "Congrats!"
+msgstr "Gefeliciteerd!"
 
 msgctxt "connect-view"
 msgid "Connection details"
 msgstr "Verbindingsgegevens"
+
+#. Button label for disconnecting from the VPN.
+msgctxt "connect-view"
+msgid "Disconnect"
+msgstr "Verbinding verbreken"
+
+msgctxt "connect-view"
+msgid "Either buy credit on our website or redeem a voucher."
+msgstr "Koop krediet op onze website of wissel een voucher in."
+
+msgctxt "connect-view"
+msgid "Enter voucher code"
+msgstr "Vouchercode invoeren"
+
+msgctxt "connect-view"
+msgid "Go ahead and start using the app to begin reclaiming your online privacy."
+msgstr "Ga aan de slag en gebruik de app om uw privacy op internet terug te claimen."
+
+msgctxt "connect-view"
+msgid "Here’s your account number. Save it!"
+msgstr "Hier is uw accountnummer. Sla het op!"
+
+#. Button label for opening privacy information link.
+msgctxt "connect-view"
+msgid "Learn about privacy"
+msgstr "Meer informatie over privacy"
+
+msgctxt "connect-view"
+msgid "Out of time"
+msgstr "Geen tijd meer"
+
+#. Button label for navigating to the voucher redemption view.
+msgctxt "connect-view"
+msgid "Redeem voucher"
+msgstr "Voucher inwisselen"
+
+msgctxt "connect-view"
+msgid "Remember, turning it off will allow network traffic while the VPN is disconnected until you turn it back on under Advanced settings."
+msgstr "Onthoud dat dit uitschakelen netwerkverkeer toelaat terwijl de verbinding met de VPN verbroken is tot u dit weer inschakelt onder Geavanceerde instellingen."
+
+#. Button label for starting the app.
+msgctxt "connect-view"
+msgid "Start using the app"
+msgstr "Ga aan de slag met de app"
+
+msgctxt "connect-view"
+msgid "Time was successfully added"
+msgstr "Tijd is toegevoegd"
+
+msgctxt "connect-view"
+msgid "To add more, you will need to disconnect and access the Internet with an unsecure connection."
+msgstr "Om meer toe te voegen, moet u de verbinding verbreken en het internet gebruiken via een onveilige verbinding."
+
+msgctxt "connect-view"
+msgid "To continue your journey as a privacy ninja, visit our website to pick up other privacy-friendly habits and tools."
+msgstr "Bezoek onze website om uw reis als privacyninja voort te zetten en andere privacyvriendelijke gewoonten en tools op te pikken."
+
+msgctxt "connect-view"
+msgid "To start using the app, you first need to add time to your account."
+msgstr "Om de app te gebruiken, moet u eerst tijd toevoegen aan uw account."
+
+msgctxt "connect-view"
+msgid "Voucher was successfully redeemed"
+msgstr "Voucher is ingewisseld"
+
+msgctxt "connect-view"
+msgid "You have no more VPN time left on this account."
+msgstr "U hebt geen VPN-tijd meer op dit account."
+
+msgctxt "connect-view"
+msgid "You need to disable \"Lockdown mode\" in order to access the Internet to add time."
+msgstr "U moet \"Lockdownmodus\" uitschakelen voor toegang tot het internet om tijd toe te voegen."
+
+msgctxt "connect-view"
+msgid "You’re all set!"
+msgstr "U bent er helemaal klaar voor!"
 
 #. The hostname line displayed below the country on the main screen
 #. Available placeholders:
@@ -1063,6 +1416,126 @@ msgctxt "custom-list-feature"
 msgid "Relay"
 msgstr "Relay"
 
+#. Button for continuing login process.
+msgctxt "device-management"
+msgid "Continue with login"
+msgstr "Doorgaan met aanmelden"
+
+#. Label informing the user when a device was created.
+#. Available placeholders:
+#. %(createdDate)s - The creation date of the device.
+msgctxt "device-management"
+msgid "Created: %(createdDate)s"
+msgstr "Gemaakt: %(createdDate)s"
+
+#. Label indicating that this device is the current device.
+msgctxt "device-management"
+msgid "Current device"
+msgstr "Huidig apparaat"
+
+msgctxt "device-management"
+msgid "Device is inactive"
+msgstr "Apparaat is niet actief"
+
+msgctxt "device-management"
+msgid "Device name"
+msgstr "Apparaatnaam"
+
+#. A label that will display the newly created device name to inform the user
+#. about it.
+#. Available placeholders:
+#. %(deviceName)s - The name of the current device
+msgctxt "device-management"
+msgid "Device name: %(deviceName)s"
+msgstr "Apparaatnaam: %(deviceName)s"
+
+msgctxt "device-management"
+msgid "Failed to remove device"
+msgstr "Verwijderen van apparaat mislukt"
+
+#. Button label for navigating to login.
+msgctxt "device-management"
+msgid "Go to login"
+msgstr "Ga naar aanmelden"
+
+msgctxt "device-management"
+msgid "Going to login will unblock the Internet on this device."
+msgstr "Als u naar aanmelden gaat, wordt het blokkeren van internet op dit apparaat opgeheven."
+
+msgctxt "device-management"
+msgid "If you log out, the device and the device name is removed. When you log back in again, the device will get a new name."
+msgstr "Als u zich afmeldt, worden het apparaat en de apparaatnaam verwijderd. Wanneer u zich weer aanmeldt, krijgt het apparaat een nieuwe naam."
+
+#. Title label in navigation bar for the manage devices view.
+#. Title text in the manage devices view
+msgctxt "device-management"
+msgid "Manage devices"
+msgstr "Apparaten beheren"
+
+msgctxt "device-management"
+msgid "Please log out of at least one by removing it from the list below. You can find the corresponding device name under the device’s Account settings."
+msgstr "Meld u bij minstens één apparaat af door het te verwijderen uit de onderstaande lijst. U kunt de bijbehorende apparaatnaam vinden in de accountinstellingen van het apparaat."
+
+#. Button label for confirming removing a device.
+msgctxt "device-management"
+msgid "Remove"
+msgstr "Verwijderen"
+
+#. Text displayed above button which logs out another device.
+#. The text enclosed in "<b></b>" will appear bold.
+#. Available placeholders:
+#. %(deviceName)s - The name of the device to log out.
+msgctxt "device-management"
+msgid "Remove <em>%(deviceName)s?</em>"
+msgstr "<em>%(deviceName)s</em> verwijderen?"
+
+#. Page title informing user that enough devices has been removed to continue
+#. login process.
+msgctxt "device-management"
+msgid "Super!"
+msgstr "Super!"
+
+msgctxt "device-management"
+msgid "The device will be removed from the list and logged out."
+msgstr "Het apparaat wordt verwijderd uit de lijst en afgemeld."
+
+msgctxt "device-management"
+msgid "This is the name assigned to the device. Each device logged in on a Mullvad account gets a unique name that helps you identify it when you manage your devices in the app or on the website."
+msgstr "Dit is de naam die aan het apparaat is toegewezen. Elk apparaat dat is aangemeld op een Mullvad-account, krijgt een unieke naam waarmee u het kunt identificeren wanneer u uw apparaten beheert in de app of op de website."
+
+msgctxt "device-management"
+msgid "Time left: %(timeLeft)s"
+msgstr "Resterende tijd: %(timeLeft)s"
+
+#. Page title informing user that the login failed due to too many registered
+#. devices on account.
+msgctxt "device-management"
+msgid "Too many devices"
+msgstr "Te veel apparaten"
+
+#. Button text to retry fetching devices.
+msgctxt "device-management"
+msgid "Try again"
+msgstr "Opnieuw proberen"
+
+#. Subtitle text in the manage devices view, explaining
+#. devices and what they can do in the manage devices view.
+msgctxt "device-management"
+msgid "View and manage all your logged in devices. You can have up to 5 devices on one account at a time. Each device gets a name when logged in to help you tell them apart easily."
+msgstr "Bekijk en beheer al uw aangemelde apparaten. Eén account kan maximaal 5 apparaten tegelijkertijd bevatten. Elk apparaat krijgt bij aanmelding een naam, zodat u ze eenvoudig uit elkaar kunt houden."
+
+msgctxt "device-management"
+msgid "You can have up to 5 devices logged in on one Mullvad account."
+msgstr "U kunt maximaal 5 apparaten aangemeld hebben op één Mullvad-account."
+
+msgctxt "device-management"
+msgid "You can now continue logging in on this device."
+msgstr "U kunt nu doorgaan met het aanmelden bij dit apparaat."
+
+msgctxt "device-management"
+msgid "You have removed this device. To connect again, you will need to log back in."
+msgstr "U hebt dit apparaat verwijderd. U moet zich opnieuw aanmelden om het opnieuw te verbinden."
+
 #. The message displayed to the user in case of critical error in the GUI
 #. Available placeholders:
 #. %(email)s - support email
@@ -1070,14 +1543,24 @@ msgctxt "error-boundary-view"
 msgid "Something went wrong. Please contact us at %(email)s"
 msgstr "Er is iets misgelopen. Neem contact met ons op via %(email)s"
 
-#. Title label in navigation bar
+#. Title label in navigation bar for entry location filters
 msgctxt "filter-nav"
-msgid "Filter"
-msgstr "Filter"
+msgid "Entry filter"
+msgstr "Ingangsfilter"
+
+#. Title label in navigation bar for exit location filters
+msgctxt "filter-nav"
+msgid "Exit filter"
+msgstr "Uitgangsfilter"
 
 msgctxt "filter-view"
 msgid "All providers"
 msgstr "Alle aanbieders"
+
+#. Info text describing that filters are not applied when an automatic location is used.
+msgctxt "filter-view"
+msgid "Filters are overridden when using an automatic location"
+msgstr "Filters worden overschreven wanneer u een automatische locatie gebruikt"
 
 msgctxt "filter-view"
 msgid "Mullvad owned only"
@@ -1103,6 +1586,10 @@ msgctxt "filter-view"
 msgid "Rented only"
 msgstr "Alleen gehuurde"
 
+msgctxt "in-app-notifications"
+msgid "%(duration)s. Buy more credit."
+msgstr "%(duration)s. Koop meer krediet."
+
 #. Notification subtitle when the app upgrade is ready to install.
 #. Available placeholders:
 #. - %(suggestedUpgradeVersion)s: Upgrade version to be installed.
@@ -1110,9 +1597,16 @@ msgctxt "in-app-notifications"
 msgid "%(suggestedUpgradeVersion)s is ready to be installed."
 msgstr "%(suggestedUpgradeVersion)s kan geïnstalleerd worden."
 
+#. Message shown in the in-app notification when Lockdown mode is enabled and the internet is blocked.
+#. Available placeholders:
+#. %(lockdownModeSettingName)s - The name of the Lockdown mode setting
 msgctxt "in-app-notifications"
-msgid "<a>%(lockdownModeSettingName)s</a> is enabled. Please click “Connect“ or disable “%(lockdownModeSettingName)s“ to unblock internet."
-msgstr "<a>%(lockdownModeSettingName)s</a> is ingeschakeld. Klik op \"Verbinden\" of schakel \"%(lockdownModeSettingName)s\" uit om het internet te deblokkeren."
+msgid "<a>%(lockdownModeSettingName)s</a> is enabled. Connect to a location or disable %(lockdownModeSettingName)s to unblock the internet. Apps excluded with split tunneling might not work properly in this mode."
+msgstr "<a>%(lockdownModeSettingName)s</a> is ingeschakeld. Maak verbinding met een locatie of schakel %(lockdownModeSettingName)s uit om de internettoegang te deblokkeren. Apps die zijn uitgesloten via split tunneling werken in deze modus mogelijk niet naar behoren."
+
+msgctxt "in-app-notifications"
+msgid "ACCOUNT CREDIT EXPIRES SOON"
+msgstr "ACCOUNTKREDIET VERVALT BINNENKORT"
 
 msgctxt "in-app-notifications"
 msgid "APP IS OUT OF SYNC"
@@ -1130,6 +1624,10 @@ msgstr "INTERNET GEBLOKKEERD"
 msgctxt "in-app-notifications"
 msgid "Click here to install update."
 msgstr "Klik hier om de update te installeren."
+
+msgctxt "in-app-notifications"
+msgid "Click here to read more"
+msgstr "Klik hier voor meer informatie"
 
 #. Notification subtitle when the installer failed.
 msgctxt "in-app-notifications"
@@ -1198,6 +1696,10 @@ msgid "NETWORK TRAFFIC MIGHT BE LEAKING"
 msgstr "NETWERKVERKEER KAN LEKKEN"
 
 msgctxt "in-app-notifications"
+msgid "NEW DEVICE CREATED"
+msgstr "NIEUW APPARAAT GEMAAKT"
+
+msgctxt "in-app-notifications"
 msgid "NEW VERSION INSTALLED"
 msgstr "NIEUWE VERSIE GEÏNSTALLEERD"
 
@@ -1209,6 +1711,10 @@ msgstr "Sluit en herstart de app."
 msgctxt "in-app-notifications"
 msgid "READY TO INSTALL UPDATE"
 msgstr "KLAAR OM UPDATE TE INSTALLEREN"
+
+msgctxt "in-app-notifications"
+msgid "RESOLVE CONNECTION ISSUES"
+msgstr "VERBINDINGSPROBLEMEN OPLOSSEN"
 
 #. Accessibility label for the button to retry download of the installer.
 msgctxt "in-app-notifications"
@@ -1224,6 +1730,18 @@ msgstr "Probeer de installatie opnieuw"
 msgctxt "in-app-notifications"
 msgid "Send problem report"
 msgstr "Probleemrapport sturen"
+
+msgctxt "in-app-notifications"
+msgid "SETTINGS MIGRATED"
+msgstr "INSTELLINGEN GEMIGREERD"
+
+msgctxt "in-app-notifications"
+msgid "Some of your settings have been migrated, please review the changes and resolve any issues."
+msgstr "Een aantal van uw instellingen is gemigreerd. Controleer de wijzigingen en los eventuele problemen op."
+
+msgctxt "in-app-notifications"
+msgid "Some of your settings have been migrated, please review the changes."
+msgstr "Een aantal van uw instellingen is gemigreerd. Controleer de wijzigingen."
 
 #. Notification subtitle when the installer verification failed.
 msgctxt "in-app-notifications"
@@ -1246,6 +1764,13 @@ msgstr "Het installatieprogramma is niet gestart."
 msgctxt "in-app-notifications"
 msgid "The selected %(wireGuard)s port is not supported, please <a>change it under VPN settings.</a>"
 msgstr "De geselecteerde %(wireGuard)s-poort wordt niet ondersteund. <a>Wijzig de poort bij de VPN-instellingen.</a>"
+
+#. Notification text when a new device has been created.
+#. Available placeholders:
+#. - %(deviceName)s: Name of created device.
+msgctxt "in-app-notifications"
+msgid "This device is now named <em>%(deviceName)s</em>. See more under <a>Manage devices</a> in Account."
+msgstr "De naam van dit apparaat is nu <em>%(deviceName)s</em>. Bekijk er meer onder <a>Apparaten beheren</a> in Account."
 
 #. The in-app banner displayed to the user when the app beta update is
 #. available.
@@ -1282,6 +1807,28 @@ msgstr "VERIFICATIE AFGEROND! INSTALLATIEPROGRAMMA WORDT GESTART..."
 msgctxt "in-app-notifications"
 msgid "VERIFICATION FAILED"
 msgstr "VERIFICATIE MISLUKT"
+
+#. Third paragraph of description text in kill switch view.
+#. Available placeholders:
+#. %(killSwitchSettingName)s - The name of the Kill switch setting
+#. %(lockdownModeSettingName)s - The name of the Lockdown mode setting
+msgctxt "kill-switch-view"
+msgid "The %(killSwitchSettingName)s doesn’t protect you if you manually disconnect or quit the app. If that’s something you want, you can enable %(lockdownModeSettingName)s."
+msgstr "De %(killSwitchSettingName)s biedt geen bescherming als u de verbinding handmatig verbreekt of de app afsluit. Als u dat wel wilt, kunt u %(lockdownModeSettingName)s inschakelen."
+
+#. Second paragraph of description text in kill switch view.
+#. Available placeholders:
+#. %(killSwitchSettingName)s - The name of the Kill switch setting
+msgctxt "kill-switch-view"
+msgid "The %(killSwitchSettingName)s is a core part of the app’s leak prevention, and can’t be disabled."
+msgstr "De %(killSwitchSettingName)s is een essentieel onderdeel van de lekpreventie van de app en kan niet worden uitgeschakeld."
+
+#. First paragraph of description text in kill switch view.
+#. Available placeholders:
+#. %(killSwitchSettingName)s - The name of the Kill switch setting
+msgctxt "kill-switch-view"
+msgid "The %(killSwitchSettingName)s is active while you’re connected to the VPN. It automatically blocks all network traffic if your network, internet connection or the VPN tunnel stops working. Once your connection is restored, the app will unblock your traffic."
+msgstr "De %(killSwitchSettingName)s is actief zolang u verbonden bent met de VPN. Deze functie blokkeert automatisch al het netwerkverkeer als uw netwerk, internetverbinding of de VPN-tunnel niet meer werkt. Wanneer uw verbinding is hersteld, geeft de app uw netwerkverkeer weer vrij."
 
 #. Status text app is trying to connect to the system service.
 msgctxt "launch-view"
@@ -1379,6 +1926,135 @@ msgctxt "locations-feature"
 msgid "Exit"
 msgstr "Uitgang"
 
+msgctxt "locations-feature"
+msgid "You currently have entry filters applied. Switching to “When needed”, the app will ignore filter settings for the entry server that is being automatically selected."
+msgstr "Er zijn momenteel ingangsfilters toegepast. Als u overschakelt naar \"Wanneer nodig\", negeert de app de filterinstellingen voor de ingangsserver die automatisch wordt geselecteerd."
+
+#. This is a warning message shown when the app is blocking the users
+#. internet connection while logged out.
+#. Available placeholder:
+#. %(lockdownModeSettingName)s - The translation of "Lockdown mode"
+msgctxt "login-view"
+msgid "<b>%(lockdownModeSettingName)s</b> is enabled. Disable it to unblock your connection."
+msgstr "<b>%(lockdownModeSettingName)s</b> is ingeschakeld. Schakel het uit om uw verbinding te deblokkeren."
+
+msgctxt "login-view"
+msgid "Account created"
+msgstr "Account aangemaakt"
+
+msgctxt "login-view"
+msgid "Checking account number"
+msgstr "Accountnummer wordt gecontroleerd"
+
+#. Text in button that allows user to create a new account.
+msgctxt "login-view"
+msgid "Create a new account"
+msgstr "Nieuw account aanmaken"
+
+#. Button which confirms the action to create a new account.
+msgctxt "login-view"
+msgid "Create new account"
+msgstr "Nieuw account aanmaken"
+
+msgctxt "login-view"
+msgid "Creating account..."
+msgstr "Account aanmaken..."
+
+#. Text that asks the user if they really want to create a new account.
+msgctxt "login-view"
+msgid "Do you want to create a new account?"
+msgstr "Wilt u een nieuw account aanmaken?"
+
+#. Text that asks the user if they really want to remove the saved account.
+msgctxt "login-view"
+msgid "Do you want to remove the saved account number?"
+msgstr "Wilt u het opgeslagen accountnummer verwijderen?"
+
+msgctxt "login-view"
+msgid "Enter your account number"
+msgstr "Voer uw accountnummer in"
+
+msgctxt "login-view"
+msgid "Error"
+msgstr "Fout"
+
+msgctxt "login-view"
+msgid "Failed to create account"
+msgstr "Account aanmaken mislukt"
+
+msgctxt "login-view"
+msgid "Finishing upgrade."
+msgstr "Upgrade voltooien."
+
+#. Error message shown above login input when trying to login with a
+#. non-existent account number.
+msgctxt "login-view"
+msgid "Invalid account number"
+msgstr "Ongeldig accountnummer"
+
+msgctxt "login-view"
+msgid "Logged in"
+msgstr "Aangemeld"
+
+msgctxt "login-view"
+msgid "Logging in..."
+msgstr "Aanmelden..."
+
+#. Label for the login button.
+msgctxt "login-view"
+msgid "Login"
+msgstr "Aanmelden"
+
+msgctxt "login-view"
+msgid "Login failed"
+msgstr "Aanmelden mislukt"
+
+#. Text shown between two horizontal lines above the "create account" button.
+#. In this context it is used to separate the users alternative of logging in
+#. or creating a new account, "Login or Create a new account".
+msgctxt "login-view"
+msgid "Or"
+msgstr "of"
+
+#. This is a warning message shown when the app is blocking the users
+#. internet connection while logged out.
+msgctxt "login-view"
+msgid "Our kill switch is currently blocking your connection."
+msgstr "Uw verbinding wordt momenteel geblokkeerd door onze kill-switch."
+
+msgctxt "login-view"
+msgid "Please wait"
+msgstr "Een moment geduld"
+
+#. Text that informs the user about the consequences of clearing the saved
+#. account number.
+msgctxt "login-view"
+msgid "Removing the saved account number from this device cannot be undone."
+msgstr "Als u het opgeslagen accountnummer van dit apparaat verwijdert, kan dat niet ongedaan worden gemaakt."
+
+#. Error message shown above login input when trying to login to an account
+#. with too many registered devices.
+msgctxt "login-view"
+msgid "Too many devices"
+msgstr "Te veel apparaten"
+
+msgctxt "login-view"
+msgid "Unknown error"
+msgstr "Onbekende fout"
+
+msgctxt "login-view"
+msgid "Upgrading..."
+msgstr "Upgraden..."
+
+msgctxt "login-view"
+msgid "Valid account number"
+msgstr "Geldig accountnummer"
+
+#. Text that informs the users about consequences of creating a new account.
+msgctxt "login-view"
+msgid "You already have a saved account number, by creating a new account the saved account number will be removed from this device. This cannot be undone."
+msgstr "U hebt al een opgeslagen accountnummer. Als u een nieuw account aanmaakt, wordt het opgeslagen accountnummer verwijderd van dit apparaat. Dit kan niet ongedaan worden gemaakt."
+
 #. The title for the LWO port selector.
 msgctxt "lwo-settings-view"
 msgid "Port"
@@ -1406,10 +2082,171 @@ msgctxt "lwo-settings-view"
 msgid "Valid ranges: %(portRanges)s"
 msgstr "Geldige bereiken: %(portRanges)s"
 
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "\"Direct only\" removed"
+msgstr "\"Alleen rechtstreeks\" verwijderd"
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Attention: In this mode, filters are ignored for the additional server."
+msgstr "Let op: in deze modus worden filters genegeerd voor de extra server."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Attention: With the \"Automatic\" location, filters are ignored for the entry server."
+msgstr "Let op: met de locatie \"Automatisch\" worden filters voor de ingangsserver genegeerd."
+
+#. Label for button that changes the multihop mode to "when needed" in migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Change to \"When needed\""
+msgstr "Wijzigen naar \"Wanneer nodig\""
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Filters can now be set separately for entry and exit locations"
+msgstr "Filter kunnen nu afzonderlijke worden ingesteld voor in- en uitgangslocaties"
+
+#. Title for the migrated settings view
+msgctxt "migrated-settings-view"
+msgid "Migrated settings"
+msgstr "Gemigreerde instellingen"
+
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Multihop entry set to \"Automatic\""
+msgstr "Multihopingang ingesteld op \"Automatisch\""
+
+#. Description of the new multihop mode "Never".
+msgctxt "migrated-settings-view"
+msgid "Multihop is disabled. Your selected location must support all active settings in order to establish a connection."
+msgstr "Multihop is uitgeschakeld. De door u geselecteerde locatie moet alle actieve instellingen ondersteunen om een verbinding tot stand te kunnen brengen."
+
+#. Description of the new multihop mode "Always".
+msgctxt "migrated-settings-view"
+msgid "Multihop is enabled. Your connection is routed through an entry server before exiting through the selected location."
+msgstr "Multihop is ingeschakeld. Uw verbinding wordt via een ingangsserver geleid voordat deze via de geselecteerde locatie eruit gaat."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Multihop is now split into three modes: When needed, Always, and Never. This gives you more flexibility with your connection preferences."
+msgstr "Multihop is nu onderverdeeld in drie modussen: Wanneer nodig, Altijd en Nooit. Dit biedt u meer flexibiliteit voor uw verbindingsvoorkeuren."
+
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "New multihop modes"
+msgstr "Nieuwe multihopmodussen"
+
+#. Description shown in migration wizard when there are no migrations available.
+msgctxt "migrated-settings-view"
+msgid "No settings migrations are available."
+msgstr "Er zijn geen instellingenmigraties beschikbaar."
+
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Separate filters"
+msgstr "Afzonderlijke filters"
+
+#. Label for button that changes the multihop entry server to automatic in migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Set entry to \"Automatic\""
+msgstr "Ingang instellen op \"Automatisch\""
+
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Suggested multihop entry"
+msgstr "Aanbevolen multihopingang"
+
+#. Title shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Suggested multihop mode"
+msgstr "Aanbevolen multihopmodus"
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "The DAITA sub-setting \"Direct only\" has been removed and simplified to avoid blocking connections. Instead with DAITA enabled, you make this option with the multihop setting."
+msgstr "De DAITA-subinstelling \"Alleen rechtstreeks\" is verwijderd en vereenvoudigd om te voorkomen dat verbindingen worden geblokkeerd. In plaats daarvan stelt u, wanneer DAITA is ingeschakeld, deze optie in via de multihopinstelling."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "The multihop mode \"Always\" now features an \"Automatic\" location for the entry server selection."
+msgstr "De multihopmodus \"Altijd\" beschikt nu over een locatie \"Automatisch\" voor de selectie van de ingangsserver."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "This mode allows the app to automatically multihop through an additional server if needed to ensure your current settings work with your selected location."
+msgstr "In deze modus kan de app indien nodig automatisch multihoppen via een extra server om ervoor te zorgen dat uw huidige instellingen compatibel zijn met de door u geselecteerde locatie."
+
+msgctxt "migrated-settings-view"
+msgid "This will be indicated by the <img></img> symbol."
+msgstr "Dit wordt aangegeven door het symbool <img></img>."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "To avoid getting blocked, we recommend that you set your multihop mode to \"When needed\"."
+msgstr "Om te voorkomen dat u wordt geblokkeerd, raden we u aan uw multihopmodus in te stellen op \"Wanneer nodig\"."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "To avoid having to change the entry server manually, we recommend you set the multihop entry server to \"Automatic\"."
+msgstr "Om te voorkomen dat u de ingangsserver handmatig moet wijzigen, raden we u aan de multihopingangsserver in te stellen op \"Automatisch\"."
+
+#. Description of the new multihop mode "When needed".
+msgctxt "migrated-settings-view"
+msgid "To ensure your current settings work with your selected location, and to avoid blocking your connection, the app might automatically enable multihop via a different entry server."
+msgstr "Om ervoor te zorgen dat uw huidige instellingen werken op de door u gekozen locatie en om te voorkomen dat uw verbinding wordt geblokkeerd, kan de app automatisch multihop inschakelen via een andere ingangsserver."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "When multihop is set to \"Always\" or \"Never\" you must manually select a DAITA server."
+msgstr "Wanneer multihop is ingesteld op \"Altijd\" of \"Nooit\", moet u handmatig een DAITA-server selecteren."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "When multihop is set to \"When needed\" the app might use an additional server to make sure you connect to your selected location using DAITA."
+msgstr "Wanneer multihop is ingesteld op \"Indien nodig\", kan de app mogelijk een extra server gebruiken om ervoor te zorgen dat u via DAITA verbinding maakt met de door u geselecteerde locatie."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "When selected, the app automatically picks a random server, prioritizing those closer to the exit location for better performance."
+msgstr "Als dit is geselecteerd, kiest de app automatisch een willekeurige server, waarbij voor betere prestaties de voorkeur wordt gegeven aan servers die zich dichter bij de uitgangslocatie bevinden."
+
+#. Instructions shown in one step of a migration wizard.
+msgctxt "migrated-settings-view"
+msgid "Your current filters were applied to both entry and exit locations."
+msgstr "Uw huidige filters zijn toegepast op zowel de ingangs- als uitgangslocatie."
+
+msgctxt "migrated-settings-view"
+msgid "Your multihop setting was migrated from “Off” to “Always”."
+msgstr "Uw multihopinstelling is gemigreerd van \"Uit\" naar \"Altijd\"."
+
+msgctxt "migrated-settings-view"
+msgid "Your multihop setting was migrated from “Off” to “Never”."
+msgstr "Uw multihopinstelling is gemigreerd van \"Uit\" naar \"Nooit\"."
+
+msgctxt "migrated-settings-view"
+msgid "Your multihop setting was migrated from “Off” to “When needed”."
+msgstr "Uw multihopinstelling is gemigreerd van \"Uit\" naar \"Wanneer nodig\"."
+
+msgctxt "migrated-settings-view"
+msgid "Your multihop setting was migrated from “On” to “Always”."
+msgstr "Uw multihopinstelling is gemigreerd van \"Aan\" naar \"Altijd\"."
+
 #. Title label in navigation bar
 msgctxt "navigation-bar"
 msgid "API access"
 msgstr "API-toegang"
+
+#. The system notification displayed to the user when the account credit is close to expiry.
+#. Available placeholder:
+#. %(duration)s - remaining time, e.g. "2 days"
+msgctxt "notifications"
+msgid "Account credit expires in %(duration)s. Buy more credit."
+msgstr "Accountkrediet verloopt over %(duration)s. Koop meer krediet."
+
+msgctxt "notifications"
+msgid "Account is out of time"
+msgstr "Account heeft geen tijd meer"
 
 msgctxt "notifications"
 msgid "App is out of sync. Please quit and restart."
@@ -1422,6 +2259,10 @@ msgstr "App is niet gesynchroniseerd. Sluit en start opnieuw."
 msgctxt "notifications"
 msgid "Beta update available. Try out the newest beta version (%(version)s)."
 msgstr "Update bètaversie beschikbaar. Probeer de nieuwste bètaversie (%(version)s)."
+
+msgctxt "notifications"
+msgid "Buy more"
+msgstr "Meer kopen"
 
 msgctxt "notifications"
 msgid "Connected"
@@ -1565,6 +2406,50 @@ msgctxt "notifications"
 msgid "Your privacy might be at risk with this unsupported app version. Please update now."
 msgstr "Uw privacy kan risico lopen met deze niet-ondersteunde appversie. Werk de app nu bij."
 
+#. Cancel button label for voucher redemption.
+msgctxt "redeem-voucher-alert"
+msgid "Cancel"
+msgstr "Annuleren"
+
+#. Input field label for voucher code.
+msgctxt "redeem-voucher-alert"
+msgid "Enter voucher code"
+msgstr "Voer vouchercode in"
+
+#. Button label for redeeming a voucher.
+msgctxt "redeem-voucher-alert"
+msgid "Redeem voucher"
+msgstr "Voucher inwisselen"
+
+msgctxt "redeem-voucher-view"
+msgid "An error occurred."
+msgstr "Er is een fout opgetreden."
+
+msgctxt "redeem-voucher-view"
+msgid "It looks like you’ve entered an account number instead of a voucher code. If you would like to change the active account, please log out first."
+msgstr "Het lijkt erop dat u een rekeningnummer hebt ingevoerd in plaats van een vouchercode. Als u het actieve account wilt wijzigen, meld u dan eerst af."
+
+#. Button label for voucher redemption.
+msgctxt "redeem-voucher-view"
+msgid "Redeem"
+msgstr "Inwisselen"
+
+msgctxt "redeem-voucher-view"
+msgid "Verifying voucher..."
+msgstr "Voucher controleren..."
+
+msgctxt "redeem-voucher-view"
+msgid "Voucher code has already been used."
+msgstr "Vouchercode is al gebruikt."
+
+msgctxt "redeem-voucher-view"
+msgid "Voucher code is invalid."
+msgstr "Vouchercode is ongeldig."
+
+msgctxt "redeem-voucher-view"
+msgid "Voucher was successfully redeemed."
+msgstr "Voucher is ingewisseld."
+
 #. Title label in navigation bar
 msgctxt "select-language-nav"
 msgid "Select language"
@@ -1591,6 +2476,15 @@ msgctxt "select-location-view"
 msgid "Always"
 msgstr "Altijd"
 
+#. Text in dialog warning that any enabled filters are ignored for the entry server when the “Automatic” location is selected
+msgctxt "select-location-view"
+msgid "Attention: With the “Automatic” location, any enabled filters are ignored for the entry server."
+msgstr "Let op: met de locatie \"Automatisch\" worden ingeschakelde filters voor de ingangsserver genegeerd."
+
+msgctxt "select-location-view"
+msgid "Clear search"
+msgstr "Zoekopdracht wissen"
+
 #. Message shown in the custom list section when the user has at least one custom list.
 #. Instructs the user how to add locations to the custom list.
 msgctxt "select-location-view"
@@ -1614,17 +2508,17 @@ msgctxt "select-location-view"
 msgid "Enable recents"
 msgstr "Recente inschakelen"
 
+#. Label for a filter chip explaining that the user is selecting
+#. an entry location
 msgctxt "select-location-view"
 msgid "Entry"
 msgstr "Ingang"
 
+#. Label for a filter chip explaining that the user is selecting
+#. an exit location
 msgctxt "select-location-view"
 msgid "Exit"
 msgstr "Uitgang"
-
-msgctxt "select-location-view"
-msgid "Filtered:"
-msgstr "Gefilterd:"
 
 #. Title for a menu with items for the Multihop mode setting options.
 msgctxt "select-location-view"
@@ -1637,17 +2531,24 @@ msgctxt "select-location-view"
 msgid "Never"
 msgstr "Nooit"
 
+#. Text describing that the user has applied filters which does not match any servers
+msgctxt "select-location-view"
+msgid "No matching servers found"
+msgstr "Geen overeenkomende servers gevonden"
+
 #. Message shown when the user has no recent locations.
 msgctxt "select-location-view"
 msgid "No recent selection history"
 msgstr "Geen recente selectiegeschiedenis"
 
-#. Label for indicator that shows that obfuscation is being used as a filter.
-#. Available placeholders:
-#. %(obfuscation)s - type of obfuscation in use
 msgctxt "select-location-view"
-msgid "Obfuscation: %(obfuscation)s"
-msgstr "Obfuscatie: %(obfuscation)s"
+msgid "No result for: “%(searchTerm)s“"
+msgstr "Geen resultaten voor: \"%(searchTerm)s\""
+
+#. Text describing that the user should try to update their filters
+msgctxt "select-location-view"
+msgid "Please try changing your filters."
+msgstr "Probeer de filters te veranderen."
 
 msgctxt "select-location-view"
 msgid "Providers: %(numberOfProviders)d"
@@ -1658,9 +2559,22 @@ msgctxt "select-location-view"
 msgid "Recents"
 msgstr "Recente"
 
+#. Error label informing the user that their currently selected server
+#. does not match their current filter settings
 msgctxt "select-location-view"
-msgid "Setting: %(settingName)s"
-msgstr "Instelling: %(settingName)s"
+msgid "Selection does not match filter settings"
+msgstr "Selectie komt niet overeen met filterinstellingen"
+
+#. Error label informing the user that their currently selected server
+#. does not match their current filter settings
+msgctxt "select-location-view"
+msgid "Selection is unavailable"
+msgstr "Selectie is niet beschikbaar"
+
+#. Text for a button that sets multihop mode to "Always".
+msgctxt "select-location-view"
+msgid "Set multihop to \"Always\""
+msgstr "Multihop instellen op \"Altijd\""
 
 #. Text showing how many locations are currently shown out of the total number of locations, e.g. "Showing 5 of 250"
 #. Available placeholders:
@@ -1670,11 +2584,32 @@ msgctxt "select-location-view"
 msgid "Showing %(visibleRelays)s of %(totalRelays)s"
 msgstr "%(visibleRelays)s van %(totalRelays)s weergegeven"
 
+#. Text explaining that the entry server is automatically selected based on the chosen location.
+msgctxt "select-location-view"
+msgid "The entry server is currently selected to automatically work with your selected location."
+msgstr "De ingangsserver wordt momenteel automatisch geselecteerd om te werken met uw geselecteerde locatie."
+
+#. Text explaning that if the user want to manually select a server, they need to switch multihop mode.
+msgctxt "select-location-view"
+msgid "To manually select an entry server please switch multihop mode to \"Always\"."
+msgstr "Om handmatig een ingangsserver te selecteren, stelt u de multihopmodus in op \"Altijd\"."
+
 #. Label for a menu option to change the Multihop mode setting
 #. option to "When needed".
 msgctxt "select-location-view"
 msgid "When needed"
 msgstr "Wanneer nodig"
+
+#. Text in dialog explaining the behavior of the “Automatic” location option
+msgctxt "select-location-view"
+msgid "When the “Automatic” location is selected, the app automatically picks a random entry server, prioritizing those closer to the exit location for better performance."
+msgstr "Als de locatie \"Automatisch\" is geselecteerd, kiest de app automatisch een willekeurige ingangsserver, waarbij voor betere prestaties de voorkeur wordt gegeven aan servers die zich dichter bij de uitgangslocatie bevinden."
+
+#. Text in dialog explaining that selecting the “Automatic” location option
+#. will override the entry filters the user has selected.
+msgctxt "select-location-view"
+msgid "You currently have entry filters applied. Selecting the “Automatic” location, the app will ignore filter settings for the entry server."
+msgstr "U heeft momenteel ingangsfilters toegepast. Als u de locatie \"Automatisch\" selecteert, negeert de app de filterinstellingen voor de ingangsserver."
 
 msgctxt "settings-import"
 msgid "Clear all overrides"
@@ -1767,11 +2702,32 @@ msgctxt "settings-view"
 msgid "Multihop"
 msgstr "Multihop"
 
+#. Information to the user about multihop "Never" mode.
+msgctxt "settings-view"
+msgid "Multihop is disabled. Your selected location must support all active settings in order to establish a connection."
+msgstr "Multihop is uitgeschakeld. De door u geselecteerde locatie moet alle actieve instellingen ondersteunen om een verbinding tot stand te kunnen brengen."
+
+#. Information to the user about multihop "Always" mode.
+msgctxt "settings-view"
+msgid "Multihop is enabled. Your connection is routed through an entry server before exiting through the selected location."
+msgstr "Multihop is ingeschakeld. Uw verbinding wordt via een ingangsserver geleid voordat deze via de geselecteerde locatie eruit gaat."
+
+#. Information to the user about multihop in general.
+#. %(wireGuard)s - Will be replaced by "WireGuard"
+#. <br></br> - Will be replaced by a line break.
+msgctxt "settings-view"
+msgid "Multihop routes your traffic into one %(wireGuard)s server and out another, making it harder to trace. This increases anonymity online at the cost of increased latency. Multihop has three different modes to choose between: <br></br> When needed, Always, and Never."
+msgstr "Multihop leidt uw verkeer via de ene %(wireGuard)s-server naar de andere, waardoor het moeilijker te traceren is. Dit verhoogt de anonimiteit online, maar verhoogt de latentie. Multihop biedt drie verschillende modussen waaruit u kunt kiezen: <br></br> Wanneer nodig, Altijd en Nooit."
+
 #. Display name of the currently selected option for the Multihop mode setting
 #. when the "Never" option is selected.
 msgctxt "settings-view"
 msgid "Never"
 msgstr "Nooit"
+
+msgctxt "settings-view"
+msgid "Not all our locations/servers support every feature in the app. If your selected location/server doesn’t support the features you’ve enabled, the app will automatically multihop via a compatible server."
+msgstr "Niet al onze locaties/servers ondersteunen alle functies in de app. Indien de door u geselecteerde locatie/server de functies die u heeft ingeschakeld niet ondersteunt, multihopt de app automatisch via een compatibele server."
 
 #. Title label in navigation bar
 msgctxt "settings-view"
@@ -1782,6 +2738,16 @@ msgstr "Instellingen"
 msgctxt "settings-view"
 msgid "Support"
 msgstr "Ondersteuning"
+
+msgctxt "settings-view"
+msgid "This ensures your connection does not get blocked due to incompatible settings."
+msgstr "Dit zorgt ervoor dat uw verbinding niet wordt geblokkeerd als gevolg van incompatibele instellingen."
+
+#. Information to the user about multihop "When needed" mode.
+#. <img></img> - Will be replaced by an icon.
+msgctxt "settings-view"
+msgid "This will be indicated by the <img></img> symbol"
+msgstr "Dit wordt aangegeven door het symbool <img></img>"
 
 #. Label for the app info list item indicating that an update is available and can be downloaded
 msgctxt "settings-view"
@@ -2188,10 +3154,6 @@ msgid "Anti-censorship"
 msgstr "Anti-censuur"
 
 msgctxt "vpn-settings-view"
-msgid "Attention: enabling this will always require a Mullvad VPN connection in order to reach the internet."
-msgstr "Let op: dit inschakelen vereist altijd een Mullvad VPN-verbinding om het internet te bereiken."
-
-msgctxt "vpn-settings-view"
 msgid "Attention: this setting cannot be used in combination with <b>%(customDnsFeatureName)s</b>"
 msgstr "Let op: deze instelling kan niet worden gebruikt in combinatie met <b>%(customDnsFeatureName)s</b>"
 
@@ -2265,10 +3227,6 @@ msgid "It does this by allowing network communication outside the tunnel to loca
 msgstr "De functie doet dit door netwerkcommunicatie buiten de tunnel naar lokale multicast- en broadcastbereiken toe te staan, alsmede van en naar deze private IP-adresbereiken:"
 
 msgctxt "vpn-settings-view"
-msgid "Kill switch"
-msgstr "Killswitch"
-
-msgctxt "vpn-settings-view"
 msgid "Launch app on start-up"
 msgstr "Lanceren bij opstarten"
 
@@ -2295,24 +3253,8 @@ msgid "Social media"
 msgstr "Sociale media"
 
 msgctxt "vpn-settings-view"
-msgid "The app’s built-in kill switch is always on. This setting will additionally block the internet if clicking Disconnect or Quit."
-msgstr "De ingebouwde killswitch van de app staat altijd aan. Deze instelling blokkeert het internet bovendien als men op Verbinding verbreken of Afsluiten klikt."
-
-msgctxt "vpn-settings-view"
-msgid "The difference between the Kill Switch and Lockdown Mode is that the Kill Switch will prevent any leaks from happening during automatic tunnel reconnects, software crashes and similar accidents."
-msgstr "Het verschil tussen de Killswitch en de Lockdownmodus is dat de Killswitch voorkomt dat er lekken ontstaan tijdens automatische herverbindingen van tunnels, softwarecrashes en soortgelijke ongelukken."
-
-msgctxt "vpn-settings-view"
-msgid "The difference between the Kill Switch and Lockdown Mode is that the Kill Switch will prevent any leaks from happening during automatic tunnel reconnects, software crashes and similar accidents. With Lockdown Mode enabled, you must be connected to a Mullvad VPN server to be able to reach the internet. Manually disconnecting or quitting the app will block your connection."
-msgstr "Het verschil tussen de Killswitch en de Lockdownmodus is dat de Killswitch voorkomt dat er lekken ontstaan tijdens automatische herverbindingen van tunnels, softwarecrashes en soortgelijke ongelukken. Met de Lockdownmodus ingeschakeld, moet u verbonden zijn met een Mullvad VPN-server om het internet te kunnen bereiken. Wanneer u handmatig de verbinding van de app verbreekt of de app afsluit, wordt uw verbinding geblokkeerd."
-
-msgctxt "vpn-settings-view"
 msgid "The DNS server you want to add is a private IP. You must ensure that your network interfaces are configured to use it."
 msgstr "De DNS-server die u wilt toevoegen is een particulier IP-adres. U moet controleren of uw netwerkinterfaces zijn geconfigureerd om dit te gebruiken."
-
-msgctxt "vpn-settings-view"
-msgid "This built-in feature prevents your traffic from leaking outside of the VPN tunnel if your network suddenly stops working or if the tunnel fails, it does this by blocking your traffic until your connection is reestablished."
-msgstr "Deze ingebouwde functie voorkomt dat uw verkeer weglekt naar buiten de VPN-tunnel als uw netwerk plotseling niet meer werkt of als de tunnel uitvalt. Dit wordt gedaan door uw verkeer te blokkeren totdat uw verbinding is hersteld."
 
 msgctxt "vpn-settings-view"
 msgid "This feature allows access to other devices on the local network, such as for sharing, printing, streaming, etc."
@@ -2346,6 +3288,11 @@ msgctxt "vpn-settings-view"
 msgid "Warning: The malware blocker is not an anti-virus and should not be treated as such, this is just an extra layer of protection."
 msgstr "Waarschuwing: de malwareblocker is geen antivirus en mag niet als zodanig behandeld worden. Dit is slechts een extra beschermingslaag."
 
+#. Warning message shown in dialog when enabling lockdown mode.
+msgctxt "vpn-settings-view"
+msgid "Warning: this will block the internet if you aren’t connected through the Mullvad app."
+msgstr "Waarschuwing: hierdoor wordt uw internetverbinding geblokkeerd als u niet verbonden bent via de Mullvad-app."
+
 msgctxt "vpn-settings-view"
 msgid "When this feature is enabled it stops the device from contacting certain domains or websites known for distributing ads, malware, trackers and more."
 msgstr "Als deze functie is ingeschakeld, maakt het apparaat geen contact meer met bepaalde domeinen of websites waarvan bekend is dat ze advertenties, malware, trackers en meer verspreiden."
@@ -2354,9 +3301,12 @@ msgctxt "vpn-settings-view"
 msgid "When this feature is enabled, IPv6 can be used alongside IPv4 in the VPN tunnel to communicate with internet services."
 msgstr "Als deze functie is ingeschakeld, kan IPv6 naast IPv4 worden gebruikt in de VPN-tunnel om te communiceren met internetdiensten."
 
+#. Explanation shown in the info dialog for Lockdown mode.
+#. Available placeholders:
+#. %(lockdownModeSettingName)s - The name of the Lockdown mode setting
 msgctxt "vpn-settings-view"
-msgid "With Lockdown Mode enabled, you must be connected to a Mullvad VPN server to be able to reach the internet. Manually disconnecting or quitting the app will block your connection."
-msgstr "Met de Lockdownmodus ingeschakeld, moet u verbonden zijn met een Mullvad VPN-server om het internet te kunnen bereiken. Wanneer u handmatig de verbinding van de app verbreekt of de app afsluit, wordt uw verbinding geblokkeerd."
+msgid "With %(lockdownModeSettingName)s enabled, you can only reach the internet if you’re connected through the Mullvad app. Your network traffic will be blocked if you manually disconnect or quit the app."
+msgstr "Als %(lockdownModeSettingName)s is ingeschakeld, heeft u alleen toegang tot het internet als u verbonden bent via de Mullvad-app. Uw netwerkverkeer wordt geblokkeerd als u de verbinding handmatig verbreekt of de app afsluit."
 
 #. Title label in navigation bar
 msgctxt "wireguard-settings-nav"
@@ -2392,8 +3342,17 @@ msgid "Always"
 msgstr "Altijd"
 
 msgctxt "wireguard-settings-view"
+msgid "An additional server is used to match your settings for your selected location"
+msgstr "Er wordt een extra server gebruikt om uw instellingen af te stemmen op de door u geselecteerde locatie"
+
+msgctxt "wireguard-settings-view"
 msgid "Attention: This increases network traffic and will also negatively affect speed, latency, and battery usage. Use with caution on limited plans."
 msgstr "Let op: dit verhoogt het netwerkverkeer en heeft een negatieve invloed op de snelheid, de latentie en het batterijverbruik. Gebruik dit voorzichtig bij beperkte abonnementen."
+
+#. Warning about ignoring filter settings for the automatically selected entry server.
+msgctxt "wireguard-settings-view"
+msgid "Attention: This will ignore filter settings for the entry server that is being automatically selected."
+msgstr "Let op: hierdoor worden de filterinstellingen voor de ingangsserver die automatisch wordt geselecteerd, genegeerd."
 
 msgctxt "wireguard-settings-view"
 msgid "By using sophisticated AI it’s possible to analyze the traffic of data packets going in and out of your device (even if the traffic is encrypted)."
@@ -2427,10 +3386,6 @@ msgstr "MTU"
 msgctxt "wireguard-settings-view"
 msgid "Multihop"
 msgstr "Multihop"
-
-msgctxt "wireguard-settings-view"
-msgid "Multihop routes your traffic into one WireGuard server and out another, making it harder to trace. This results in increased latency but increases anonymity online."
-msgstr "Multihop leidt uw verkeer de ene WireGuard-server in en de andere uit, waardoor het moeilijker te traceren is. Dit leidt tot een hogere latentie, maar verhoogt de online anonimiteit."
 
 #. Label for the Multihop mode setting's option to never use the multihop
 #. feature.
@@ -2486,6 +3441,17 @@ msgctxt "wireguard-settings-view"
 msgid "This feature makes the WireGuard tunnel resistant to potential attacks from quantum computers."
 msgstr "Deze eigenschap maakt de WireGuard-tunnel bestand tegen mogelijke aanvallen met kwantumcomputers."
 
+#. Explanation for the symbol indicating automatic multihop.
+#. <img></img> - Will be replaced by an icon.
+msgctxt "wireguard-settings-view"
+msgid "This will be indicated by the <img></img> symbol."
+msgstr "Dit wordt aangegeven door het symbool <img></img>."
+
+#. Explanation for the "When needed" option in the Multihop mode setting.
+msgctxt "wireguard-settings-view"
+msgid "To ensure your current settings work with your selected location, and to avoid blocking your connection, the app might automatically multihop via a different entry server."
+msgstr "Om ervoor te zorgen dat uw huidige instellingen werken op de door u gekozen locatie en om te voorkomen dat uw verbinding wordt geblokkeerd, kan de app automatisch multihoppen via een andere ingangsserver."
+
 msgctxt "wireguard-settings-view"
 msgid "UDP-over-TCP"
 msgstr "UDP-over-TCP"
@@ -2520,6 +3486,9 @@ msgstr "%1$s Terug"
 
 msgid "%1$s more..."
 msgstr "Nog %1$s..."
+
+msgid "%1$s or %2$s"
+msgstr "%1$s of %2$s"
 
 msgid "%1$s was added to \"%2$s\""
 msgstr "%1$s is toegevoegd aan \"%2$s\""
@@ -2593,6 +3562,9 @@ msgstr "<b>Let op:</b> alleen sommige servers ondersteunen het volledige poortbe
 msgid "<b>Attention:</b> The app will close automatically and needs to be manually opened again after selecting a new icon and title. This will not impact your VPN connection."
 msgstr "<b>Let op:</b> de app wordt automatisch gesloten en moet handmatig opnieuw worden geopend na het selecteren van een nieuw pictogram en een nieuwe titel. Dit heeft geen invloed op uw VPN-verbinding."
 
+msgid "<b>Custom tunnels</b> is currently restricted to a single configuration."
+msgstr "<b>Aangepaste tunnels</b> is momenteel beperkt tot één enkele configuratie."
+
 msgid "<b>DNS content blockers</b>"
 msgstr "<b>DNS-contentblokkeringen</b>"
 
@@ -2647,11 +3619,23 @@ msgstr "30 dagen tijd toevoegen (%s)"
 msgid "Add 90 days time (%s)"
 msgstr "90 dagen tijd toevoegen (%s)"
 
+msgid "Add Address"
+msgstr "Adres toevoegen"
+
 msgid "Add DNS server"
 msgstr "DNS-server toevoegen"
 
+msgid "Add IP"
+msgstr "IP-adres toevoegen"
+
 msgid "Add locations"
 msgstr "Voeg locaties toe"
+
+msgid "Add new configuration"
+msgstr "Nieuwe configuratie toevoegen"
+
+msgid "Add peer"
+msgstr "Peer toevoegen"
 
 msgid "Add time"
 msgstr "Tijd toevoegen"
@@ -2661,6 +3645,12 @@ msgstr "Toevoegen aan lijst"
 
 msgid "Adding method..."
 msgstr "Methode toevoegen ..."
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "Advanced feature"
+msgstr "Geavanceerde functie"
 
 msgid "After updating a VPN app on Android 16, devices might end up in a state where VPN apps are no longer able to reach the internet."
 msgstr "Na het bijwerken van een VPN-app in Android 16 kan het apparaat in een toestand raken waarin de VPN-apps het internet niet meer kunnen bereiken."
@@ -2674,14 +3664,17 @@ msgstr "Alle toepassingen"
 msgid "All overrides will be reset and servers IP addresses, in the Select location view, will go back to default."
 msgstr "Alle overschrijvingen worden gereset en IP-adressen van servers in Locatie selecteren worden teruggezet naar de standaardwaarden."
 
+msgid "Allowed IPs"
+msgstr "Toegestane IP-adressen"
+
+msgid "Allows you to connect to another WireGuard peer while using Mullvad VPN. The entire connection will be tunneled through your Mullvad connection."
+msgstr "Hiermee kunt u verbinding maken met een andere WireGuard-peer terwijl u Mullvad VPN gebruikt. De volledige verbinding wordt via uw Mullvad-verbinding getunneld."
+
 msgid "Always-on VPN assigned to %s"
 msgstr "Altijd-aan VPN toegewezen aan %s"
 
 msgid "Always-on VPN assigned to other VPN"
 msgstr "Altijd-aan VPN toegewezen aan andere VPN"
-
-msgid "An additional server is used to match your settings for your selected location"
-msgstr "Er wordt een extra server gebruikt om uw instellingen af te stemmen op de door u geselecteerde locatie"
 
 msgid "An entry server is currently selected automatically when needed to ensure a working connection. To manually select an entry server, please switch multihop mode to “Always”."
 msgstr "Ere wordt momenteel automatisch een ingangsserver geselecteerd als dat nodig is om voor een werkende verbinding te zorgen. Als u handmatig een ingangsserver wilt selecteren, zet de multihopmodus dan op \"Altijd\"."
@@ -2710,23 +3703,20 @@ msgstr "Er moet minimaal één methode ingeschakeld zijn"
 msgid "Attention: If \"Block connections without VPN\" is enabled, split apps will not have Internet. Always keep in mind that split tunneling is a privacy risk."
 msgstr "Let op: Als \"Verbindingen zonder VPN blokkeren\" is ingeschakeld, hebben gesplitste apps geen internet. Houd er altijd rekening mee dat split tunneling een privacyrisico vormt."
 
-msgid "Attention: In this mode, filters are ignored for the additional server."
-msgstr "Let op: in deze modus worden filters genegeerd voor de extra server."
-
 msgid "Attention: This will ignore filter settings for the server that is being used as an entry point."
 msgstr "Let op: hierdoor worden de filterinstellingen genegeerd voor de server die als ingangspunt wordt gebruikt."
 
 msgid "Attention: With the “Automatic” location, filters are ignored for the entry server."
 msgstr "Let op: met de locatie \"Automatisch\" worden filters voor de ingangsserver genegeerd."
 
+msgid "Authentication required"
+msgstr "Authenticatie vereist"
+
 msgid "Auto-connect & Lockdown mode"
 msgstr "Automatisch verbinden en lockdownmodus"
 
 msgid "Auto-connect is called Always-on VPN in the Android system settings and it makes sure you are constantly connected to the VPN tunnel and auto connects after restart."
 msgstr "Automatisch verbinden heet Altijd-aan VPN in de Android-systeeminstellingen en zorgt ervoor dat u altijd verbonden bent met de VPN-tunnel en automatisch verbinding maakt na een herstart."
-
-msgid "Automatic (%s)"
-msgstr "Automatisch (%s)"
 
 msgid "Automatically connect on device start-up."
 msgstr "Automatisch verbinden bij opstarten van apparaat."
@@ -2758,11 +3748,17 @@ msgstr "Wijzigen naar \"Wanneer nodig\""
 msgid "Clear input"
 msgstr "Invoer wissen"
 
-msgid "Click here to read more"
-msgstr "Klik hier voor meer informatie"
-
 msgid "Collapse"
 msgstr "Samenvouwen"
+
+msgid "Configuration removed."
+msgstr "Configuratie verwijderd."
+
+msgid "Configuration saved."
+msgstr "Configuratie opgeslagen."
+
+msgid "Configurations"
+msgstr "Configuraties"
 
 msgid "Connect on device start-up"
 msgstr "Verbinden bij opstarten van apparaat"
@@ -2770,14 +3766,14 @@ msgstr "Verbinden bij opstarten van apparaat"
 msgid "Connect to a different network"
 msgstr "Verbinding maken met een ander netwerk"
 
+msgid "Connected server"
+msgstr "Verbonden server"
+
 msgid "Connecting..."
 msgstr "Verbinden ..."
 
 msgid "Contact support"
 msgstr "Contact met ondersteuning"
-
-msgid "Continue"
-msgstr "Doorgaan"
 
 msgid "Copied Mullvad account number to clipboard"
 msgstr "Mullvad-accountnummer gekopieerd naar klembord"
@@ -2791,6 +3787,9 @@ msgstr "Kopiëren"
 msgid "Could not display remaining days."
 msgstr "Kan resterend aantal dagen niet weergeven."
 
+msgid "Create configuration"
+msgstr "Configuratie maken"
+
 msgid "Create new list"
 msgstr "Nieuwe lijst maken"
 
@@ -2802,6 +3801,15 @@ msgstr "Huidig: %s"
 
 msgid "Custom DNS server addresses %1$s are invalid"
 msgstr "Aangepaste DNS-serveradressen %1$s zijn ongeldig"
+
+msgid "Custom tunnel"
+msgstr "Aangepaste tunnel"
+
+msgid "Custom tunnel configuration saved"
+msgstr "Aangepaste tunnelconfiguratie opgeslagen"
+
+msgid "Custom tunnels"
+msgstr "Aangepaste tunnel"
 
 msgid "DNS settings"
 msgstr "DNS-instellingen"
@@ -2851,6 +3859,9 @@ msgstr "Verbinding wordt verbroken..."
 msgid "Dismiss"
 msgstr "Negeren"
 
+msgid "Edit %s"
+msgstr "%s bewerken"
+
 msgid "Edit custom lists"
 msgstr "Aangepaste lijsten bewerken"
 
@@ -2869,11 +3880,17 @@ msgstr "Alles inschakelen en opnieuw proberen"
 msgid "Enable all access methods in the app"
 msgstr "Schakel alle toegangsmethoden in de app in"
 
+msgid "Enable anyway"
+msgstr "Toch inschakelen"
+
 msgid "Enable method"
 msgstr "Methode inschakelen"
 
 msgid "Enable this for services such as file sharing, printing, media streaming, and device discovery to work while connected to the VPN."
 msgstr "Schakel dit in zodat services zoals bestandsdeling, afdrukken, mediastreaming en apparaatdetectie blijven werken terwijl je verbonden bent met de VPN."
+
+msgid "Endpoint"
+msgstr "Eindpunt"
 
 msgid "Enter MTU"
 msgstr "Voer MTU in"
@@ -2884,17 +3901,11 @@ msgstr "Voer accountnummer in"
 msgid "Enter an account number"
 msgstr "Voer een accountnummer in"
 
-msgid "Entry filter"
-msgstr "Ingangsfilter"
-
 msgid "Entry relay is the same as exit relay"
 msgstr "De ingangsrelais is hetzelfde als de uitgangsrelais"
 
 msgid "Excluded applications"
 msgstr "Uitgesloten toepassingen"
-
-msgid "Exit filter"
-msgstr "Uitgangsfilter"
 
 msgid "Expand"
 msgstr "Uitvouwen"
@@ -2914,6 +3925,9 @@ msgstr "Verwijderen van account mislukt, neem contact op met de ondersteuning"
 msgid "Failed to load products, please try again"
 msgstr "Kan producten niet laden. Probeer het opnieuw"
 
+msgid "Failed to save custom tunnel configuration"
+msgstr "Opslaan van aangepaste tunnelconfiguratie mislukt"
+
 msgid "Failed to set to current - API not reachable"
 msgstr "Instellen als huidige mislukt. API niet bereikbaar"
 
@@ -2923,8 +3937,8 @@ msgstr "Instellen als huidige mislukt. Reden onbekend"
 msgid "File"
 msgstr "Bestand"
 
-msgid "Filters are overridden when using an automatic location"
-msgstr "Filters worden overschreven wanneer u een automatische locatie gebruikt"
+msgid "Filter"
+msgstr "Filter"
 
 msgid "Filters can now be set separately for entry and exit locations."
 msgstr "Filter kunnen nu afzonderlijke worden ingesteld voor in- en uitgangslocaties."
@@ -2956,6 +3970,9 @@ msgstr "Verifiëren van Google Play-betaling mislukt"
 msgid "Google Play unavailable"
 msgstr "Google Play niet beschikbaar"
 
+msgid "Hide text"
+msgstr "Tekst verbergen"
+
 msgid "How it works"
 msgstr "Hoe het werkt"
 
@@ -2977,6 +3994,9 @@ msgstr "Als deze stappen niet werken, kunt u het ondersteuningsteam een e-mail s
 msgid "If you have any issues"
 msgstr "Als u problemen ondervindt"
 
+msgid "Import WireGuard configuration"
+msgstr "WireGuard-configuratie importeren"
+
 msgid "Import new overrides by"
 msgstr "Nieuwe overschrijvingen importeren vanuit"
 
@@ -2995,8 +4015,8 @@ msgstr "Mijn accounttoken opnemen voor snellere hulp bij problemen rond betaling
 msgid "Info"
 msgstr "Info"
 
-msgid "Internet"
-msgstr "Internet"
+msgid "Interface"
+msgstr "Interface"
 
 msgid "Invalid IP address"
 msgstr "Ongeldig IP-adres"
@@ -3007,8 +4027,17 @@ msgstr "Ongeldige IPv6-configuratie, probeer de VPN-instellingen te wijzigen."
 msgid "Invalid MTU value"
 msgstr "Ongeldige MTU-waarde"
 
+msgid "Invalid address IP"
+msgstr "Ongeldig IP-adres"
+
 msgid "Invalid or missing value \"%1$s\""
 msgstr "Ongeldige of ontbrekende waarde \"%1$s\""
+
+msgid "Invalid private key"
+msgstr "Ongeldige privésleutel"
+
+msgid "Invalid public key"
+msgstr "Ongeldige publieke sleutel"
 
 msgid "It does this by performing an extra key exchange using a quantum safe algorithm and mixing the result into WireGuard’s regular encryption. This extra step uses approximately 500 kiB of traffic every time a new tunnel is established."
 msgstr "Het doet dit door een extra sleuteluitwisseling uit te voeren met een kwantumveilig algoritme en het resultaat te mengen met de reguliere versleuteling van WireGuard. Deze extra stap gebruikt ongeveer 500 kiB aan verkeer elke keer dat een nieuwe tunnel wordt opgezet."
@@ -3037,9 +4066,6 @@ msgstr "Aanmelden"
 msgid "Makes sure the device is always on the VPN tunnel."
 msgstr "Zorg dat het apparaat altijd de VPN-tunnel gebruikt."
 
-msgid "Migrated settings"
-msgstr "Gemigreerde instellingen"
-
 msgid "More actions"
 msgstr "Andere acties"
 
@@ -3052,23 +4078,20 @@ msgstr "Multihopingang ingesteld op \"Automatisch\""
 msgid "Multihop is disabled"
 msgstr "Multihop is uitgeschakeld"
 
-msgid "Multihop is disabled. Your selected location must support all active settings in order to establish a connection."
-msgstr "Multihop is uitgeschakeld. De door u geselecteerde locatie moet alle actieve instellingen ondersteunen om een verbinding tot stand te kunnen brengen."
-
 msgid "Multihop is enabled"
 msgstr "Multihop is ingeschakeld"
-
-msgid "Multihop is enabled. Your connection is routed through an entry server before exiting through the selected location."
-msgstr "Multihop is ingeschakeld. Uw verbinding wordt via een ingangsserver geleid voordat deze via de geselecteerde locatie eruit gaat."
 
 msgid "Multihop is now split into three modes: When needed, Always, and Never.\\nThis gives you more flexibility with your connection preferences."
 msgstr "Multihop is nu onderverdeeld in drie modussen: Wanneer nodig, Altijd en Nooit.\\nDit biedt u meer flexibiliteit voor uw verbindingsvoorkeuren."
 
-msgid "Multihop routes your traffic into one WireGuard server and out another, making it harder to trace. This results in increased latency but increases anonymity online. Multihop has three different modes to choose between:\\nWhen needed, Always, and Never."
-msgstr "Multihop leidt uw verkeer via de ene WireGuard-server naar de andere, waardoor het moeilijker te traceren is. Dit leidt tot een hogere latentie, maar vergroot de anonimiteit online. Multihop biedt drie verschillende modussen waaruit u kunt kiezen:\\nWanneer nodig, Altijd en Nooit."
+msgid "Multihop routes your traffic into one WireGuard server and out another, making it harder to trace. This increases anonymity online at the cost of increased latency. Multihop has three different modes to choose between:\\nWhen needed, Always, and Never."
+msgstr "Multihop leidt uw verkeer via de ene WireGuard-server naar de andere, waardoor het moeilijker te traceren is. Dit verhoogt de anonimiteit online, maar verhoogt de latentie. Multihop biedt drie verschillende modussen waaruit u kunt kiezen:\\nWanneer nodig, Altijd en Nooit."
 
 msgid "Multihop when needed"
 msgstr "Multihop wanneer nodig"
+
+msgid "Name cannot be empty"
+msgstr "Naam mag niet leeg zijn"
 
 msgid "Name is already taken."
 msgstr "Naam wordt al gebruikt."
@@ -3078,9 +4101,6 @@ msgstr "Naam is gewijzigd in %s"
 
 msgid "Navigate"
 msgstr "Navigeren"
-
-msgid "New multihop modes"
-msgstr "Nieuwe multihopmodussen"
 
 msgid "Next %1$s"
 msgstr "Volgende %1$s"
@@ -3100,6 +4120,9 @@ msgstr "Geen aangepaste lijsten beschikbaar"
 msgid "No email app available on the device"
 msgstr "Er staat geen e-mailprogramma op het apparaat"
 
+msgid "No entry server match your settings, try changing server or device ip settings."
+msgstr "Er zijn geen ingangsservers die overeenkomen met uw instellingen. Probeer een andere server of andere apparaat-IP-instellingen."
+
 msgid "No entry server match your settings, try changing server or other settings."
 msgstr "Er zijn geen ingangsservers die overeenkomen met uw instellingen. Probeer een andere server of andere instellingen."
 
@@ -3114,6 +4137,9 @@ msgstr "Geen overeenkomende servers gevonden."
 
 msgid "No result for \"%s\", please try a different search"
 msgstr "Geen resultaat voor \"%s\", probeer een andere zoekopdracht"
+
+msgid "No servers match your settings, try changing server or device ip settings."
+msgstr "Er zijn geen servers die overeenkomen met uw instellingen. Probeer een andere server of andere apparaat-IP-instellingen."
 
 msgid "Not found"
 msgstr "Niet gevonden"
@@ -3144,6 +4170,9 @@ msgstr "Plak of schrijf overschrijvingen om te importeren"
 
 msgid "Patch not matching specification"
 msgstr "Patch komt niet overeen met specificatie"
+
+msgid "Peers"
+msgstr "Peers"
 
 msgid "Picks a suitable location based on your exit location, this is based on a number of different factors such as distance, provider, and server load."
 msgstr "Kiest een geschikte locatie op basis van uw uitgangslocatie. Hierbij wordt rekening gehouden met een aantal verschillende factoren, zoals afstand, provider en serverbelasting."
@@ -3181,17 +4210,23 @@ msgstr "Verwijder een apparaat voordat u doorgaat met inloggen"
 msgid "Please restart your device and try connecting again. If this does not work, please write an email to %s in Swedish or English."
 msgstr "Start uw apparaat opnieuw op en probeer het opnieuw. Als dat niet werkt, kun u een e-mail schrijven naar %s (in het Zweeds of in het Engels)."
 
-msgid "Please try changing your filters."
-msgstr "Probeer de filters te veranderen."
-
 msgid "Port is out of range"
 msgstr "Poort is buiten bereik"
+
+msgid "Port must be a number in the range %1$d-%2$d"
+msgstr "Poort moet een getal zijn in het bereik %1$d-%2$d"
 
 msgid "Prevents the device from contacting certain domains or websites known for distributing ads, malware, trackers and more."
 msgstr "Hiermee wordt voorkomen dat het apparaat contact maakt met bepaalde domeinen of websites waarvan bekend is dat ze advertenties, malware, trackers en meer verspreiden."
 
 msgid "Privacy policy"
 msgstr "Privacybeleid"
+
+msgid "Private key"
+msgstr "Privésleutel"
+
+msgid "Public key"
+msgstr "Openbare sleutel"
 
 msgid "Read more"
 msgstr "Meer lezen"
@@ -3229,14 +4264,14 @@ msgstr "Los verbindingsproblemen op"
 msgid "Restart your device"
 msgstr "Start het apparaat opnieuw op"
 
+msgid "Routing traffic incorrectly might expose your data, or stop the VPN from working. Proceed with caution."
+msgstr "Onjuiste routering van verkeer kan uw gegevens blootstellen, of de VPN verhinderen om te werken. Ga voorzichtig te werk."
+
 msgid "Search"
 msgstr "Zoeken"
 
 msgid "Send email"
 msgstr "E-mail versturen"
-
-msgid "Separate filters"
-msgstr "Afzonderlijke filters"
 
 msgid "Set WireGuard MTU value. Valid range: %1$d - %2$d."
 msgstr "Stel de MTU-waarde voor WireGuard in. Geldig bereik: %1$d - %2$d."
@@ -3274,17 +4309,14 @@ msgstr "Locatie weergeven in melding"
 msgid "Show system apps"
 msgstr "Systeemapps weergeven"
 
+msgid "Show text"
+msgstr "Tekst weergeven"
+
 msgid "Shows current VPN tunnel status"
 msgstr "Toont de huidige status van de VPN-tunnel"
 
 msgid "Shows reminders when the account time is about to expire"
 msgstr "Toont herinneringen wanneer de accounttijd op het punt staat te verlopen"
-
-msgid "Some of your settings have been migrated, please review the changes and resolve any issues."
-msgstr "Een aantal van uw instellingen is gemigreerd. Controleer de wijzigingen en los eventuele problemen op."
-
-msgid "Some of your settings have been migrated, please review the changes."
-msgstr "Een aantal van uw instellingen is gemigreerd. Controleer de wijzigingen."
 
 msgid "Something went wrong while verifying your purchase. Please contact support."
 msgstr "Er is iets misgegaan bij het verifiëren van uw aankoop. Neem contact op met de ondersteuning."
@@ -3295,14 +4327,14 @@ msgstr "Verzenden"
 msgid "Suggested action"
 msgstr "Aanbevolen actie"
 
-msgid "Suggested multihop entry"
-msgstr "Aanbevolen multihopingang"
-
 msgid "System network settings"
 msgstr "Systeemnetwerkinstellingen"
 
 msgid "TCP"
 msgstr "TCP"
+
+msgid "Tap “+” to add a custom tunnel profile"
+msgstr "Tik op \"+\" om een aangepast tunnelprofiel toe te voegen"
 
 msgid "Test method"
 msgstr "Methode testen"
@@ -3361,11 +4393,11 @@ msgstr "Deze methoden kunnen nuttig zijn in situaties waarin de toegang tot Mull
 msgid "This address has already been entered."
 msgstr "Dit adres is al ingevoerd."
 
-msgid "This ensures your connection does not get blocked due to incompatible settings."
-msgstr "Dit zorgt ervoor dat uw verbinding niet wordt geblokkeerd als gevolg van incompatibele instellingen."
-
 msgid "This field is required"
 msgstr "Dit veld is verplicht"
+
+msgid "This hides your custom tunnel IP and you can connect to it without having to disconnect."
+msgstr "Hierdoor wordt het IP-adres van uw aangepaste tunnel verborgen en kunt u verbinding maken zonder de verbinding te hoeven verbreken."
 
 msgid "This impacts your anonymity"
 msgstr "Dit heeft gevolgen voor uw anonimiteit"
@@ -3375,9 +4407,6 @@ msgstr "Deze is al ingesteld als huidige"
 
 msgid "This might be due to censorship or network issues. Please try to:"
 msgstr "Dit kan komen door censuur of netwerkproblemen. Probeer om:"
-
-msgid "This mode allows the app to automatically multihop through an additional server if needed to ensure your current settings work with your selected location."
-msgstr "In deze modus kan de app indien nodig automatisch multihoppen via een extra server om ervoor te zorgen dat uw huidige instellingen compatibel zijn met de door u geselecteerde locatie."
 
 msgid "This will be indicated by the %1$s symbol."
 msgstr "Dit wordt aangegeven met het symbool %1$s."
@@ -3430,6 +4459,9 @@ msgstr "Kan API niet bereiken"
 msgid "Unable to reach API, %s"
 msgstr "Kan API niet bereiken, %s"
 
+msgid "Unable to save the configuration. Please correct the errors in the form and try again."
+msgstr "De configuratie kan niet worden opgeslagen. Corrigeer de fouten in het formulier en probeer het opnieuw."
+
 msgid "Unable to start tunnel connection. Please disable Always-on VPN before using Mullvad VPN."
 msgstr "Kan de tunnelverbinding niet starten. Schakel Altijd-aan VPN uit voordat u Mullvad VPN gebruikt."
 
@@ -3466,6 +4498,9 @@ msgstr "Serverlijst wordt bijgewerkt op de achtergrond..."
 msgid "Use method"
 msgstr "Methode gebruiken"
 
+msgid "Using Multihop with a custom WireGuard tunnel might result in connection instability"
+msgstr "Het gebruik van Multihop in combinatie met een aangepaste WireGuard-tunnel kan tot een instabiele verbinding leiden"
+
 msgid "VPN Settings not available on device"
 msgstr "VPN-instellingen niet beschikbaar op apparaat"
 
@@ -3486,6 +4521,9 @@ msgstr "Geldig bereik voor alle servers: %s"
 
 msgid "Value: %s"
 msgstr "Waarde: %s"
+
+msgid "Verify your identity to view the private key"
+msgstr "Verifieer uw identiteit om de privésleutel te bekijken"
 
 msgid "Verifying API method..."
 msgstr "API-methode verifiëren ..."
@@ -3532,9 +4570,6 @@ msgstr "Wanneer multihop is ingesteld op \"Altijd\" of \"Nooit\", moet u handmat
 msgid "When multihop is set to “When needed” the app might use an additional server to make sure you connect to your selected location using DAITA."
 msgstr "Wanneer multihop is ingesteld op \"Indien nodig\", kan de app mogelijk een extra server gebruiken om ervoor te zorgen dat u via DAITA verbinding maakt met de door u geselecteerde locatie."
 
-msgid "When selected, the app automatically picks a random server, prioritizing those closer to the exit location for better performance."
-msgstr "Als dit is geselecteerd, kiest de app automatisch een willekeurige server, waarbij voor betere prestaties de voorkeur wordt gegeven aan servers die zich dichter bij de uitgangslocatie bevinden."
-
 msgid "WireGuard port"
 msgstr "WireGuard-poort"
 
@@ -3553,17 +4588,14 @@ msgstr "U kunt meer tijd toevoegen via de accountweergave om de VPN te blijven g
 msgid "You can either use our built-in content blockers or use a custom DNS server. This might cause issues on certain websites, services, and apps."
 msgstr "U kunt ofwel onze ingebouwde contentblokkeringen gebruiken of een aangepaste DNS-server. Dit kan problemen veroorzaken voor bepaalde websites, services en apps."
 
+msgid "You must add at least one peer."
+msgstr "U moet minimaal één peer toevoegen."
+
 msgid "You will lose access to this account on all devices."
 msgstr "U verliest de toegang tot dit account op alle apparaten."
 
 msgid "You will lose your remaining"
 msgstr "U verliest uw resterende"
-
-msgid "Your current filters were applied to both entry and exit locations."
-msgstr "Uw huidige filters zijn toegepast op zowel de ingangs- als uitgangslocatie."
-
-msgid "Your device"
-msgstr "Uw apparaat"
 
 msgid "Your device (%s)"
 msgstr "Uw apparaat (%s)"
@@ -3645,7 +4677,13 @@ msgid_plural "Account credit expires in %d hours"
 msgstr[0] "Accountkrediet verloopt over een uur"
 msgstr[1] "Accountkrediet verloopt over %d uur"
 
+msgid "Peer"
+msgid_plural "Peer %d"
+msgstr[0] "Peer"
+msgstr[1] "Peer %d"
+
 msgid "You will lose your remaining day."
 msgid_plural "You will lose your remaining %d days."
 msgstr[0] "U verliest uw resterende dag."
 msgstr[1] "U verliest uw %d resterende dagen."
+

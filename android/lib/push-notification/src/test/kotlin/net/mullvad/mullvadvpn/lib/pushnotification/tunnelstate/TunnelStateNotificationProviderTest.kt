@@ -27,7 +27,6 @@ import net.mullvad.mullvadvpn.lib.model.NotificationId
 import net.mullvad.mullvadvpn.lib.model.NotificationTunnelState
 import net.mullvad.mullvadvpn.lib.model.NotificationUpdate
 import net.mullvad.mullvadvpn.lib.model.PrepareError
-import net.mullvad.mullvadvpn.lib.model.Prepared
 import net.mullvad.mullvadvpn.lib.model.TunnelState
 import net.mullvad.mullvadvpn.lib.repository.ConnectionProxy
 import net.mullvad.mullvadvpn.lib.repository.DeviceRepository
@@ -35,6 +34,8 @@ import net.mullvad.mullvadvpn.lib.userpreferences.UserPreferences
 import net.mullvad.mullvadvpn.lib.userpreferences.UserPreferencesRepository
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Test
+
+private val FIXED_CREATION_DATE = ZonedDateTime.parse("2024-05-27T00:00:00Z")
 
 class TunnelStateNotificationProviderTest {
 
@@ -59,7 +60,7 @@ class TunnelStateNotificationProviderTest {
         Device(
             id = testDeviceId1,
             name = "Device 1",
-            creationDate = ZonedDateTime.now().minusSeconds(100),
+            creationDate = FIXED_CREATION_DATE.minusSeconds(100),
         )
 
     @OptIn(ExperimentalCoroutinesApi::class)
@@ -86,7 +87,7 @@ class TunnelStateNotificationProviderTest {
         every { userPreferencesRepository.preferencesFlow() } returns preferencesFlow
 
         // Default behavior for prepareSafe()
-        every { mockContext.prepareVpnSafe() } returns Prepared.right()
+        every { mockContext.prepareVpnSafe() } returns Unit.right()
 
         // Initialize the class under test
         provider =
